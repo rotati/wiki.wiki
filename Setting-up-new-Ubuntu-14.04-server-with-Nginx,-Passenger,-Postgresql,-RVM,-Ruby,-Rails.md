@@ -212,7 +212,7 @@ http {
       server_name default _;
 
       location / {
-        root /var/www/**project_directory**/public;
+        root /var/www/project_directory/public;
         passenger_enabled on;
         rails_env staging;
       }
@@ -224,7 +224,7 @@ http {
       }
 
       location ^~ /assets/ {
-        root /var/www/**project_directory**/public;
+        root /var/www/project_directory/public;
         gzip_static on;
         expires max;
         add_header Cache-Control public;
