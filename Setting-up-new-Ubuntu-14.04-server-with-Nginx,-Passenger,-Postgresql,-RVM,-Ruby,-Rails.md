@@ -241,3 +241,38 @@ http {
 
 Replace the **project_directory** with your project directory name. 
 You need to make sure that you clone your project and put it under `/var/www/your_project_directory`
+
+You need to create a `/var/www/` directory
+
+`sudo mkdir /var/www`
+
+Then change the ownership of the directory to `deployer`
+
+```
+cd /var
+sudo chown -R deployer:admin www
+```
+
+Clone your rails app into the `/www` directory.
+
+```
+cd www
+git clone git@github.com:rotati/your_project_name.git
+```
+
+Create a `restart.txt` file in your project `tmp` folder.
+
+```
+cd /yoolk_project_directory
+mkdir tmp
+touch tmp/restart.txt
+```
+
+Restart your Nginx Service:
+
+```
+sudo kill $(cat /opt/nginx/logs/nginx.pid)
+sudo /opt/nginx/sbin/nginx
+```
+
+Visit your public IP or domain and you should see your app is live.
