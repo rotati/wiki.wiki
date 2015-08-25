@@ -2,7 +2,7 @@
 
 Everything in this document is assumed that you have already ssh into your ubuntu server, and you are currently on the remote server machine.
 
-### Step 1: Creating a swap memory(Skip it if your server member larger than 2GB)
+### Step 1: Creating a swap memory(Skip it if your server memory is larger than 2GB)
 
 If your server memory(RAM) is less than 1MB, it is a good practise to create another swap memory in case your memory is full.
 
@@ -39,9 +39,14 @@ Installing Postfix if your app need to send out the email:
 sudo apt-get -y install telnet postfix
 ```
 
-Installing NodeJS for asset precompiling
+Just select all the default options.
+
+##### Installing NodeJS(for asset precompiling)
+
 ```
 sudo add-apt-repository ppa:chris-lea/node.js
+sudo apt-get -y update 
+sudo apt-get -y install nodejs
 ```
 
 ### Step 3: Installing Postgresql
@@ -83,22 +88,153 @@ create user any_user with password 'secret';
 ALTER USER any_user CREATEDB;
 ```
 
-### Creating a new deployer user
+### Step 4: Creating a new deployer user
+
+Type the following command then enter the password for the new user:
 
 ```
 sudo adduser deployer --ingroup admin
 ```
-
-Enter password
 
 Login to the `deployer` user:
 ```
 sudo su deployer
 ````
 
+### Step 5: Installing RVM, Ruby, Rails, Passenger
+
+With deployer user, now we could start installing RVM, Ruby, Rails and Passenger
+
+##### Installing RVM
+
+```
+gpg --keyserver hkp://keys.gnupg.net:80 --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+
+curl -sSL https://get.rvm.io | bash -s stable
+```
+
+Change the code in your `~/.bash_profile`
+
+from `[[ -s "$HOME/.rvm/scripts/rvm" ]] && source "$HOME/.rvm/scripts/rvm"`
+
+to `[[ -s "~/.rvm/scripts/rvm" ]] && source "~/.rvm/scripts/rvm"`
+
+Then run `. ~/.bash_profile` to reload the file.
+
+##### Installing Ruby
+
+```
+rvm install 2.2.0
+rvm use --default 2.2.0
+rvm rubygems current
+```
+
+Command above will install ruby version 2.2.0 and uses it as a default, and use rubygems.
+
+##### Installing passenger
+
+```
+gem install passenger
+```
+
+##### Installing Nginx
+
+```
+rvmsudo passenger-install-nginx-module
+```
+Just select all the default options
+
+Type the following command to start your Nginx Service:
+
+```
+sudo /opt/nginx/sbin/nginx
+```
+
+You should be able to visit your website through your server public IP via any browser now. The Nginx Welcome page should appear.
+
+### Step 6: Configure Nginx, Passenger
+
+Once nginx installed, all the configuration files should be located in `/opt/nginx/conf`
+
+Open `/opt/nginx/conf/nginx.conf` with sudo privilege using your favorite editor, in our case, we use Vim:
+
+```
+sudo vim /opt/nginx/conf/nginx.conf
+```
+
+Replace the file content with the following content:
+
+```
+#user  nobody;
+worker_processes  1;
+
+#error_log  logs/error.log;
+#error_log  logs/error.log  notice;
+#error_log  logs/error.log  info;
+
+#pid        logs/nginx.pid;
 
 
-### Installing RVM, Ruby, Rails, Passenger
+events {
+    worker_connections  1024;
+}
 
 
+http {
+    passenger_root /home/unkapt/.rvm/gems/ruby-2.2.0/gems/passenger-5.0.15;
+    passenger_ruby /home/unkapt/.rvm/gems/ruby-2.2.0/wrappers/ruby;
+    passenger_max_pool_size 200;
+    passenger_max_instances_per_app 1;
+    passenger_friendly_error_pages off;
+    passenger_debug_log_file /opt/nginx/logs/passenger.log;
+    passenger_pool_idle_time 0;
+    rails_spawn_method smart-lv2;
+    passenger_log_level 3;
 
+    include       mime.types;
+    default_type  application/octet-stream;
+
+    #log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '
+    #                  '$status $body_bytes_sent "$http_referer" '
+    #                  '"$http_user_agent" "$http_x_forwarded_for"';
+
+    #access_log  logs/access.log  main;
+
+    sendfile        on;
+    #tcp_nopush     on;
+
+    #keepalive_timeout  0;
+    keepalive_timeout  65;
+
+    #gzip  on;
+    server {
+      listen 80;
+      server_name unkapt.rotati.com;
+
+      location / {
+        root /var/www/unkapt/public;
+        passenger_enabled on;
+        rails_env staging;
+      }
+      location ~ \.(js|css|png|jpg|jpeg|gif|ico|html)$ {
+        expires max;
+        gzip_static on;
+        add_header Cache-Control public;
+        break;
+      }
+
+      location ^~ /assets/ {
+        root /var/www/unkapt/public;
+        gzip_static on;
+        expires max;
+        add_header Cache-Control public;
+      }
+
+# Drop requests to non-rails requests
+      location ~ \.(aspx|php|jsp|cgi|asp) {
+        return 410;
+      }
+    }
+
+}
+```
