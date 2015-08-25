@@ -19,3 +19,5 @@ Change 'project-production', 'uploads' and 'assets' to the name of your project 
 
     s3cmd mv s3://project-production s3://project-production-old --recursive
     s3cmd mv s3://project-production-1 s3://project-production
+
+Remember to restore the permissions on the new bucket as required.
