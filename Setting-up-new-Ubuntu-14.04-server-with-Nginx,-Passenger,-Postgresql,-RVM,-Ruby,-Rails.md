@@ -73,7 +73,8 @@ In the database console, type the following command:
 
 Input your password, then type `\q` to exit the console.
 
-We would suggest to create a database user rather using postgres user, usually the user you will be using in your rails app(skip this step if you don't need a new database user):
+##### Create a new user for postgres database(skip this step if you don't need a new database user):
+We would suggest to create a database user rather using postgres user, usually the user you will be using in your rails app
 
 ```
 sudo -u postgres psql
