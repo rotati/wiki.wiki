@@ -209,10 +209,10 @@ http {
     #gzip  on;
     server {
       listen 80;
-      server_name unkapt.rotati.com;
+      server_name default _;
 
       location / {
-        root /var/www/unkapt/public;
+        root /var/www/**project_directory**/public;
         passenger_enabled on;
         rails_env staging;
       }
@@ -224,7 +224,7 @@ http {
       }
 
       location ^~ /assets/ {
-        root /var/www/unkapt/public;
+        root /var/www/**project_directory**/public;
         gzip_static on;
         expires max;
         add_header Cache-Control public;
@@ -238,3 +238,6 @@ http {
 
 }
 ```
+
+Replace the **project_directory** with your project directory name. 
+You need to make sure that you clone your project and put it under `/var/www/your_project_directory`
