@@ -182,8 +182,8 @@ events {
 
 
 http {
-    passenger_root /home/unkapt/.rvm/gems/ruby-2.2.0/gems/passenger-5.0.15;
-    passenger_ruby /home/unkapt/.rvm/gems/ruby-2.2.0/wrappers/ruby;
+    passenger_root /home/deployer/.rvm/gems/ruby-2.2.0/gems/passenger-5.0.15;
+    passenger_ruby /home/deployer/.rvm/gems/ruby-2.2.0/wrappers/ruby;
     passenger_max_pool_size 200;
     passenger_max_instances_per_app 1;
     passenger_friendly_error_pages off;
@@ -264,7 +264,7 @@ git clone git@github.com:rotati/your_project_name.git
 Create a `restart.txt` file in your project `tmp` folder.
 
 ```
-cd /yoolk_project_directory
+cd /project_directory
 mkdir tmp
 touch tmp/restart.txt
 ```
