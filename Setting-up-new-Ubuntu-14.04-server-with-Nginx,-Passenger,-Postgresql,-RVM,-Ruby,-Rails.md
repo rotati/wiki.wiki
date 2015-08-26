@@ -264,7 +264,7 @@ git clone git@github.com:rotati/your_project_name.git
 Create a `restart.txt` file in your project `tmp` folder.
 
 ```
-cd /project_directory
+cd /your_project_directory
 mkdir tmp
 touch tmp/restart.txt
 ```
