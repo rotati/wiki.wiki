@@ -213,7 +213,7 @@ http {
       server_name default _;
 
       location / {
-        root /var/www/project_directory/public;
+        root /var/www/test_app/public;
         passenger_enabled on;
         rails_env staging;
       }
@@ -225,7 +225,7 @@ http {
       }
 
       location ^~ /assets/ {
-        root /var/www/project_directory/public;
+        root /var/www/test_app/public;
         gzip_static on;
         expires max;
         add_header Cache-Control public;
@@ -240,8 +240,8 @@ http {
 }
 ```
 
-Replace the **project_directory** with your project directory name. 
-You need to make sure that you clone your project and put it under `/var/www/your_project_directory`
+Replace the `test_app` with your project directory name. 
+You need to make sure that you clone your project and put it under `/var/www/test_app`
 
 You need to create a `/var/www/` directory
 
@@ -258,13 +258,13 @@ Clone your rails app into the `/www` directory.
 
 ```
 cd www
-git clone git@github.com:rotati/your_project_name.git
+git clone git@github.com:rotati/test_app.git
 ```
 
-Create a `restart.txt` file in your project `tmp` folder.
+Create a `restart.txt` file in `test_app` `tmp` folder.
 
 ```
-cd /your_project_directory
+cd /test_app
 mkdir tmp
 touch tmp/restart.txt
 ```
