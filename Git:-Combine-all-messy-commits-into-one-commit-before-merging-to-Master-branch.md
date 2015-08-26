@@ -1,4 +1,4 @@
-# Git: Combine all messy commit into one commit before merging to Master branch
+# Git: Combine all messy commits into one commit before merging to Master branch
 
 Assume we have a new branch name **capistrano-configuration** which is branched out from **Master**. Inside **capistrano-configuration** branch, there are a lot of messy commits as we change a piece of code many times and deploy to the staging server with **cap staging deploy** command. 
 
