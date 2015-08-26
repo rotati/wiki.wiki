@@ -57,7 +57,9 @@ server 'test_app.rotati.com', user: 'deployer', roles: %w{app web db}
 
 The `set :stage, :staging` tells **capistrano** that we are running the deployment on **staging** environment.
 
-The `server 'unkapt.rotati.com', user: 'unkapt', roles: %w{app web db}` tells **capistrano** that we are using a user **deployer** to **ssh** to **test_app.rotati.com** server.
+The `server 'unkapt.rotati.com', user: 'deployer', roles: %w{app web db}` tells **capistrano** that we are using a user **deployer** to **ssh** to **test_app.rotati.com** server.
+
+You have to make sure that the **deployer** user has authorise to ssh to the server.
 
 You could replace **test_app.rotati.com** with your server public IP if you don't have any domain or subdomain yet.
 
@@ -104,7 +106,7 @@ Let go through the codes line by line:
 
 * `set :repo_url, "git@github.com:rotati/#{fetch(:application)}.git"` tells capistrano where the repo of our app is, the `fetch(:application)` takes the advance of the `:application` setting we set earlier, and will return the value of `test_app`
 
-* `ask :branch, `git rev-parse --abbrev-ref HEAD`.chomp` will require user input of the branch name they want to deploy, if enter a blank, the current working HEAD will be picked to be deployed
+* ``ask :branch, `git rev-parse --abbrev-ref HEAD`.chomp`` will require user input of the branch name they want to deploy, if enter a blank, the current working HEAD will be picked to be deployed
 
 * `set :deploy_to, "/var/www/#{fetch(:application)}"` tells capistrano where the application should be store in the remote server
 
@@ -121,3 +123,18 @@ Let go through the codes line by line:
 * `task :cleanup_assets` creates a new capistrano task under `:deploy` namespace to be used later.
 
 * `before :updated, :cleanup_assets` tells capistrano to run the `:cleanup_assets` task we created earlier before the code in the server is updated.
+
+
+With all the config in place, you could deploy your rails app using capistrano now.
+
+Navigate to your project directory, in this case:
+
+```
+cd /var/www/test_app
+```
+
+Then run:
+
+```
+cap staging deploy
+```
