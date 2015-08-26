@@ -2,7 +2,7 @@
 
 Everything in this document is assumed that you have already ssh into your ubuntu server, and you are currently on the remote server machine. 
 
-### Step 1: Creating a swap memory(Skip it if your server memory is larger than 2GB)
+### Step 1: Creating a swap memory (Skip this if your server memory is larger than 2GB)
 
 If your server memory(RAM) is less than 1MB, it is a good practise to create another swap memory in case your memory is full.
 
