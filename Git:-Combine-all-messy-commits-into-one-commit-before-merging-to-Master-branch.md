@@ -1,6 +1,6 @@
-# Git: Merge all messy commit into one commit before merging to Master branch
+# Git: Combine all messy commit into one commit before merging to Master branch
 
-Assume we have a new branch name **capistrano-configuration** which is branched from **Master**. Inside **capistrano-configuration** branch, there are a lot of messy commits as we change a piece of code many times and deploy to the staging server with **cap staging deploy** command. 
+Assume we have a new branch name **capistrano-configuration** which is branched out from **Master**. Inside **capistrano-configuration** branch, there are a lot of messy commits as we change a piece of code many times and deploy to the staging server with **cap staging deploy** command. 
 
 Once we type `git log`, the commit logs will be:
 
@@ -44,8 +44,56 @@ Date:   Mon Aug 24 17:32:33 2015 +0700
 
 As you see that the commit logs are very messy and meaningless. We still actually could merge **capistrano-configuration** into **master**, but it's not a good practice as it will pollute the commit message in **master**. 
 
-The ideal solution is to make all the commit into only one meaningful commit message.
+The ideal solution is to combine all the commits into only one meaningful commit message.
 
-See the following step 
+### Step 1: Create another branch from the latest **master**
 
-To do so, we need to create another branch from the latest branch we want our **capistrano-configuration** to be merged. In this case, **master**
+Assume that you are on your latest master branch.
+
+```
+git checkout -b capistrano-config
+```
+
+### Step 2: Merge **capistrano-configuration** into **capistrano-config** with --squash option
+
+```
+git checkout capistrano-config
+git merge --squash capistrano-configuration
+git commit # without -m 
+```
+
+An editor should be popup with all the commit logs, and files changed from **capistrano-configuration**. 
+You could actually delete everything, and write only one line of the commit message you want to show after merging into **master**. In this case, we write "Setup Capistrano Configuration". Save and quite the editor.
+
+### Step 3: Merge your newly created branch into master
+
+Last but not least, you could actually merge **capistrano-config** into master now.
+
+```
+git checkout master
+git merge capistrano-config
+```
+
+You are done!
+
+When you type `git log` in your **master** branch, it will show the following logs:
+
+```
+commit 2a5853e36e0ddc20ad52aef44ec1da8666ae6cf8
+Author: Someth Victory <victory.someth@gmail.com>
+Date:   Tue Aug 25 14:43:42 2015 +0700
+
+    Set up staging configuration
+
+commit f835f98ed5e49b1ad262236f319c9bc1881ffa68
+Author: Uysim <uysimty@gmail.com>
+Date:   Fri Aug 14 11:32:59 2015 +0700
+
+    fix some style
+
+commit 5c275c060c1f7288f281d5343114729b50432812
+Author: Someth Victory <victory.someth@gmail.com>
+Date:   Fri Aug 14 09:20:26 2015 +0700
+
+    update README.md
+```
