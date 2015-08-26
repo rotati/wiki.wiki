@@ -4,7 +4,7 @@ Everything in this document is assumed that you have already ssh into your ubunt
 
 ### Step 1: Creating a swap memory (Skip this if your server memory is larger than 2GB)
 
-If your server memory(RAM) is less than 1MB, it is a good practise to create another swap memory in case your memory is full.
+If your server memory (RAM) is low (2GB or less), it is a good practice to create another swap memory in case your memory is full.
 
 ```
 sudo apt-get -y update
