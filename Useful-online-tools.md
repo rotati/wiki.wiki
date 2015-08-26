@@ -1,5 +1,5 @@
 ### Regular Expression Viewer
-Honestly!? How ever remembers regular expressions of the top of their head? Use this tool to work out your next Regex!
+Honestly!? Who ever remembers regular expressions of the top of their head? Use this tool to work out your next Regex!
 [Rubular (for Ruby Developers)](http://rubular.com/)
 [Regulex (for JavaScript Developers](https://jex.im/regulex/?utm_source=javascriptweekly#!embed=false&flags=&re=%28a|b\d%2B%29*c)
 
