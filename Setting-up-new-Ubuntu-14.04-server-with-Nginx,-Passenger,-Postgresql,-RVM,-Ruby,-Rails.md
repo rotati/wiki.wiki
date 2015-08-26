@@ -33,7 +33,7 @@ sudo apt-get -y install curl git-core python-software-properties htop git-core c
 
 The above command will install `git`, `curl`, `htop` and some other required softwares.
 
-Installing Postfix if your app need to send out the email:
+Installing Postfix if your app need to send out email:
 
 ```
 sudo apt-get -y install telnet postfix
