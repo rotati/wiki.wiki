@@ -97,3 +97,5 @@ Date:   Fri Aug 14 09:20:26 2015 +0700
 
     update README.md
 ```
+
+Now you get only one meaningful commit message in the **master** branch.
