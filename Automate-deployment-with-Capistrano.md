@@ -1,1 +1,0 @@
-# Automate deployment with Capistrano
