@@ -1,6 +1,6 @@
-# Setting up new Ubuntu 14.04 server with Setting up new Ubuntu 14.04 server with Nginx, Passenger, Postgresql, RVM, Ruby, Rails
+# Setting up new Ubuntu 14.04 server with Nginx, Passenger, Postgresql, RVM, Ruby, Rails
 
-Everything in this document is assumed that you have already ssh into your ubuntu server, and you are currently on the remote server machine.
+Everything in this document is assumed that you have already ssh into your ubuntu server, and you are currently on the remote server machine. 
 
 ### Step 1: Creating a swap memory(Skip it if your server memory is larger than 2GB)
 
