@@ -39,6 +39,7 @@ This creates the following files:
             └── tasks
 ```
 
+
 In the `Capfile` file, add these lines of code:
 
 ```
@@ -94,3 +95,29 @@ namespace :deploy do
 end
 
 ```
+
+Let go through the codes line by line:
+
+* `lock '3.4.0'` use capistrano version 3.4.0
+
+* `set :application, 'test_app'` create a setting called `application` with the value of `test_app`, which is our appilcation name
+
+* `set :repo_url, "git@github.com:rotati/#{fetch(:application)}.git"` tells capistrano where the repo of our app is, the `fetch(:application)` takes the advance of the `:application` setting we set earlier, and will return the value of `test_app`
+
+* `ask :branch, `git rev-parse --abbrev-ref HEAD`.chomp` will require user input of the branch name they want to deploy, if enter a blank, the current working HEAD will be picked to be deployed
+
+* `set :deploy_to, "/var/www/#{fetch(:application)}"` tells capistrano where the application should be store in the remote server
+
+* `set :linked_dirs, fetch(:linked_dirs, []).push('log', 'tmp/pids', 'tmp/cache', 'tmp/sockets')` creates shared directories to be used among all the releases, in this case `tmp/pids/`, 'tmp/cache/' 'tmp/sockets/'
+
+* `set :linked_files, fetch(:linked_files, []).push('.env')` creates shared files to be used among all the releases, in this case `.env`
+
+* `set :scm, :git` tells capistrano that we are using **Git** as a source control management.
+
+* `set :pty, true` prompts the password input into local terminal, once the server process requires password
+
+* `set :keep_releases, 5` keeps last 5 references of the deployment.
+
+* `task :cleanup_assets` creates a new capistrano task under `:deploy` namespace to be used later.
+
+* `before :updated, :cleanup_assets` tells capistrano to run the `:cleanup_assets` task we created earlier before the code in the server is updated.
