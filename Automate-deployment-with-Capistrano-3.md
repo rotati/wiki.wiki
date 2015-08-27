@@ -57,7 +57,7 @@ server 'test_app.rotati.com', user: 'deployer', roles: %w{app web db}
 
 The `set :stage, :staging` tells **capistrano** that we are running the deployment on **staging** environment.
 
-The `server 'unkapt.rotati.com', user: 'deployer', roles: %w{app web db}` tells **capistrano** that we are using a user **deployer** to **ssh** to **test_app.rotati.com** server.
+The `server 'test_app.rotati.com', user: 'deployer', roles: %w{app web db}` tells **capistrano** that we are using a user **deployer** to **ssh** to **test_app.rotati.com** server.
 
 You have to make sure that the **deployer** user has authorise to ssh to the server.
 
