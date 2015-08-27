@@ -127,7 +127,7 @@ Let go through the codes line by line:
 
 With all the config in place, you could deploy your rails app using capistrano now.
 
-Navigate to your project directory, in this case:
+Navigate to your project directory:
 
 ```
 cd /var/www/test_app
@@ -138,3 +138,48 @@ Then run:
 ```
 cap staging deploy
 ```
+
+The `cap staging deploy` does the following actions:
+
+1. ssh to your remote server using **deployer** user with the **test_app.rotati.com** or IP provided in the **config/staging.rb**
+2. Navigate into the **/var/www/test_app** as you specified in the **deploy_to** setting
+3. Create 3 folders inside **/var/www/test_app**, **current**, **shared**, **releases**
+4. Pull or clone latest version from 'git@github.com:rotati/test_app}.git' as you specified in the **repo_url** setting and store it in the **releases** directory
+5. Set ruby version as specified in `.ruby-version`
+6. Run **bundle install**
+7. Run **rake db:migrate** with **stage** setting, in this case **staging**
+8. Run **rake assets:clean** and **rake assets:precompile** with **stage** setting, in this case **staging**
+9. Run **touch tmp/restart.txt**
+10. Create symlink from the latest version inside **releases** directory to **current** directory
+
+It's almost done! There is another thing needed to be changed in the nginx.conf.
+
+```
+sudo vim /opt/nginx/conf/nginx.conf
+```
+Under `location /` and `location ^~ /assets/`
+
+```
+location / {
+        root /var/www/test_app/public;
+        passenger_enabled on;
+        rails_env staging;
+      }
+
+location ^~ /assets/ {
+        root /var/www/test_app/public;
+        gzip_static on;
+        expires max;
+        add_header Cache-Control public;
+      }
+```
+
+Update `root /var/www/test_app/public` to `root /var/www/test_app/current/public`
+
+Then restart nginx service
+```
+sudo kill $(cat /opt/nginx/logs/nginx.pid)
+sudo /opt/nginx/sbin/nginx
+```
+
+Go to your browser and refresh the page, and that's it!
