@@ -148,7 +148,7 @@ The `cap staging deploy` does the following actions:
 5. Set ruby version as specified in `.ruby-version`
 6. Run **bundle install**
 7. Run **rake db:migrate** with **stage** setting, in this case **staging**
-8. Run **rake assets:clean** and **rake assets:precompile** with **stage** setting, in this case **staging**
+8. Run **rake assets:clobber**, **rake assets:clean** and **rake assets:precompile** with **stage** setting, in this case **staging**
 9. Run **touch tmp/restart.txt**
 10. Create symlink from the latest version inside **releases** directory to **current** directory
 
