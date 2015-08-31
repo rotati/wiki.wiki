@@ -47,3 +47,30 @@ _* Note._ In this case command ionic and cordova are the same.
 > ionic build "platform name"
   <br> Or cordova build "platforname"
 
+**Run mobile platform**
+> ionic run "platform"
+
+**List all platform**
+> ionic platform list
+
+**Add plugin**
+> ionic plugin add "plugin package name"
+<br> cordova plugin add "plugin package name"
+
+_* Note._ In this case command ionic and cordova are the same.
+      When run command ionic that plugin will be add into package.json and command cordova doesn't
+**Remove plugin**
+> ionic plugin rm "package name"
+
+## How to run project with existing?
+
+**First thing need to do**
+> run: npm install
+  <br>    bower install
+**Restore the last component**
+> run: ionic state restore
+
+_* Note _ In this case ionic will be install all component that in package.son
+
+**Run Project**
+> ionic serve
