@@ -1,0 +1,27 @@
+# Getting Started Mobile Hybrid App with Ionic
+
+## What is Ionic?
+[Ionic](http://ionicframework.com) is an HTML5 mobile app development framework targeted at building hybrid mobile apps. Hybrid apps are essentially small websites running in a browser shell in an app that have access to the native platform layer. Hybrid apps have many benefits over pure native apps, specifically in terms of platform support, speed of development, and access to 3rd party code.Ionic is use angular js as framework to develop so need to know about angular js first.Ionic just UI framework only so if need to connect with mobile hardware we had to use cordova.
+[Cordova](https://cordova.apache.org) is bride to connect with javasript with native language.
+
+## Installing Ionic
+First, install Node.js. Then, install the latest Cordova and Ionic command-line tools.
+
+**[For ubuntu](https://rtcamp.com/tutorials/nodejs/node-js-npm-install-ubuntu)**
+> apt-get install nodes
+
+**For OSX by using home-brew or download [here](https://nodejs.org/dist/v0.12.7/node-v0.12.7.pkg)**
+> brew install node
+
+**After you have done with command above ([Ionic Getting Start](http://ionicframework.com/getting-started))**
+
+> npm install -g cordova
+
+> npm install -g ionic
+
+## Start mobile app project with ionic
+
+**Create project**
+>ionic start <project name> <template>
+
+>ioncic start chat tabs
