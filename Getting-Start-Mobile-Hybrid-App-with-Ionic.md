@@ -25,3 +25,25 @@ First, install Node.js. Then, install the latest Cordova and Ionic command-line 
 >ionic start <project name> <template>
 
 >ioncic start chat tabs
+
+**Start project**
+> run ionic serve
+
+> ionic serve -l(For ionic lab show android and iOS on browser)
+
+**Add mobile platform (android, ios ...)**
+> ionic platform add "platform name"
+  <br> Or cordova platform add "platform name"
+  <br> Platform: iOS, android, browser, ...
+
+_* Note._ In this case command ionic and cordova are the same.
+        When run command ionic,it will be add platform name into package.json but command cordova doesn't
+**Remove platform**
+> ionic platform rm "platform name"
+  <br> Or cordova platform rm "platform name"
+  <br>ionic platform rm ios
+
+**Build platform**
+> ionic build "platform name"
+  <br> Or cordova build "platforname"
+
