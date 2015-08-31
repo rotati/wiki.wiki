@@ -32,6 +32,8 @@ Once you have successfully install rubymotion, you need to buy license key to fi
 **Run Project**
 > bundle install (install gem component)
   <br> rake (to run project "with emulator")
+
+
 **Example Repository**
 1. [RubyMotion Example](https://github.com/HipByte/RubyMotionSamples)
 2. [RubyMotion with storyboard](https://github.com/ruckus/rubymotion-storyboard-example)
