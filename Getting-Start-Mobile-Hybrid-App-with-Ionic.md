@@ -64,7 +64,7 @@ _* Note._ In this case command ionic and cordova are the same.
 
 ## How to run project with existing?
 
-**First thing need to do**
+**First Step**
 > run: npm install
   <br>    bower install
 **Restore the last component**
