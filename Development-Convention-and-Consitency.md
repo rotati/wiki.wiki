@@ -31,7 +31,7 @@ git checkout -b your-new-branch-name
 
 ## Specs & Rubocop
 
-All projects at [Rotati](http://www.rotati.com/) must make sure that all specs and [rubocop](https://github.com/bbatsov/rubocop) are pass before sending pull request. Check out [our development workflow for more detail](https://github.com/rotati/wiki/wiki/Rotati-Development-Workflow)
+All projects at [Rotati](http://www.rotati.com/) must make sure that all specs and [rubocop](https://github.com/bbatsov/rubocop) are pass before sending pull request. Check out [our development workflow for more detail](https://github.com/rotati/wiki/wiki/Rotati-Development-Workflow).
 
 ## Activities
 
