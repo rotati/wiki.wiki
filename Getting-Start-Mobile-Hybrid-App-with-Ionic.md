@@ -62,7 +62,7 @@ _* Note._ In this case command ionic and cordova are the same.
 **Remove plugin**
 > ionic plugin rm "package name"
 
-## How to run project with existing?
+## How to run existing project?
 
 **First Step**
 > run: npm install
@@ -70,7 +70,7 @@ _* Note._ In this case command ionic and cordova are the same.
 **Restore the last component**
 > run: ionic state restore
 
-_* Note _ In this case ionic will be install all component that in package.son
+_* Note_ In this case ionic will be install all component that in package.son
 
 **Run Project**
 > ionic serve
