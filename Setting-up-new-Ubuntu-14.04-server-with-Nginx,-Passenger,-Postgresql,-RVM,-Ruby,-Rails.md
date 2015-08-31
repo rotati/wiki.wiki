@@ -52,8 +52,6 @@ sudo apt-get -y install nodejs
 ### Step 3: Installing Postgresql
 
 ```
-sudo add-apt-repository ppa:pitti/postgresql
-sudo apt-get -y update
 sudo apt-get -y install postgresql libpq-dev
 ```
 
