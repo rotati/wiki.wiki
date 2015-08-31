@@ -114,9 +114,12 @@ curl -sSL https://get.rvm.io | bash -s stable
 
 Add this code to in your `~/.bash_profile`
 
-`[[ -s "$HOME/.profile" ]] && source "$HOME/.profile" # Load the default .profile`
+    [[ -s "$HOME/.profile" ]] && source "$HOME/.profile" # Load the default .profile
+    [[ -s "~/.rvm/scripts/rvm" ]] && source "~/.rvm/scripts/rvm"
 
-`[[ -s "~/.rvm/scripts/rvm" ]] && source "~/.rvm/scripts/rvm"`
+Add this line to your `~/.profile`
+
+`[[ -s "$HOME/.rvm/scripts/rvm" ]] && source "$HOME/.rvm/scripts/rvm" # Load RVM into a shell session *as a function`
 
 Then run `source ~/.bash_profile` to reload the file.
 
