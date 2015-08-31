@@ -112,13 +112,13 @@ gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB8
 curl -sSL https://get.rvm.io | bash -s stable
 ```
 
-Change the code in your `~/.bash_profile`
+Add this code to in your `~/.bash_profile`
 
-from `[[ -s "$HOME/.rvm/scripts/rvm" ]] && source "$HOME/.rvm/scripts/rvm"`
+`[[ -s "$HOME/.profile" ]] && source "$HOME/.profile" # Load the default .profile`
 
-to `[[ -s "~/.rvm/scripts/rvm" ]] && source "~/.rvm/scripts/rvm"`
+`[[ -s "~/.rvm/scripts/rvm" ]] && source "~/.rvm/scripts/rvm"`
 
-Then run `. ~/.bash_profile` to reload the file.
+Then run `source ~/.bash_profile` to reload the file.
 
 ##### Installing Ruby
 
