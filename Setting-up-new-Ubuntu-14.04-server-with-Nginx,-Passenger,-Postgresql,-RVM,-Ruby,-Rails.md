@@ -89,7 +89,7 @@ ALTER USER any_user CREATEDB;
 
 ### Step 4: Creating a new deployer user
 
-Type the following command then enter the password for the new user:
+Type the following command then enter the password for the new user (change 'deployer' to the username you desire):
 
 ```
 sudo adduser deployer --ingroup admin
