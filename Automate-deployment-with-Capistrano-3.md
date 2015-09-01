@@ -127,7 +127,7 @@ Let go through the codes line by line:
 
 With all the config in place, you could deploy your rails app using capistrano now.
 
-Navigate to your project directory:
+(On your local computer) Navigate to your project directory:
 
 ```
 cd /var/www/test_app
