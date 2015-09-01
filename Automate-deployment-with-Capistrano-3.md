@@ -64,7 +64,7 @@ You have to make sure that the **deployer** user has authorise to ssh to the ser
 You could replace **test_app.rotati.com** with your server public IP if you don't have any domain or subdomain yet.
 
 
-In the `config/deploy.rb` file,  add these lines of code:
+In the `config/deploy.rb` file replace all the content with these lines:
 
 ```
 lock '3.4.0'
