@@ -1,1 +1,0 @@
-https://developer.android.com/distribute/googleplay/developer-console.html
