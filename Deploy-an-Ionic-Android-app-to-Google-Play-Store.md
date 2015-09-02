@@ -8,4 +8,8 @@ In your Ionic project run the following command (replace 'environment' with your
 
 Note: Make sure to include the 'environment' in the name of the generated apk file. For example: 'MyProjectStaging.apk'
 
-[Ionic developer guides](http://ionicframework.com/docs/guide/publishing.html)
+[Ionic Developer Guides](http://ionicframework.com/docs/guide/publishing.html)
+
+### Continue to customize the store front as shown in the Android developer guide
+
+[Android Developer Guide](https://developer.android.com/distribute/googleplay/developer-console.html#upload-instantly-publish)
