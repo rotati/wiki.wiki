@@ -6,28 +6,26 @@ Create a file with the name of the custom git command you want prefixed with 'gi
 
 Add the script to the file. Here is an example that runs some specs and then deploys the site to a GitHub page:
 
-#!/bin/bash
+    #!/bin/bash
+    # Usage: git publish-website
+    # Run the specs first
+    rspec
 
-# Usage: git publish-website
-
-# Run the specs first
-rspec
-
-# Only if they pass, can we deploy to production
-if [ $? -ne 0 ]; then
-  echo
-  echo "*** Halting deploy due to spec fail ***"
-  echo
-else
-  echo
-  echo "*** Specs pass so commencing deployment ***"
-  echo
-  git branch -D master
-  git checkout -b master
-  git filter-branch --subdirectory-filter _site/ -f
-  git checkout source
-  git push --all origin
-fi
+    # Only if they pass, can we deploy to production
+    if [ $? -ne 0 ]; then
+      echo
+      echo "*** Halting deploy due to spec fail ***"
+      echo
+    else
+      echo
+      echo "*** Specs pass so commencing deployment ***"
+      echo
+      git branch -D master
+      git checkout -b master
+      git filter-branch --subdirectory-filter _site/ -f
+      git checkout source
+      git push --all origin
+   fi
 
 
 ## Step 3
