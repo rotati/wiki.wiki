@@ -14,3 +14,8 @@ Using CoffeeScript and need to convert an online example or some JavaScript you 
 Want to convert Word to PDF or JPG to PNG (or anything1 to anything2 !!) then try CloudConvert. 
 
 [CloudConvert](https://cloudconvert.com/)
+
+### UI / UX Design Patterns
+Stuck for how to display an image gallery, checkin / checkout, calender, time, browse, search or anything for that matter, then try 'Pttrns.com'
+
+[Pttrns](https://pttrns.com/)
