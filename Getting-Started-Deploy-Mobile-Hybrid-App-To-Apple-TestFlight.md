@@ -12,11 +12,9 @@ __Note *__ Skip this step if you're already connect your account with xCode
 
 2. Goto Identifiers session choose  _App IDs_ and create new
 
-3. Click on Certificates and goto [certificates page](https://developer.apple.com/account/ios/certificate/certificateList.action)
+3. Goto Device session click _Development_ and create new
 
-4. Goto Device session click _Development_ and create new
-
-5. Goto Provisioning Profiles session and add your device
+4. Goto Provisioning Profiles session and add your device
 
 
 ### Connect xCode to iTunes connect
