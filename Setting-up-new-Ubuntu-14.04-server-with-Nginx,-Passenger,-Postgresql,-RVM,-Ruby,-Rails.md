@@ -219,6 +219,7 @@ http {
         rails_env staging;
       }
       location ~ \.(js|css|png|jpg|jpeg|gif|ico|html)$ {
+        root /var/www/test_app/public;
         expires max;
         gzip_static on;
         add_header Cache-Control public;
