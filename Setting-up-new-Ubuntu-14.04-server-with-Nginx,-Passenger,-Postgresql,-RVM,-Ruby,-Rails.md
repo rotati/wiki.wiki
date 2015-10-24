@@ -280,7 +280,7 @@ mkdir tmp
 touch tmp/restart.txt
 ```
 
-Restart your Nginx Service:
+Restart your Nginx Service (NOTE: this also restarts Passenger)
 
 ```
 sudo kill $(cat /opt/nginx/logs/nginx.pid)
