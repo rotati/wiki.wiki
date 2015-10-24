@@ -289,6 +289,6 @@ sudo /opt/nginx/sbin/nginx
 
 Visit your public IP or domain and you should see your app is live.
 
-### Step 8: Ensure that all services restart when the server is rebooted
+### Step 7: Ensure that all services restart when the server is rebooted
 
 ## TODO - add details here
