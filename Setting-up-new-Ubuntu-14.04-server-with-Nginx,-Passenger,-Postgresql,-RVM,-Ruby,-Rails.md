@@ -51,7 +51,8 @@ sudo apt-get -y install nodejs
 
 ### Step 3: Installing Postgresql 
 **NOTE! this is NOT required for PRODUCTION deployment since we always use Amazon RDS.
-To install Postgres using RDS just follow the wizard in the RDS console (it's very easy!)**
+To install Postgres using RDS just follow the wizard in the RDS console (it's very easy!)
+We probably DO need the psql client tools which can be installed as follows [PostgreSQL Client Installation](https://help.ubuntu.com/community/PostgreSQL#Client_Installation)**
 
 ```
 sudo apt-get -y install postgresql libpq-dev
