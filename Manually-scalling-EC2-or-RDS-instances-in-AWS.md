@@ -8,6 +8,7 @@ When doing manual scaling like this, it's recommended to do at a low traffic tim
 3. Under the 'actions' menu select 'instance settings' and 'change instance type'
 4. Select the new desired type
 5. Start the instance and test that it is working via the production URL and monitoring tools
+6. Note that it maybe necessary to make internal server config changes to fully utilize the new server (for example increasing the number of rails instances passenger spins up)
 
 ## Manually scaling a RDS instance
 
