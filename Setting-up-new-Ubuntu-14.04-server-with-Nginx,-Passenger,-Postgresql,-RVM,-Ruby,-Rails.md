@@ -50,8 +50,8 @@ sudo apt-get -y install nodejs
 ```
 
 ### Step 3: Installing Postgresql 
-**(note this is not required for production deployment since we use Amazon RDS)**
-To install Postgress using RDS just follow the wizard in the RDS console (it's very easy!)
+**NOTE! this is not required for production deployment since we use Amazon RDS
+To install Postgress using RDS just follow the wizard in the RDS console (it's very easy!)**
 
 ```
 sudo apt-get -y install postgresql libpq-dev
