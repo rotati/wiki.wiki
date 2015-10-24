@@ -25,7 +25,7 @@ Rebooting your server
 sudo reboot
 ```
 
-### Step 2: Installing the following softwares
+### Step 2: Installing the following software
 
 ```
 sudo apt-get -y install curl git-core python-software-properties htop git-core curl build-essential zlib1g-dev libssl-dev libreadline6-dev libcurl4-openssl-dev
@@ -49,7 +49,8 @@ sudo apt-get -y update
 sudo apt-get -y install nodejs
 ```
 
-### Step 3: Installing Postgresql
+### Step 3: Installing Postgresql 
+## (note this is not required for production deployment since we use RDS)
 
 ```
 sudo apt-get -y install postgresql libpq-dev
