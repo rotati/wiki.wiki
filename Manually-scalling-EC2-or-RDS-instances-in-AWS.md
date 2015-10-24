@@ -15,6 +15,6 @@ When doing manual scaling like this, it's recommended to do at a low traffic tim
 1. Log into the AWS Console
 2. Select the RDS instance that you want to modify
 3. Under 'instance actions' menu select modify
-4. Select the new desired 'db instance class' and at the bottom of the form check 'apply imediately'
+4. Select the new desired 'db instance class' and at the bottom of the form check 'apply immediately'
 5. Click 'continue' and then 'modify db instance'
 6. Wait for a minute or two and its done!
