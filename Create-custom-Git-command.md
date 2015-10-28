@@ -25,7 +25,7 @@ Add the script to the file. Here is an example that runs some specs and then dep
       git filter-branch --subdirectory-filter _site/ -f
       git checkout source
       git push --all origin
-   fi
+    fi
 
 
 ## Step 3
