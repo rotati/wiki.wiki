@@ -23,6 +23,7 @@ For all new projects here is the process we should follow to get up and running 
 * Install Papertrail, Loggly, or other log synching/archiving solution.
 * Install breakman
 * Install rubycop
+* Install dotenv Gem
 * Add sitemap xml generator
 * Ensure all non 200 response code pages are branded to the clients specifications
 * Monitor the site using Binary Canary
