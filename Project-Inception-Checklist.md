@@ -9,7 +9,7 @@ For all new projects here is the process we should follow to get up and running 
 * Set up a Slack room and make sure all members of the project and client teams are invited.
 * Integrate new Git Pull Requests and Delivered Pivotal Tracker stories to the Slack channel
 * Make sure the time tracking and invoicing is set up in Harvest.
-* Build a Google spreadsheet with all project and client team members' names, roles, and contact info (email, phone) ­ share this spreadsheet with everyone.
+* Build a Google spreadsheet with all project and client team members' names, roles, and contact info (email, phone) -­ share this spreadsheet with everyone.
 * Set up a project report card spreadsheet.
 * Create a shared calendar and add important project dates and team outages.
 
@@ -33,5 +33,5 @@ For all new projects here is the process we should follow to get up and running 
 * Have a kickoff meeting with all of the stakeholders (client folks, implementation team, business owners, etc). Dedicate an hour, have lunch together afterwards.
 * Hold an internal inception meeting to discuss project risks, mitigations, answer questions and concerns, etc.
 * Make sure everyone involved has access to the project roadmap and understands the timelines.
-* Define a day­one deliverable. "What can we ship to staging or production on the first day of the project?"
-* Start a developer setup guide that can be used to on­board new team members. If possible, set up a Vagrant or Docker VM for the development environment.
+* Define a day­-one deliverable. "What can we ship to staging or production on the first day of the project?"
+* Start a developer setup guide that can be used to on-­board new team members. If possible, set up a Vagrant or Docker VM for the development environment.
