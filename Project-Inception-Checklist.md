@@ -1,4 +1,4 @@
-For all new projects here is the process we should follow to get up and running (based on: [https://www.devmynd.com/guidebooks/project­inception­checklist/](https://www.devmynd.com/guidebooks/project­inception­checklist/))
+For all new projects here is the process we should follow to get up and running (based on: [https://www.devmynd.com/guidebooks/project-inception-checklist/](https://www.devmynd.com/guidebooks/project-inception-checklist/))
 
 ###Project Management and Communication
 
