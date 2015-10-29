@@ -1,5 +1,5 @@
-For all new projects here is the process we should follow to get up and running (based on: [https://www.devmynd.com/guidebooks/project-inception-checklist/](https://www.devmynd.com/guidebooks/project-inception-checklist/))
-
+For all new projects here is the process we should follow to get up and running (based on:
+<a href="https://www.devmynd.com/guidebooks/project-inception-checklist/" target="_blank">https://www.devmynd.com/guidebooks/project-inception-checklist</a>)
 ###Project Management and Communication
 
 * Set up a Google Drive folder which can be shared amongst the project team and the client.
