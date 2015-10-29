@@ -24,6 +24,7 @@ For all new projects here is the process we should follow to get up and running 
 * Install breakman
 * Install rubycop
 * Install dotenv Gem
+* Install the latest version of Ruby
 * Add sitemap xml generator
 * Ensure all non 200 response code pages are branded to the clients specifications
 * Monitor the site using Binary Canary
