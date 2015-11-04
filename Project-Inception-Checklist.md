@@ -13,7 +13,6 @@ For all new projects here is the process we should follow to get up and running 
 * Set up a project report card spreadsheet.
 * Create a shared calendar and add important project dates and team outages.
 * Create an InVision account for sharing mockups with the client
-* Create a CodeShip account for CI builds
 
 ###Technical Tools
 
