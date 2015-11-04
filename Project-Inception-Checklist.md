@@ -25,6 +25,7 @@ For all new projects here is the process we should follow to get up and running 
 * Install rubycop
 * Install dotenv Gem
 * Install the latest version of Ruby
+* Setup staging and production S3 buckets and install asset sync
 * Add sitemap xml generator
 * Ensure all non 200 response code pages are branded to the clients specifications
 * Monitor the site using Binary Canary
