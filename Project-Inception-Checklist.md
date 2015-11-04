@@ -12,6 +12,8 @@ For all new projects here is the process we should follow to get up and running 
 * Build a Google spreadsheet with all project and client team members' names, roles, and contact info (email, phone) -­ share this spreadsheet with everyone.
 * Set up a project report card spreadsheet.
 * Create a shared calendar and add important project dates and team outages.
+* Create an InVision account for sharing mockups with the client
+* Create a CodeShip account for CI builds
 
 ###Technical Tools
 
