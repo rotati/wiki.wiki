@@ -148,6 +148,10 @@ Command above will install ruby version 2.2.0 and uses it as a default, and use 
 gem install passenger
 ```
 
+**_Note*_ If you're using Ruby 2.2.3 . Run the below command, otherwise skip it!**
+```
+sudo apt-get install libgmp3-dev
+```
 ##### Installing Nginx
 
 ```
