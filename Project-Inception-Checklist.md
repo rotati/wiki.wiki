@@ -31,7 +31,7 @@ For all new projects here is the process we should follow to get up and running 
 * Add sitemap xml generator
 * Ensure all non 200 response code pages are branded to the clients specifications
 * Monitor the site using Binary Canary
-* Set up an AWS account for the client with an IAM group for the project team.
+* Set up an AWS account for the client with an IAM group for the project team and set to receive billing notifications by email
 
 ###Practices
 
