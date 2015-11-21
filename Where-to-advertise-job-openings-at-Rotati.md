@@ -10,6 +10,7 @@
 * [BongThom](http://www.bongthom.com/)
 * [PelPrek](http://www.pelprek.com/)
 * [EverJobs](https://www.everjobs.com.kh/)
+* [Phnom Penh Post](http://www.phnompenhpost.com/jobs)
 
 ## Canada
 ## United Kingdom
