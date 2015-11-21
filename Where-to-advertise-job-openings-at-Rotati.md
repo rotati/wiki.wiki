@@ -12,6 +12,7 @@
 * [EverJobs](https://www.everjobs.com.kh/)
 * [Phnom Penh Post](http://www.phnompenhpost.com/jobs)
 * [CamHR](http://www.camhr.com/)
+* [HRInc](http://www.hrinc.com.kh/)
 
 ## Canada
 ## United Kingdom
