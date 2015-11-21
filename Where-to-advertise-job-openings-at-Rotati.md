@@ -11,6 +11,7 @@
 * [PelPrek](http://www.pelprek.com/)
 * [EverJobs](https://www.everjobs.com.kh/)
 * [Phnom Penh Post](http://www.phnompenhpost.com/jobs)
+* [CamHR](http://www.camhr.com/)
 
 ## Canada
 ## United Kingdom
