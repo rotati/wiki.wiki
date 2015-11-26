@@ -20,6 +20,6 @@
 
 ## Current Available Positions
 
-* [Senior Front End Developer](https://docs.google.com/document/d/1vG3Pj2v4VkSHseQPez53d7PXvcYzgS58PPWcXgPJ1u4/edit#heading=h.29i2agmv2o9z
+* [Senior Front End Developer](https://docs.google.com/document/d/1vG3Pj2v4VkSHseQPez53d7PXvcYzgS58PPWcXgPJ1u4/edit#heading=h.29i2agmv2o9z)
 * [Senior Back End Developer](https://docs.google.com/document/d/1QUr-0s7Xe98ZzqlIoVQhLGwVbMJPkHWb04_VRLSwyTo/edit#heading=h.29i2agmv2o9z)
 * [Technical Project Manager](https://docs.google.com/document/d/1IqCnuKImFekAsXBJiagUpsPnTEfdZUYUCgbWkf_BA5I/edit#heading=h.29i2agmv2o9z)
