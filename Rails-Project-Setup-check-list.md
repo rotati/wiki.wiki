@@ -10,6 +10,7 @@
 * [Select2](https://github.com/argerim/select2-rails) - Auto Complete select option
 * [Font Awesome](https://github.com/bokmann/font-awesome-rails) - font awesome for rails
 * [Dot Env](https://github.com/bkeepers/dotenv) - Environment Variable
+* [Draper](https://github.com/drapergem/draper) - Decorator
 
 ### Test
 * [Rspec](https://github.com/rspec/rspec-rails) - Rspec for testing
