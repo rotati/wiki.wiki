@@ -23,3 +23,6 @@ We will hold these events during one of 4 possible time slots. The presenters ca
 __Topic Ideas__
 
 * Online eCommerce Payment Gateways (using [Rotati Payment Solutions](http://www.rotati.com/services/paymentsolutions/))
+* Cameleon CMS - a Rails based alternative to Wordpress
+* Building native mobile apps using Ruby Motion
+* Building offline first mobile apps using Ionic and PouchDB
