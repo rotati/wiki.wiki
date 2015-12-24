@@ -19,3 +19,7 @@ We will hold these events during one of 4 possible time slots. The presenters ca
 * Weekday Evening 6pm - 7pm
 * Saturday Morning 10am - 12pm
 * Saturday Afternoon 2pm - 4pm
+
+__Topic Ideas__
+
+* Online eCommerce Payment Gateways (using [Rotati Payment Solutions](http://www.rotati.com/services/paymentsolutions/))
