@@ -15,7 +15,7 @@ Event Time Slots:
 
 We will hold these events during one of 4 possible time slots. The presenters can choose which is best for their schedule:
 
-* Afternoon 4pm - 5pm
-* Evening 6pm - 7pm
+* Weekday Afternoon 4pm - 5pm
+* Weekday Evening 6pm - 7pm
 * Saturday Morning 10am - 12pm
 * Saturday Afternoon 2pm - 4pm
