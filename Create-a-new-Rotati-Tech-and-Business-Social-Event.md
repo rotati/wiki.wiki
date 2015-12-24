@@ -11,7 +11,7 @@ Rotati Consulting will host a fortnightly 'Technology and Business Social Event'
 
 NOTE: Meanwhile the next presenter has 2 weeks to think about a topic and write a blog post for that topic
 
-Event Time Slots:
+__Event Time Slots__
 
 We will hold these events during one of 4 possible time slots. The presenters can choose which is best for their schedule:
 
