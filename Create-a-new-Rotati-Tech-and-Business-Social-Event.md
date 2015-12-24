@@ -4,4 +4,7 @@ Rotati Consulting will host a fortnightly 'Technology and Business Social Event'
 1. Publish a new blog post on the Rotati website blog and link to the Facebook event created in the previous step
 1. Tweet out the blog post on Rotati twitter feed. Anyone at Rotati using Twitter should re-tweet this to their followers.
 1. Share the Facebook event with everyone at Rotati
-1. Everyone at Rotati to share to their friends
+1. On slack ask everyone at Rotati to share the Facebook event with their friends
+1. The presenter of the event needs to prepare the slide deck using the Rotati slide templates and other material as necessary
+1. After the presentation, the presenter needs to give a feedback questionnaire to the audience so that we can improve these events
+1. The day after the event the presenter will randomly select the next presenter from the Rotati team
