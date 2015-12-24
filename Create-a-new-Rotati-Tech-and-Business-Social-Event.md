@@ -10,3 +10,12 @@ Rotati Consulting will host a fortnightly 'Technology and Business Social Event'
 1. After the presentation, the presenter needs to give a feedback questionnaire to the audience so that we can improve these events
 
 NOTE: Meanwhile the next presenter has 2 weeks to think about a topic and write a blog post for that topic
+
+Event Time Slots:
+
+We will hold these events during one of 4 possible time slots. The presenters can choose which is best for their schedule:
+
+* Afternoon 4pm - 5pm
+* Evening 6pm - 7pm
+* Saturday Morning 10am - 12pm
+* Saturday Afternoon 2pm - 4pm
