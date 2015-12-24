@@ -1,5 +1,6 @@
 Rotati Consulting will host a fortnightly 'Technology and Business Social Event' at Rotati Villa. In order to shout out this event to the world, we need to do the following:
 
+1. The current presenter (that is the person presenting at the event in 2 weeks time) will randomly select the next presenter (that is the person who is going to present in 4 weeks) from the Rotati team
 1. Create a new Facebook event for this under the Rotati Facebook page
 1. Publish a new blog post on the Rotati website blog and link to the Facebook event created in the previous step
 1. Tweet out the blog post on Rotati twitter feed. Anyone at Rotati using Twitter should re-tweet this to their followers.
@@ -7,4 +8,5 @@ Rotati Consulting will host a fortnightly 'Technology and Business Social Event'
 1. On slack ask everyone at Rotati to share the Facebook event with their friends
 1. The presenter of the event needs to prepare the slide deck using the Rotati slide templates and other material as necessary
 1. After the presentation, the presenter needs to give a feedback questionnaire to the audience so that we can improve these events
-1. The day after the event the presenter will randomly select the next presenter from the Rotati team
+
+NOTE: Meanwhile the next presenter has 2 weeks to think about a topic and write a blog post for that topic
