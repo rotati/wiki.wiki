@@ -293,6 +293,33 @@ sudo /opt/nginx/sbin/nginx
 
 Visit your public IP or domain and you should see your app is live.
 
-### Step 7: Ensure that all services restart when the server is rebooted
+### Step 7: Setup upstart script using foreman gem
+
+Setup upstart files:
+
+```
+rvmsudo bundle exec foreman export upstart /etc/init -a appname -u deployer --env=/var/.env --log=/var/log
+cat /etc/init/...
+```
+Note that in the /var/.env file you need to put all the environment variables for the application so they are picked up by the upstart script. For example some environment variables might be:
+
+```
+export RACK_ENV=production
+export RAILS_ENV=production
+etc...
+```
+
+View production logs:
+
+```
+sudo tail /var/log/upstart/appname-web-1.log
+```
+
+Start appname service (other commands e.g. stop follow a similar pattern)
+
+```
+sudo service appname start
+```
+### Step 8: Ensure that all services restart when the server is rebooted
 
 ## TODO - add details here
