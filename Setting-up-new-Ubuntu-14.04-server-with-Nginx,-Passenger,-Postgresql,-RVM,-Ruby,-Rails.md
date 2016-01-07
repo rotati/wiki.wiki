@@ -295,7 +295,7 @@ Visit your public IP or domain and you should see your app is live.
 
 ### Step 7: Setup upstart script using foreman gem
 
-Setup upstart files:
+If your project requires, setup upstart files:
 
 ```
 rvmsudo bundle exec foreman export upstart /etc/init -a appname -u deployer --env=/var/.env --log=/var/log
@@ -320,6 +320,11 @@ Start appname service (other commands e.g. stop follow a similar pattern)
 ```
 sudo service appname start
 ```
-### Step 8: Ensure that all services restart when the server is rebooted
+### Step 10: Ensure the server is locked down and secure!
+
+Follow the advice from [Amazon here](https://aws.amazon.com/items/1233?externalID=1233)
+
+
+### Step 9: Ensure that all services restart when the server is rebooted
 
 ## TODO - add details here
