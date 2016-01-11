@@ -320,7 +320,7 @@ Start appname service (other commands e.g. stop follow a similar pattern)
 ```
 sudo service appname start
 ```
-### Step 10: Ensure the server is locked down and secure!
+### Step 8: Ensure the server is locked down and secure!
 
 Follow the advice from [Amazon here](https://aws.amazon.com/items/1233?externalID=1233)
 
