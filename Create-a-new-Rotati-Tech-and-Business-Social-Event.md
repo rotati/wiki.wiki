@@ -28,3 +28,10 @@ __Topic Ideas__
 * [Cameleon CMS](http://camaleon.tuzitio.com/) - a Rails based alternative to Wordpress
 * Building native mobile apps using [Ruby Motion] (http://www.rubymotion.com/)
 * Building offline first mobile apps using Ionic and PouchDB
+
+__Guest Ideas__
+
+* PPLUG Meetup
+* PopUp Bar (Rotati Edition)
+* Sharevision 
+* Khmer Talks
