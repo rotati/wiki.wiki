@@ -49,17 +49,7 @@ sudo apt-get -y update
 sudo apt-get -y install nodejs
 ```
 
-### Step 3: Installing PostgreSQL
-
-***
-#### IMPORTANT!
-
-**PostgresSQL is NOT required for PRODUCTION deployment since we always use Amazon RDS.
-To install Postgres using RDS just follow the wizard in the RDS console (it's very easy!)**
-
-**However, in PRODUCTION we DO need the psql client tools which can be installed by running `apt-get install postgresql-client` and `sudo apt-get install libpq-dev` and go to straight to the next Step below (Step 4)**
-
-***
+### Step 3a: Installing PostgreSQL (STAGING ONLY)
 ```
 sudo apt-get -y install postgresql libpq-dev
 ```
@@ -95,6 +85,16 @@ Note: replace the `any_user` to the username you want to created, and change the
 create user any_user with password 'secret';
 ALTER USER any_user CREATEDB;
 ```
+### Step 3b: Installing PostgreSQL on RDS (PRODUCTION ONLY)
+
+In the PRODUCTION environment we use RDS for the database so we DON'T need to install PostgresSQL on the EC2 application server instance, however we DO need the psql client tools which can be installed by running `apt-get install postgresql-client` and `sudo apt-get install libpq-dev`.
+
+To install Postgres using RDS just follow the wizard in the RDS console and use the following settings:
+
+* AZ is off
+* Public access is disabled
+* Database server disk size is 10GB
+* Backup every day
 
 ### Step 4: Creating a new deployer user
 
