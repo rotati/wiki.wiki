@@ -91,10 +91,16 @@ In the PRODUCTION environment we use RDS for the database so we DON'T need to in
 
 To install Postgres using RDS just follow the wizard in the RDS console and use the following settings:
 
-* AZ is off
-* Public access is disabled
-* Database server disk size is 10GB
-* Backup every day
+* DB Engine Version: Latest Version of Postgres
+* DB Instance Class: db.t2.micro
+* Multi-AZ Deployment: NO
+* Storage Type: General Purpose (SSD)
+* Allocated Storage*: 5GB
+* DB Instance Identifier: (Use the project name)
+* Backup Retention Period: 7 days
+* Auto Minor Version Upgrade: Yes
+
+Other settings, use your judgment!
 
 ### Step 4: Creating a new deployer user
 
