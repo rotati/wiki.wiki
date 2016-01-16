@@ -328,8 +328,9 @@ sudo service appname start
 ```
 ### Step 8: Ensure the server is locked down and secure!
 
-Follow the advice from [Amazon here](https://aws.amazon.com/items/1233?externalID=1233)
-
+[AWS Security Best Practices](http://media.amazonwebservices.com/AWS_Security_Best_Practices.pdf)
+[Securing your EC2 Instance](http://aws.amazon.com/articles/1233/)
+[EC2 Security Groups](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-network-security.html)
 
 ### Step 9: Ensure that all services restart when the server is rebooted
 
