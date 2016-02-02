@@ -5,6 +5,7 @@ Here are some very powerful, off the shelf and ready to use Rails based applicat
 * [Open Project](https://github.com/opf/openproject)
 * [Redmine](https://github.com/redmine/redmine)
 * [Fulcrum](https://github.com/fulcrum-agile/fulcrum)
+* [Hours](https://github.com/DefactoSoftware/Hours)
 
 ## eCommerce
 
