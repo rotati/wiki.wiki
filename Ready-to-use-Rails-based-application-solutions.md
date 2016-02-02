@@ -25,3 +25,7 @@ Here are some very powerful, off the shelf and ready to use Rails based applicat
 ## Source Control
 
 * [Gitlab](https://github.com/gitlabhq/gitlabhq)
+
+## Error Logging
+
+* [Errbit](https://github.com/errbit/errbit)
