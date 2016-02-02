@@ -1,4 +1,4 @@
-Here are some very powerful, ready to use Rails based systems:
+Here are some very powerful, off the shelf and ready to use Rails based application solutions that we recommend:
 
 ## Project Management 
 
