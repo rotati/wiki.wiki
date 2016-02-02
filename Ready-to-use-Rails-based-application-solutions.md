@@ -21,3 +21,7 @@ Here are some very powerful, off the shelf and ready to use Rails based applicat
 ## ERP
 
 * [Bonsai](https://github.com/bonsaiERP/bonsaiERP)
+
+## Source Control
+
+* [Gitlab](https://github.com/gitlabhq/gitlabhq)
