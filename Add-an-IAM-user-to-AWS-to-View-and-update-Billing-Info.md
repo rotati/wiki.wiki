@@ -24,3 +24,6 @@ Here is the step by step process:
             }
         ]
     }
+
+3. Create a new group called 'accounts' and attach the 'ViewBiling' policy to it.
+4. Create a new user with the desired name and make them a member of the 'accounts' group
