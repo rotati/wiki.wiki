@@ -24,6 +24,10 @@ Here are some very powerful, off the shelf and ready to use Rails based applicat
 
 * [Bonsai](https://github.com/bonsaiERP/bonsaiERP)
 
+## Stock Management Systems
+
+* [Rails Inventory Management System (RIMS)](https://github.com/DamageStudios/rims) - NOTE: This has stopped development but we can fork and continue (gives us a head start if we need)
+
 ## Source Control
 
 * [Gitlab](https://github.com/gitlabhq/gitlabhq)
