@@ -229,6 +229,10 @@ http {
 
     #gzip  on;
     server {
+        return 403;
+    }
+
+    server {
       listen 80;
       server_name default _;
 
