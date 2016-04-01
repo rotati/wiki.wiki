@@ -347,6 +347,17 @@ Start appname service (other commands e.g. stop follow a similar pattern)
 ```
 sudo service appname start
 ```
+### Step 8: Ensure that you have all the required monitoring services setup for the application
+
+[Suggested Services for an Application](https://github.com/rotati/wiki/wiki/Rails-Project-Setup-check-list#production)
+
+Main services are: 
+
+* Error management handling using Errbit
+* User profiling and statistics monitoring using Google Analytics
+* Application performance monitoring using NewRelic
+* Server performance monitoring using CloudWatch
+
 ### Step 8: Ensure the server is locked down and secure!
 
 * [AWS Security Best Practices](http://media.amazonwebservices.com/AWS_Security_Best_Practices.pdf)
