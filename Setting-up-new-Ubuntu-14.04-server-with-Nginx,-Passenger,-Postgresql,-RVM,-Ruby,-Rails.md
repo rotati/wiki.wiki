@@ -1,5 +1,23 @@
 # Setting up new Ubuntu 14.04 server with Nginx, Passenger, Postgresql, RVM, Ruby, Rails
 
+### Step 0: Setting up the new EC2 instance
+
+* Launch the AWS instance. For Staging use t2.micro. For Prdocution use t2.small (and higher).
+* Configure the settings as per the wizard. Ensure to enable termination protection. Most other settings can remain unchanged.
+* Create a new security group for the server giving it a meaningful name (e.g. the name of the project). Open only the ports that are required which are generally HTTP, HTTPS and SSH. Ensure that SSH is only accessible from your current IP.
+* Verify the settings and launch the instance.
+* For Production servers only, create a new Elastic IP and accociate that to the new instance by right clicking on the new IP address and selecting 'Associate Address'
+* SSH into the server using the following command. Ensure that you have allowed your IP address in the SSH settings for the servers security group!
+```
+chmod 600 keypair.pem
+ssh -i keypair.pem ubuntu@new.elasitic.ip
+```
+* Add you and your admins SSH key(s) to the .ssh/authorized_keys file on the server. Log out of the server and then SSH back in using:
+```
+ssh ubuntu@new.elastic.ip
+```
+Continue with the server setup below.
+
 Everything in this document is assumed that you have already ssh into your ubuntu server, and you are currently on the remote server machine. 
 
 ### Step 1: Creating a swap memory (Skip this if your server memory is larger than 2GB)
