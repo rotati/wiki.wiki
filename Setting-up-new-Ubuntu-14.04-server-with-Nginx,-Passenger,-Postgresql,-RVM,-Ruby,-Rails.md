@@ -16,9 +16,8 @@ ssh -i keypair.pem ubuntu@new.elasitic.ip
 ```
 ssh ubuntu@new.elastic.ip
 ```
-Continue with the server setup below.
 
-Everything in this document is assumed that you have already ssh into your ubuntu server, and you are currently on the remote server machine. 
+Everything from now on assumes that you have already SSH into your ubuntu server, and you are currently on the remote server machine. 
 
 ### Step 1: Creating a swap memory (Skip this if your server memory is larger than 2GB)
 
