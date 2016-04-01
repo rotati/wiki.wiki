@@ -358,12 +358,12 @@ Main services are:
 * Application performance monitoring using NewRelic
 * Server performance monitoring using CloudWatch
 
-### Step 8: Ensure the server is locked down and secure!
+### Step 9: Ensure the server is locked down and secure!
 
 * [AWS Security Best Practices](http://media.amazonwebservices.com/AWS_Security_Best_Practices.pdf)
 * [Securing your EC2 Instance](http://aws.amazon.com/articles/1233/)
 * [EC2 Security Groups](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-network-security.html)
 
-### Step 9: Ensure that all services restart when the server is rebooted
+### Step 10: Ensure that all services restart when the server is rebooted
 
-## TODO - add details here
+__TODO - add details here__
