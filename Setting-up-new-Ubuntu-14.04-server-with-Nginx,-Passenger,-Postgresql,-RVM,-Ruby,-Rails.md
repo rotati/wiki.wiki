@@ -114,6 +114,7 @@ To install Postgres using RDS just follow the wizard in the RDS console and use 
 * Storage Type: General Purpose (SSD)
 * Allocated Storage*: 5GB
 * DB Instance Identifier: (Use the project name)
+* Availability Zone: (Use the same as the EC2 Instance that will connect to this database)
 * Backup Retention Period: 7 days
 * Auto Minor Version Upgrade: Yes
 
