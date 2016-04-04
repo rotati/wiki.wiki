@@ -120,6 +120,8 @@ To install Postgres using RDS just follow the wizard in the RDS console and use 
 
 Other settings, use your judgment!
 
+**NOTE** _You must make sure that security group in RDS accept your EC2 private IP (Not public IP)._
+
 ### Step 4: Creating a new deployer user
 
 Type the following command then enter the password for the new user (change 'deployer' to the username you desire):
