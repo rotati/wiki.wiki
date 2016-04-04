@@ -367,4 +367,9 @@ Main services are:
 
 ### Step 10: Ensure that all services restart when the server is rebooted
 
-__TODO - add details here__
+# before reboot
+    sudo initctl list | sort > ~/services_before_reboot
+    # reboot then run this
+    sudo initctl list | sort > ~/services_after_reboot
+    comm -3 ~/services_before_reboot ~/services_after_reboot
+    # if running services same then that comm returns zero lines else it will show differences
