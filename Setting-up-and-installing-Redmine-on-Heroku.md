@@ -1,6 +1,6 @@
 Redmine is a flexible project management web application. Written using the Ruby on Rails framework, it is cross-platform and cross-database.
 
-Redmine is open source and released under the terms of the [[GNU General Public License v2 (GPL).]]
+Redmine is open source and released under the terms of the [GNU General Public License v2 (GPL)](http://www.gnu.org/licenses/old-licenses/gpl-2.0.html).
  
 First you need to follow the following step:
 ### _Step 1_: **Create github repository**
