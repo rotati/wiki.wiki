@@ -15,7 +15,7 @@ After clone the empty repository then we have to extract our redmine zip file in
 ***
 Before you can deploy your rails project to heroku be make sure have create app on heroku. For this project we have create heroku app called rotati-redmine. If we go to heroku setting of your created app you will get the githup URL for this app. This URL will be use on .git/config file in order to allow you to push from your master directory of github to heroku/master repository. 
 
-`**.git/config**`
+`.git/config file`
 
     [core]
          repositoryformatversion = 0
