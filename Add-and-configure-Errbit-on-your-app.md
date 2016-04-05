@@ -50,6 +50,8 @@ In order to hide the app's key we need to change `config.project_key` value by u
 
 Be aware that you need to add AIRBRAKE_API_KEY=whatever_your_config.project_key in ENV file of your staging or production server.
 
+To make sure that your configuration is working, you can use `rake airbrake:test` in console.
+
 That all what you have to do !
 
 Enjoy your errors catcher :dancers: 
