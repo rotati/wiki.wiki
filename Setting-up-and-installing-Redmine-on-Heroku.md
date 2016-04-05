@@ -17,30 +17,17 @@ Before you can deploy your rails project to heroku be make sure have create app 
 
 `**.git/config**`
 
-`[core]`
-
-	`repositoryformatversion = 0`
-
-	`filemode = true`
-
-	`bare = false`
-
-	`logallrefupdates = true`
-
-`[remote "origin"]`
-
-	`url = git@github.com:rotati/errbit.git`
-
-	`fetch = +refs/heads/*:refs/remotes/origin/*`
-
-`[remote "heroku"]`
-
-  `url = https://git.heroku.com/rotati-errbit.git`
-
-  `fetch=+refs/heads/*:refs/remotes/heroku/*`
-
-`[branch "master"]`
-
-	`remote = origin`
-
-	`merge = refs/heads/master`
+    [core]
+         repositoryformatversion = 0
+         filemode = true
+         bare = false
+         logallrefupdates = true
+    [remote "origin"]
+         url = git@github.com:rotati/errbit.git
+         fetch = +refs/heads/*:refs/remotes/origin/*
+    [remote "heroku"]
+         url = https://git.heroku.com/rotati-errbit.git
+         fetch=+refs/heads/*:refs/remotes/heroku/*
+    [branch "master"]
+         remote = origin
+         merge = refs/heads/master
