@@ -17,30 +17,30 @@ Before you can deploy your rails project to heroku be make sure have create app 
 
 .git/config
 
-`[core]
+`[core]`
 
-	repositoryformatversion = 0
+	`repositoryformatversion = 0`
 
-	filemode = true
+	`filemode = true`
 
-	bare = false
+	`bare = false`
 
-	logallrefupdates = true
+	`logallrefupdates = true`
 
-[remote "origin"]
+`[remote "origin"]`
 
-	url = git@github.com:rotati/redmine.git
+	`url = git@github.com:rotati/redmine.git`
 
-	fetch = +refs/heads/*:refs/remotes/origin/*
+	`fetch = +refs/heads/*:refs/remotes/origin/*`
 
-[remote "heroku"]
+`[remote "heroku"]`
 
-  url = git@heroku.com:rotati-redmine.git
+  `url = git@heroku.com:rotati-redmine.git`
 
-  fetch=+refs/heads/*:refs/remotes/heroku/*
+  `fetch=+refs/heads/*:refs/remotes/heroku/*`
 
-[branch "master"]
+`[branch "master"]`
 
-	remote = origin
+	`remote = origin`
 
-	merge = refs/heads/master`
+	`merge = refs/heads/master`
