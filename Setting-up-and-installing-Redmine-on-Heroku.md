@@ -31,3 +31,9 @@ Before you can deploy your rails project to heroku be make sure have create app 
     [branch "master"]
          remote = origin
          merge = refs/heads/master
+
+Then we can use git command to deploy our app on heroku:
+
+    $ git add .
+    $ git commit -m 'something better'
+    $ git push heroku master
