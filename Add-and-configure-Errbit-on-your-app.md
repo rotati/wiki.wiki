@@ -1,6 +1,4 @@
-Go to you app on Errbit with this [Link](http://errbit.rotati.com) and login with your errbit account, then click on the project that you want to monitor. 
-
-You will see something like this: 
+Go to you app on Errbit with this [Link](http://errbit.rotati.com) and login with your errbit account, then you can create a new app on Errbit. After app was successfully created you will see something as below: 
 
 ## No errors have been caught yet, make sure you setup your app
 
