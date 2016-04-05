@@ -1,4 +1,4 @@
-Go to you app on Errbit with this [Link](http://errbit.rotati.com) and login with your errbit account, then you can create a new app on Errbit. After app was successfully created you will see something as below: 
+Go to you app on Errbit with this URL [http://errbit.rotati.com](http://errbit.rotati.com) and login with your errbit account, then you can create a new app on Errbit. After app was successfully created you will see something as below: 
 
 ## No errors have been caught yet, make sure you setup your app
 
@@ -57,4 +57,3 @@ That all what you have to do !
 Enjoy your errors catcher :dancers: 
 
 Happy Coding :dancer: 
-
