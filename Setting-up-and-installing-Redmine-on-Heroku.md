@@ -26,10 +26,10 @@ Before you can deploy your rails project to heroku be make sure have create app 
          bare = false
          logallrefupdates = true
     [remote "origin"]
-         url = git@github.com:rotati/errbit.git
+         url = git@github.com:rotati/redmine.git
          fetch = +refs/heads/*:refs/remotes/origin/*
     [remote "heroku"]
-         url = https://git.heroku.com/rotati-errbit.git
+         url = https://git.heroku.com/rotati-redmine.git
          fetch=+refs/heads/*:refs/remotes/heroku/*
     [branch "master"]
          remote = origin
@@ -40,3 +40,63 @@ Then we can use git command to deploy our app on heroku:
     $ git add .
     $ git commit -m 'something better'
     $ git push heroku master
+
+### _Step 4_: **configuration for SMTP mailer (optional)**
+***
+We have to add the configuration to configuration.yml with Amazon SES account as below:
+
+`config/configuration.yml`
+
+    default:
+        email_delivery:
+            delivery_method: :smtp
+            smtp_settings:
+                enable_starttls_auto: true
+                address: <%= ENV['AWS_SES_ADDRESS'] %>
+                port: 465
+                ssl: true
+                domain: <%= ENV['DOMAIN'] %>
+                authentication: :login
+                user_name: <%= ENV['AWS_SES_USERNAME'] %>
+                password: <%= ENV['AWS_SES_PASSWORD'] %>
+
+Noted: All Amazon SES credential should place on heroku env variables.
+
+### _Step 5_: **Permanently store all attachments on Amazon S3 (optional)**
+***
+
+There is a great plugin for Redmine files upload to Amazon S3, it's called remine_s3 plugin. See the full source code and configuration [Here](https://github.com/redcloak/redmine_s3).
+
+What we have to do just follow the instruction with the link above. The main part is configure for config/s3.yml. See the configuration below: 
+
+    production:
+        access_key_id: <%= ENV['AWS_ACCESS_KEY_ID'] %>
+        secret_access_key: <%= ENV['AWS_SECRET_ACCESS_KEY'] %>
+        bucket: <%= ENV['S3_BUCKET_NAME'] %>
+        region: 'ap-southeast-1'
+        folder: 'attachments'
+        endpoint: 's3-ap-southeast-1.amazonaws.com'
+        secure: false
+        private: false
+        expires: 1000
+        proxy: false
+        thumb_folder: 'tmp'
+
+    development:
+        access_key_id: <%= ENV['AWS_ACCESS_KEY_ID'] %>
+        secret_access_key: <%= ENV['AWS_SECRET_ACCESS_KEY'] %>
+        bucket: <%= ENV['S3_BUCKET_NAME'] %>
+        region: 'us-west-2'
+        folder: 'attachments'
+        endpoint: 's3.amazonaws.com'
+        secure: false
+        private: false
+        expires: 1000
+        proxy: false
+        thumb_folder: 'tmp'
+
+    # Uncomment this to run plugin tests with standart redmine script
+    # test:
+    #   access_key_id:
+    #   secret_access_key:
+    #   bucket:
