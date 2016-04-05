@@ -44,7 +44,7 @@ Even this addon is a free version but make sure that the app you have created on
 
 _FYI_: There is also an implement which fork from errbit/errbit repository that migrate from MongoDB to Postgresql database backend, but that repository seem to be very old. If you want to more detail please see this [Link](https://github.com/Undev/errbit/tree/pg-upstream)
 
-Before you can make git commands to push to heroku:
+Before you can make git command below:
 
     $ git add .
     $ git commit -m 'make it better'
@@ -64,7 +64,7 @@ You have to add some necessaries env variables on Heroku. They are listed as bel
     GITHUB_URL=https://github.com
     DEVISE_MODULES='[database_authenticatable,recoverable,rememberable,trackable,validatable,omniauthable]'
 
-In order to enable SMTP mailer active in your errbit project you have to configure SMTP env variables as below:
+In order to enable SMTP mailer active in your errbit app you have to configure SMTP env variables on Heroku as below:
 
     EMAIL_DELIVERY_METHOD=smtp
     SMTP_SERVER=your_smtp_server_address
@@ -107,4 +107,16 @@ After added:
             }
        end
 
+
+Now we are ready to use these three git commands:
+
+    $ git add .
+    $ git commit -m 'make it better'
+    $ git push heroku master
+
+
+Enjoy your errors catcher !
+Cheers :dancer: 
+
+Happy coding
 
