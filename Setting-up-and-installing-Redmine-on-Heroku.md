@@ -86,9 +86,9 @@ What we have to do just follow the instruction with the link above. The main par
         access_key_id: <%= ENV['AWS_ACCESS_KEY_ID'] %>
         secret_access_key: <%= ENV['AWS_SECRET_ACCESS_KEY'] %>
         bucket: <%= ENV['S3_BUCKET_NAME'] %>
-        region: 'us-west-2'
+        region: 'ap-southeast-1'
         folder: 'attachments'
-        endpoint: 's3.amazonaws.com'
+        endpoint: 's3-ap-southeast-1.amazonaws.com'
         secure: false
         private: false
         expires: 1000
@@ -100,3 +100,5 @@ What we have to do just follow the instruction with the link above. The main par
     #   access_key_id:
     #   secret_access_key:
     #   bucket:
+
+Note: Be aware of you have AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, and S3_BUCKET_NAME env variables on Heroku. Also noted that region and endpoint is for heroku server witch hosted in Singapore. 
