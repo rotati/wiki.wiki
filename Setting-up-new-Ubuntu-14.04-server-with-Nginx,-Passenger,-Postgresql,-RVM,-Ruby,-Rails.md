@@ -328,7 +328,7 @@ Visit your public IP or domain and you should see your app is live.
 If your project requires, setup upstart files:
 
 ```
-rvmsudo bundle exec foreman export upstart /etc/init -a appname -u deployer --env=/var/.env --log=/var/log
+rvmsudo foreman export upstart /etc/init -a appname -u deployer --env=/var/.env --log=/var/log
 cat /etc/init/...
 ```
 Note that in the /var/.env file you need to put all the environment variables for the application so they are picked up by the upstart script. For example some environment variables might be:
@@ -369,9 +369,33 @@ Main services are:
 
 ### Step 10: Ensure that all services restart when the server is rebooted
 
-    # before reboot
-    sudo initctl list | sort > ~/services_before_reboot
-    # reboot then run this
-    sudo initctl list | sort > ~/services_after_reboot
-    comm -3 ~/services_before_reboot ~/services_after_reboot
-    # if running services same then that comm returns zero lines else it will show differences
+ **Go to init.d folder (place where linux execute when server started)**
+
+ `cd /etc/init.d`
+
+ **Create service file to run on boot**
+
+  `sudo vim service-name.sh`
+
+ _In **service-name.sh** file, place code we want to make it run_
+   Eg:
+     ```
+      #!/bin/bash  
+
+      # this script starts the nginx process attached to passenger  
+
+      sudo /opt/nginx/sbin/nginx
+
+      ```
+
+ **Make the file executable**
+
+   `sudo chmod +x  /etc/init.d/service-name.sh`
+
+ **You can test if the file run correctly by running the script**
+
+   `sudo /etc/init.d/service-name.sh`
+
+ **Update it to make changes**
+
+   `sudo update-rc.d service-name.sh defaults`
