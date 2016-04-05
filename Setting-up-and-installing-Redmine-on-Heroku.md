@@ -99,4 +99,4 @@ What we have to do just follow the instruction with the link above. The main par
     #   secret_access_key:
     #   bucket:
 
-Note: Be aware of you have AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, and S3_BUCKET_NAME env variables on Heroku. Also noted that region and endpoint is for heroku server witch hosted in Singapore. 
+Note: Be aware to put all env variables such as AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, and S3_BUCKET_NAME on Heroku env variables. Also noted that **region** and **endpoint** is for heroku server witch hosted in Singapore. 
