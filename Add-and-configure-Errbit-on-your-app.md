@@ -18,7 +18,7 @@ _**Step 3. Create an errbit.rb file under config/initializers with the following
     end
     #ignore error catcher for 404 page not found
     Airbrake.add_filter do |notice|
-        if notice[:errors].any? { |error| error[:type] == 'ActiveRecord::RecordNotFound' }
+        if notice[:errors].any? { |error| error[:type] == 'ActiveRecord::RecordNotFound' || error[:type] =='ActionController::RoutingError' }
             notice.ignore!
         end
     end
