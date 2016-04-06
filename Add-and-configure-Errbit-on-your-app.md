@@ -31,10 +31,14 @@ _**Step 2. Create an errbit.rb file under config/initializers with the following
         config.project_id = true
         config.project_key = ENV['AIRBRAKE_API_KEY']
     end
-    
-_Note_: You need to set the AIRBAKE_API_KEY environment variable in your project .env file. You can find this value from the app that you have created in Errbit. 
 
-_Note_: Airbrake has no ability to automatically detect the environment the error occurs in unless you add an extra ENV variable on your server like so: RACK_ENV=staging | production.
+_**Step 3. Setting your environment variables on your server(s)**_    
+
+1. You need to set the AIRBAKE_API_KEY environment variable in your project .env file. You can find this value from the app that you have created in Errbit. 
+
+2. You need to set the RACK_ENV=staging | production variable directly on your staging or production server so that Errbit can notify you which environment the error occurred.
+
+_**Step 4. Testing your applications Errbit setup**_  
 
 To make sure that your configuration is working, you can use `rake airbrake:test` in console. If the errors is sent to you app on Errbit so everything is just working fine.
 
