@@ -38,7 +38,7 @@ We can do it by just simply copy and paste the above Airbrake configure to errbi
         config.project_key = '36a187d3f1f603779cbff9489c3f99d8'
     end
     
-The `config.prject_key` is unique to every app that your have created on Errbit. So, your app's key would be different from the above key. 
+The `config.prject_key` is unique to every app that you have created on Errbit. So, your app's key would be different from the above key. 
 
 In order to hide the app's key we need to change `config.project_key` value by using ENV as below:
     
