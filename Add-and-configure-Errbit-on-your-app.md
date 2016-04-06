@@ -1,4 +1,4 @@
-Go to you app on Errbit with this URL [http://errbit.rotati.com](http://errbit.rotati.com) and login with your errbit account, then you can create a new app on Errbit. After app was successfully created you will see something as below: 
+Go to you app on Errbit with this URL [http://errbit.rotati.com](http://errbit.rotati.com) and login with your errbit account, then you can create a new app on Errbit errors catcher. After the app was successfully created you will see something as below: 
 
 ## No errors have been caught yet, make sure you setup your app
 
@@ -22,7 +22,7 @@ _**Step 1. You need to add airbrake gem to your Gemfile**_
 
     `gem 'airbrake','~>5.0'`
 
-_Note_: if you want airbrake run without any errors on staging or production, you need to specify `airbrake gem` in group of staging and production in Gemfile file as below:
+_Note_: You need to specify `airbrake gem` in group of staging and production in Gemfile file as below:
 
     group :staging, :production do
         gem 'aribrake', '~>5.0'
@@ -48,7 +48,9 @@ In order to hide the app's key we need to change `config.project_key` value by u
         config.project_key = ENV['AIRBRAKE_API_KEY']
     end
 
-Be aware that you need to add AIRBRAKE_API_KEY=whatever_your_config.project_key in ENV file of your staging or production server.
+Be aware that you need to  add AIRBRAKE_API_KEY=whatever_your_config.project_key in ENV file of your staging or production server.
+
+_Note_: Airbrake has no ability to detect staging or production errors unless you need to add an extra ENV variable called RACK_ENV=staging or production.
 
 To make sure that your configuration is working, you can use `rake airbrake:test` in console. If the errors is sent to you app on Errbit so everything is just working fine.
 
