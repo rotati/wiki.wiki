@@ -33,7 +33,7 @@ _**Step 4. Setting your environment variables on your server(s)**_
 
 _**Step 5. Testing your applications Errbit setup**_  
 
-To make sure that your configuration is working, you can use `rake airbrake:test` in console. If the errors is sent to you app on Errbit so everything is just working fine.
+To make sure that your configuration is working, you can use `rake airbrake:test` in console. If the error is sent to you app on Errbit so everything is just working fine.
 
 That all what you have to do!
 
