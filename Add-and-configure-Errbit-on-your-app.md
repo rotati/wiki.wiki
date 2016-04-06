@@ -48,7 +48,7 @@ In order to hide the app's key we need to change `config.project_key` value by u
         config.project_key = ENV['AIRBRAKE_API_KEY']
     end
 
-Be aware that you need to  add AIRBRAKE_API_KEY=whatever_your_config.project_key (in this configuration key is 36a187d3f1f603779cbff9489c3f99d8) in ENV file of your staging or production server.
+Be aware that you need to  add AIRBRAKE_API_KEY=whatever_your_config.project_key (i.e in this configuration key is 36a187d3f1f603779cbff9489c3f99d8) in ENV file of your staging or production server.
 
 _Note_: Airbrake has no ability to detect staging or production errors unless you need to add an extra ENV variable called RACK_ENV=staging or production.
 
