@@ -18,7 +18,7 @@ _**Step 3. Create an errbit.rb file under config/initializers with the following
 
 _**Step 4. Setting your environment variables on your server(s)**_    
 
-1. You need to set the AIRBAKE_API_KEY environment variable in your project .env file. You can find this value from the app that you have created in Errbit. 
+1. You need to set the AIRBAKE_API_KEY environment variable in your project .env file. You can find this value from the app that you have created in Errbit (see Step 1). You will also need to add this environment variable manually to your server(s).
 
 2. You need to set the RACK_ENV=staging | production variable directly on your staging or production server so that Errbit can notify you which environment the error occurred.
 
