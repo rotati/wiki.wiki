@@ -14,6 +14,12 @@ _**Step 3. Create an errbit.rb file under config/initializers with the following
         config.host = 'http://errbit.rotati.com'
         config.project_id = true
         config.project_key = ENV['AIRBRAKE_API_KEY']
+        config.environment = ENV['RACK_ENV']
+    end
+    Airbrake.add_filter do |notice|
+        if notice[:errors].any? { |error| error[:type] == 'ActiveRecord::RecordNotFound' }
+            notice.ignore!
+        end
     end
 
 _**Step 4. Setting your environment variables on your server(s)**_    
