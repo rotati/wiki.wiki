@@ -15,7 +15,7 @@ _**Step 3. Create an errbit.rb file under config/initializers with the following
             config.host = 'http://errbit.rotati.com'
             config.project_id = true
             config.project_key = ENV['AIRBRAKE_API_KEY']
-            config.environment = ENV['RACK_ENV']
+            config.environment = Rails.env
         end
         #ignore error catcher for 404 page not found
         Airbrake.add_filter do |notice|
