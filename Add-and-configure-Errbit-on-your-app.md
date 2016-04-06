@@ -10,16 +10,18 @@ _**Step 2. You need to add the airbrake gem to your Staging and Production group
 
 _**Step 3. Create an errbit.rb file under config/initializers with the following code:**_
 
-    Airbrake.configure do |config|
-        config.host = 'http://errbit.rotati.com'
-        config.project_id = true
-        config.project_key = ENV['AIRBRAKE_API_KEY']
-        config.environment = ENV['RACK_ENV']
-    end
-    #ignore error catcher for 404 page not found
-    Airbrake.add_filter do |notice|
-        if notice[:errors].any? { |error| error[:type] == 'ActiveRecord::RecordNotFound' || error[:type] =='ActionController::RoutingError' }
-            notice.ignore!
+    if Rails.env.staging? || Rails.env.production?
+        Airbrake.configure do |config|
+            config.host = 'http://errbit.rotati.com'
+            config.project_id = true
+            config.project_key = ENV['AIRBRAKE_API_KEY']
+            config.environment = ENV['RACK_ENV']
+        end
+        #ignore error catcher for 404 page not found
+        Airbrake.add_filter do |notice|
+            if notice[:errors].any? { |error| error[:type] == 'ActiveRecord::RecordNotFound' || error[:type] =='ActionController::RoutingError' }
+                notice.ignore!
+            end
         end
     end
 
