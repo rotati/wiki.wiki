@@ -5,7 +5,7 @@ Go to your app on Errbit with this URL [http://errbit.rotati.com](http://errbit.
 _**Step 2. You need to add the airbrake gem to your Staging and Production group of your applications Gemfile like so:**_
 
     group :staging, :production do
-        gem 'aribrake', '~>5.0'
+        gem 'airbrake', '~>5.0'
     end
 
 _**Step 3. Create an errbit.rb file under config/initializers with the following code:**_
