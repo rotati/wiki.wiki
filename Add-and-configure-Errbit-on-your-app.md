@@ -16,6 +16,7 @@ _**Step 3. Create an errbit.rb file under config/initializers with the following
         config.project_key = ENV['AIRBRAKE_API_KEY']
         config.environment = ENV['RACK_ENV']
     end
+    #ignore error catcher for 404 page not found
     Airbrake.add_filter do |notice|
         if notice[:errors].any? { |error| error[:type] == 'ActiveRecord::RecordNotFound' }
             notice.ignore!
