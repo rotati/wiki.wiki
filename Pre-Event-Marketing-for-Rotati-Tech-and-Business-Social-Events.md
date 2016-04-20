@@ -1,19 +1,20 @@
 Rotati Consulting will host a regular 'Technology and Business Social Event' at Rotati Villa. In order to shout out this event to the world, we need to do the following:
 
+1. Create the event descripton text in Khmer and English in a Google Doc
+1. Share with Darren and the guest speaker (if there is one) to check the post content before publishing
 1. Publish a new blog post on the Rotati website blog
-1. Ask Darren to check the post content before continuing to the next step
 1. Create a new Facebook event for this under the Rotati Facebook page and link to the blog post
 1. Add a link to the Facebook event created on the Blog post
-1. Create an article for the event under our LinkedIN page
+1. Create an article for the event under our LinkedIN Company page
 1. Send out the event to our mailing list in MailChimp by creating a new campaign and copy the event text into there
-1. Tweet out the blog post on Rotati twitter feed. Anyone at Rotati using Twitter should re-tweet this to their followers
+1. Tweet out the blog post on Rotati twitter feed. 
 1. Share the Facebook event with everyone at Rotati
-1. On slack ask everyone at Rotati to share the Facebook event with their friends
+1. On Slack ask everyone at Rotati to share the Facebook event and re-tweet the tweet to their friends and followers
 1. Promote the event via partner sites such as Impact Hub, Development Innovations, CoLab, Phnom Penh Week, Bongthom etc
 1. The presenter of the event needs to prepare the slide deck using the Rotati slide templates and other material as necessary
 1. After the presentation, the presenter needs to give a feedback questionnaire to the audience so that we can improve these events
 
-NOTE: Meanwhile the next presenter has 2 weeks to think about a topic and write a blog post for that topic
+NOTE: Meanwhile the next presenter has to think about a topic and write a blog post for that topic
 
 __Event Time Slots__
 
