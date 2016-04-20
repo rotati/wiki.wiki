@@ -1,4 +1,4 @@
-Rotati Consulting will host a fortnightly 'Technology and Business Social Event' at Rotati Villa. In order to shout out this event to the world, we need to do the following:
+Rotati Consulting will host a regular 'Technology and Business Social Event' at Rotati Villa. In order to shout out this event to the world, we need to do the following:
 
 1. The current presenter (that is the person presenting at the event in 2 weeks time) will randomly select the next presenter (that is the person who is going to present in 4 weeks) from the Rotati team
 1. Publish a new blog post on the Rotati website blog 
