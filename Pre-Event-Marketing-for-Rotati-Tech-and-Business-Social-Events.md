@@ -10,7 +10,7 @@ Rotati Consulting will host a regular 'Technology and Business Social Event' at 
 1. Tweet out the blog post on Rotati twitter feed. 
 1. Share the Facebook event with everyone at Rotati
 1. On Slack ask everyone at Rotati to share the Facebook event and re-tweet the tweet to their friends and followers
-1. Promote the event via partner sites such as Impact Hub, Development Innovations, CoLab, Phnom Penh Week, Bongthom etc
+1. Promote the event via partner sites such as Impact Hub, Development Innovations (email Tongngy Kaing), CoLab (email Samday Muy), Phnom Penh Week (submit via website), Bongthom (submit via website)
 1. The presenter of the event needs to prepare the slide deck using the Rotati slide templates and other material as necessary
 1. After the presentation, the presenter needs to give a feedback questionnaire to the audience so that we can improve these events
 
