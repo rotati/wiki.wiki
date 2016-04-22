@@ -7,8 +7,7 @@ Rotati Consulting will host a regular 'Technology and Business Social Event' at 
 1. Add a link to the Facebook event created on the Blog post
 1. Create an article for the event under our LinkedIN Company page
 1. Send out the event to our mailing list in MailChimp by creating a new campaign and copy the event text into there
-1. Tweet out the blog post on Rotati twitter feed. Format the tweet text as follows: 
-TITLE, DATE/TIME, LOCATION. Details here: SHORT URL. (Use Goolge URL shorten er to produce the short URL: https://goo.gl/)
+1. Tweet out the blog post on Rotati twitter feed. Format the tweet text as follows: **TITLE, DATE/TIME, LOCATION. Details here: SHORT URL** (Use Goolge URL shorten er to produce the short URL: https://goo.gl/). Here is an example Tweet: 
 1. Share the Facebook event with everyone at Rotati
 1. On Slack ask everyone at Rotati to share the Facebook event and re-tweet the tweet to their friends and followers
 1. Promote the event via partner sites such as Impact Hub, Development Innovations (email Tongngy Kaing), CoLab (email Samday Muy), Phnom Penh Week (submit via website), Bongthom (submit via website)
