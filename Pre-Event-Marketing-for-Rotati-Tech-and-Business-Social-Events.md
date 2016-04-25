@@ -1,7 +1,8 @@
 Rotati Consulting will host a regular 'Technology and Business Social Event' at Rotati Villa. In order to shout out this event to the world, we need to do the following:
 
-1. Create the event descripton text in Khmer and English in a Google Doc
+1. Create the event descripton text in English (and Khmer when the English is approved) in a Google Doc
 1. Share with Darren and the guest speaker (if there is one) to check the post content before publishing
+1. Create a custom image to be used with the event
 1. Publish a new blog post on the Rotati website blog
 1. Create a new Facebook event for this under the Rotati Facebook page and link to the blog post
 1. Add a link to the Facebook event created on the Blog post
