@@ -27,7 +27,7 @@ We will hold these events during one of 4 possible time slots. The presenters ca
 
 __Topic Ideas__
 
-* Online eCommerce Payment Gateways (using [Rotati Payment Solutions](http://www.rotati.com/services/paymentsolutions/))
+* Online eCommerce Payment Gateways (using [Rotati Payment Solutions](http://www.rotatipay.com))
 * Introduction to the [Wolfram Programming Language](http://www.wolfram.com/language/fast-introduction-for-programmers/interactive-usage/)
 * [Cameleon CMS](http://camaleon.tuzitio.com/) - a Rails based alternative to Wordpress
 * Building native mobile apps using [Ruby Motion] (http://www.rubymotion.com/)
