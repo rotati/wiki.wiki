@@ -33,6 +33,7 @@ __Topic Ideas__
 * [Cameleon CMS](http://camaleon.tuzitio.com/) - a Rails based alternative to Wordpress
 * Building native mobile apps using [Ruby Motion] (http://www.rubymotion.com/)
 * Building offline first mobile apps using Ionic and PouchDB
+* How to train, hire and keep your software developers!
 
 __Guest Ideas__
 
