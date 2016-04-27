@@ -53,6 +53,38 @@ AMI is an image file which is used to be a template to generate new servers
 
 2. In the Configure scaling policies page, select **Use scaling policies to adjust the capacity of this group**
 
-3. Scale policies content with 2 sections, **Increase Group Size** and **Decrease Group Size**, should be show. In **Increase Group Size** section, **Add new alarm**. A **Create Alarm** popup should appear. 
-In the popup, deselect **Send notification to**. 
+3. Scale policies content with 2 sections, **Increase Group Size** and **Decrease Group Size**, should be show. In **Increase Group Size** section, **Add new alarm**. A **Create Alarm** popup should appear. Follow the following config:
 
+    * Deselect **Send notification to**.
+    * Whenever: Average
+    * of: CPU Utilization
+    * Is: >=
+    * 10 Percent
+    * Name of alarm: **scale-up**
+
+  Then click Create Alarm. Now you have created an alarm system and applied **Increase Group Size** policy. 
+
+4. The popup should disappear, and the **Execute policy when** should be automatically assigned to: **scale-up**. 
+
+  Set **Taken the action**: **Add** **1** **instances** when **10** <= CPUUtilization < +infinity. 
+  
+  The above config means **Launch a new instance(where instance type is the type you specified in Step 2, point number 5) when CPU usage is equal or higher than 10% for 5 minutes**
+
+5. You have already setup a config to scale up when the CPU usage is facing a specific condition within the period of time. Now let setup the scale down policy.
+  
+  Under **Decrease Group Size** section, click **Add new alarm**. Follow the following config:
+
+    * Deselect **Send notification to**.
+    * Whenever: Average
+    * of: CPU Utilization
+    * Is: <
+    * 5 Percent
+    * Name of alarm: **scale-down**
+
+  Then click Create Alarm. Now you have created an alarm system and applied **Decrease Group Size** policy. 
+
+4. The popup should disappear, and the **Execute policy when** should be automatically assigned to: **scale-down**. 
+
+  Set **Taken the action**: **Remove** **1** **instances** when **5** >= CPUUtilization > -infinity. 
+
+    
