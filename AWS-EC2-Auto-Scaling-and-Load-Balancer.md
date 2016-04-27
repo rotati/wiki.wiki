@@ -6,3 +6,9 @@ Auto Scaling is a feature in Amazon EC2 which helps you maintain application ava
 
 2. You got one basic [EC2 instance setup](https://github.com/rotati/wiki/wiki/Setting-up-new-Ubuntu-14.04-server-with-Nginx,-Passenger,-Postgresql,-RVM,-Ruby,-Rails) and running
 
+3. You already login and is currently on the EC2 Home page
+
+### Step 1: Create AMI
+
+
+
