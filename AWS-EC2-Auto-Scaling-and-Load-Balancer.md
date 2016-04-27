@@ -10,5 +10,11 @@ Auto Scaling is a feature in Amazon EC2 which helps you maintain application ava
 
 ### Step 1: Create AMI
 
+1. From the left navigation menu under INSTANCES, select **Instances**
+
+2. On the right panel, on the instance list, select the instance which you want to be automatically scale
+
+3. Right click on the instance and choose **Image** -> **Create Image**
+
 
 
