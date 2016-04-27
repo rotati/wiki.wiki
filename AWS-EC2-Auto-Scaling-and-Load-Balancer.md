@@ -83,8 +83,12 @@ AMI is an image file which is used to be a template to generate new servers
 
   Then click Create Alarm. Now you have created an alarm system and applied **Decrease Group Size** policy. 
 
-4. The popup should disappear, and the **Execute policy when** should be automatically assigned to: **scale-down**. 
+6. The popup should disappear, and the **Execute policy when** should be automatically assigned to: **scale-down**. 
 
   Set **Taken the action**: **Remove** **1** **instances** when **5** >= CPUUtilization > -infinity. 
 
-    
+  The above config means **Remove one instance when CPU usage is less than 5% for 5 minutes**
+
+  You should be done creating policies for scaling up/down. Click **Review**
+
+7. You should be on the **Review** page, click **Create Auto Scaling group**. Wait for a several seconds, and your auto scaling group should be done, and the **Successfully created Auto Scaling group** should appear. Click **Done** button to visit your current auto scaling group.
