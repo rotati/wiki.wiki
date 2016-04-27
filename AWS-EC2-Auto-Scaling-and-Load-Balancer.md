@@ -47,4 +47,12 @@ AMI is an image file which is used to be a template to generate new servers
 
 9. You should be on Review page now, click **Create launch configuration** button. A key pair selection popup should appear. From the first dropdown, select **Choose an existing key pair**. From the **Select a key pair** dropdown, select your existing key pair. Click on the acknowledgement check box. Then click **Create launch configuration**
 
+### Step 3: Create Auto Scaling Group
+
+1. After following all the step above, you should be on the **Create Auto Scaling Group** page now. Fill in Group name, eg(group-01), select one or more available subnet in the **Subnet** field, and leave other fields as default. Then click **Next: Configure scaling policies**
+
+2. In the Configure scaling policies page, select **Use scaling policies to adjust the capacity of this group**
+
+3. Scale policies content with 2 sections, **Increase Group Size** and **Decrease Group Size**, should be show. In **Increase Group Size** section, **Add new alarm**. A **Create Alarm** popup should appear. 
+In the popup, deselect **Send notification to**. 
 
