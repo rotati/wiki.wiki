@@ -94,3 +94,9 @@ AMI is an image file which is used to be a template to generate new servers
   You should be done creating policies for scaling up/down. Click **Review**
 
 7. You should be on the **Review** page, click **Create Auto Scaling group**. Wait for a several seconds, and your auto scaling group should be done, and the **Successfully created Auto Scaling group** should appear. Click **Done** button to visit your current auto scaling group.
+
+### Step 4: Choose a load balancer
+
+Under the **Details** tab of the current auto scaling group, click **Edit**. In the **Load Balancers** field, select your existing load balancer.
+
+And that's it! Enjoy scaling!!!
