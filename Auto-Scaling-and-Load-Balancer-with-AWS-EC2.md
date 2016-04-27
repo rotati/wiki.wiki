@@ -10,9 +10,9 @@ Auto Scaling is a feature in Amazon EC2 which helps you maintain application ava
 
 3. You got one basic [EC2 instance setup](https://github.com/rotati/wiki/wiki/Setting-up-new-Ubuntu-14.04-server-with-Nginx,-Passenger,-Postgresql,-RVM,-Ruby,-Rails) and running
 
-4. You already created a [load balancer setup](https://github.com/rotati/wiki/wiki/Creating-Load-Balancer-with-AWS-EC2)
+4. You already created a [load balancer setup](http://docs.aws.amazon.com/ElasticLoadBalancing/latest/DeveloperGuide/setting-up-elb.html)
 
-4. You already login and is currently on the EC2 Home page
+5. You already login and is currently on the EC2 Home page
 
 **NOTE** This process will only show you a very basic concept on how to create EC2 auto scaling. This article is written on **27 April 2016**. AWS might change its UI or any or user experience as the time flies.
 
