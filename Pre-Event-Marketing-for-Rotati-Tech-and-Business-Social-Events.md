@@ -11,11 +11,24 @@ Rotati Consulting will host a regular 'Technology and Business Social Event' at 
 1. Tweet out the blog post on Rotati twitter feed. Format the tweet text as follows: **TITLE, DATE/TIME, LOCATION. Details here: SHORT URL** (Use Goolge URL shorten er to produce the short URL: https://goo.gl/). Here is an example Tweet: 
 1. Share the Facebook event with everyone at Rotati
 1. On Slack ask everyone at Rotati to share the Facebook event and re-tweet the tweet to their friends and followers
-1. Promote the event via partner sites such as Impact Hub (email Alberto), Development Innovations (email Tongngy Kaing), CoLab (email Samday Muy), Geeks in Cambodia (email Adrienne), IT Step (email Nataly), Chantra Be (email Chantra!), Phnom Penh Week (submit via website), Bongthom (submit via website), Cambodia BritCham Website FB, Twitter & LinkedIN (email BritCham).
+1. Promote the event via partner sites (see below)
 1. The presenter of the event needs to prepare the slide deck using the Rotati slide templates and other material as necessary
 1. After the presentation, the presenter needs to give a feedback questionnaire to the audience so that we can improve these events
 
 NOTE: Meanwhile the next presenter has to think about a topic and write a blog post for that topic
+
+__Partner Sites__
+
+* Development Innovations (email Tongngy Kaing)
+* CoLab (email Samday Muy)
+* Geeks in Cambodia (email Adrienne)
+* Cambodia BritCham Website FB, Twitter & LinkedIN (email BritCham)
+* B2B website (email Jonathan Baxter)
+* IT Step (email Nataly)
+* Impact Hub (email Alberto)
+* Chantra Be (email Chantra!)
+* Phnom Penh Week (submit via website)
+* Bongthom (submit via website)
 
 __Event Time Slots__
 
