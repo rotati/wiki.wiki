@@ -12,6 +12,7 @@ Rotati Consulting will host a regular 'Technology and Business Social Event' at 
 1. Share the Facebook event with everyone at Rotati
 1. On Slack ask everyone at Rotati to share the Facebook event and re-tweet the tweet to their friends and followers
 1. Promote the event via partner sites (see below)
+1. After a day or two please check the partner sites / Facebook feeds to see if they have helped out. If not send a gentle reminder
 1. The presenter of the event needs to prepare the slide deck using the Rotati slide templates and other material as necessary
 1. After the presentation, the presenter needs to give a feedback questionnaire to the audience so that we can improve these events
 
@@ -20,15 +21,15 @@ NOTE: Meanwhile the next presenter has to think about a topic and write a blog p
 __Partner Sites__
 
 * Development Innovations (email Tongngy Kaing)
-* CoLab (email Samday Muy)
+* CoLab to post on their Facebook Wall (email Samday Muy)
 * Geeks in Cambodia (email Adrienne)
-* Cambodia BritCham Website FB, Twitter & LinkedIN (email BritCham)
+* Cambodia BritCham Website FB, Twitter & LinkedIN (email BritCham once we are members)
 * B2B website (email Jonathan Baxter)
-* IT Step (email Nataly)
+* IT Step to share on their Facebook wall (email Nataly)
+* Add directly to Arky's "Events in SE Asia" Google Event Calendar
 * Impact Hub (email Alberto)
-* Chantra Be (email Chantra!)
+* Chantra Be to share on his Facebook Wall (message Chantra directly on Facebook)
 * Phnom Penh Week (submit via website)
-* Bongthom (submit via website)
 
 __Event Time Slots__
 
