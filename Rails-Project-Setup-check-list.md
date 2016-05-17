@@ -11,6 +11,7 @@
 * [Font Awesome](https://github.com/bokmann/font-awesome-rails) - font awesome for rails
 * [Dot Env](https://github.com/bkeepers/dotenv) - Environment Variable
 * [Draper](https://github.com/drapergem/draper) - Decorator
+* [jXLS Excel Reporting](https://www.sitepoint.com/easily-provide-excel-reports-with-rails-and-jxls/?utm_source=rubyweekly&utm_medium=email)
 
 ### Test
 * [Rspec](https://github.com/rspec/rspec-rails) - Rspec for testing
