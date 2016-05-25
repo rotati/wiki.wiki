@@ -1,0 +1,1 @@
+This is the process we can follow to setup, promote, enroll and manage new DevBootstrap cohorts.
