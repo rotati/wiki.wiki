@@ -28,8 +28,15 @@ This is the process we can follow to setup, promote, enroll and manage new DevBo
 1. If the application does not respond to email, please call them one day before the test date.
 1. On the day of the test, hand out the laminated test sheet and an answer sheet. Make sure the applicant writes their name and the test name on their answer sheet *before they start*.
 1. Collect the paper once the applicant completes the test and add their score to the spreadsheet.
-1. If there score is > 50% then have a very brief 5 minute general chat about their work, interests and so on (this is to get a sense of their personality)
+1. If their score is > 50% then have a very brief 5 minute general chat about their work, interests and so on (this is to get a sense of their personality)
 1. Ask one of the longer term Junior developers to have a chat with the candidate about their software development experience (this is to get a sense of their software development experience).
+1. *Before they leave* please inform the candidate that they will be notified within the next 2 - 4 weeks of a decision and may be asked to another interview.
 1. Update the spreadsheet with their score and any notes from the chats with the candidate.
+1. Once we have 10 applicants in the spreadsheet with good scores, good feedback and high potential then let Darren know and arrange for them all to visit the office for one final interview (with Darren).
+1. Inform each of the successful candidates by email that they have been awarded a scholarship.
+1. Inform each of the unsuccessful candidates by email that they should apply again on this occasion.
 
-Manage
+# Manage
+
+1. One week before the Cohort begins we need to invite them in for an induction session to ensure that they are prepared before the course starts. This can be held on the Saturday before the course and usually involves sharing some light reading and setting up their development environments.
+1. Before the course starts we need to assign teachers to each module, check the room and equipment is working and make sure we are ready!
