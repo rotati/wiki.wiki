@@ -21,22 +21,24 @@ This is the process we can follow to setup, promote, enroll and manage new DevBo
 1. Create a promotional posters for promoting the next Cohort. Remember to clearly include the Cohort name as well as the start date and link to application form.
 1. Distribute these posters to our friends at Development Innovations, CoLAB, SmallWorld, Build Bright, Lim Kok Wing and other large Universities and Institutions.
 
- * CoLab 
- * SmallWorld
- * BBU
- * Norton
- * SETEC Institute
- * RUPP
- * PUTHISASTRA
- * LIM KOH WING
- * DI
- * Phnom Penh Week
- * Impact Hub (Phnom Penh)
- * Geeks in Cambodia
- * IT Step Academy
- * B2B Cambodia
- * Be Chantra
-
+  | Name              |      Type   | Requirement | 
+  |-------------------|:-----------:|:-----------:|
+  | CoLab             |  Location   | A4 Printout |
+  | SmallWorld        | Location    | A4 Printout |
+  | BBU               | Location    | A4 Printout |
+  | Norton            | Location    | A4 Printout |
+  | SETEC Institute   | Lacation    | A4 Printout |
+  | RUPP              | Location    | A4 Printout |
+  | PUTHISASTRA       | Location    | A4 Printout |
+  | LIM KOH WING      | Location    | A4 Printout |
+  | DI                | Facebook    | PDF         |
+  | Phnom Penh Week   | Events Page | PDF         |
+  | Impact Hub        | Facebook    | PDF         |
+  | Geeks in Cambodia | Facebook    | PDF         |
+  | IT Step Academy   | Facebook    | PDF         |
+  | B2B Cambodia      | Events Page | PDF         |
+  | Be Chantra        | Facebook    | PDF         |
+    
 # Enrollment
 
 1. When a applicant Enrolls via the application form they should select a date / time to take a test.
