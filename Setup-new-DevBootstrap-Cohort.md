@@ -21,6 +21,7 @@ This is the process we can follow to setup, promote, enroll and manage new DevBo
 1. Create a promotional posters for promoting the next Cohort. Remember to clearly include the Cohort name as well as the start date and link to application form.
 1. Distribute these posters to our friends at Development Innovations, CoLAB, SmallWorld, Build Bright, Lim Kok Wing and other large Universities and Institutions.
 
+
   | Name              |      Type   | Requirement | 
   |-------------------|:-----------:|:-----------:|
   | CoLab             |  Location   | A4 Printout |
