@@ -40,7 +40,7 @@ This is the process we can follow to setup, promote, enroll and manage new DevBo
   | B2B Cambodia      | Events Page | PDF         |                |
   | Be Chantra        | Facebook    | PDF         |                |
   | Savada            | Event Page  | PDF         |                |
-  | Rotati Villa      | Location    | A4 Printout |                |
+  | Rotati Villa      | Location    | A4 Printout |      3 pcs     |
   |                   |             |    Total    |     20 pcs     |
     
 # Enrollment
