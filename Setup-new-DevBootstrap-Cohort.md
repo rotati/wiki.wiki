@@ -41,7 +41,7 @@ This is the process we can follow to setup, promote, enroll and manage new DevBo
   | Be Chantra        | Facebook    | PDF         |                |
   | Savada            | Event Page  | PDF         |                |
   | Rotati Villa      | Location    | A4 Printout |                |
-  |              Total Color Printout             |     20 pcs     |
+                                    |    Total    |     20 pcs     |
     
 # Enrollment
 
