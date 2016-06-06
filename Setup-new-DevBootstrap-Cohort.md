@@ -22,25 +22,26 @@ This is the process we can follow to setup, promote, enroll and manage new DevBo
 1. Distribute these posters to our friends at Development Innovations, CoLAB, SmallWorld, Build Bright, Lim Kok Wing and other large Universities and Institutions.
 
 
-  | Name              |      Type   | Requirement | 
-  |-------------------|:-----------:|:-----------:|
-  | CoLab             | Location    | A4 Printout |
-  | SmallWorld        | Location    | A4 Printout |
-  | BBU               | Location    | A4 Printout |
-  | Norton            | Location    | A4 Printout |
-  | SETEC Institute   | Lacation    | A4 Printout |
-  | RUPP              | Location    | A4 Printout |
-  | PUTHISASTRA       | Location    | A4 Printout |
-  | LIM KOH WING      | Location    | A4 Printout |
-  | DI                | Facebook    | PDF         |
-  | Phnom Penh Week   | Events Page | PDF         |
-  | Impact Hub        | Facebook    | PDF         |
-  | Geeks in Cambodia | Facebook    | PDF         |
-  | IT Step Academy   | Facebook    | PDF         |
-  | B2B Cambodia      | Events Page | PDF         |
-  | Be Chantra        | Facebook    | PDF         |
-  | Savada            | Event Page  | PDF         |
-  | Rotati Villa      | Location    | A4 Printout |
+  | Name              |      Type   | Requirement | Color Printout |
+  |-------------------|:-----------:|:-----------:| :-------------:|
+  | CoLab             | Location    | A4 Printout |      3 pcs     |
+  | SmallWorld        | Location    | A4 Printout |      2 pcs     |
+  | BBU               | Location    | A4 Printout |      2 pcs     |
+  | Norton            | Location    | A4 Printout |      2 pcs     |
+  | SETEC Institute   | Lacation    | A4 Printout |      2 pcs     |
+  | RUPP              | Location    | A4 Printout |      2 pcs     |
+  | PUTHISASTRA       | Location    | A4 Printout |      2 pcs     |
+  | LIM KOH WING      | Location    | A4 Printout |      2 pcs     |
+  | DI                | Facebook    | PDF         |                |
+  | Phnom Penh Week   | Events Page | PDF         |                |
+  | Impact Hub        | Facebook    | PDF         |                |
+  | Geeks in Cambodia | Facebook    | PDF         |                |
+  | IT Step Academy   | Facebook    | PDF         |                |
+  | B2B Cambodia      | Events Page | PDF         |                |
+  | Be Chantra        | Facebook    | PDF         |                |
+  | Savada            | Event Page  | PDF         |                |
+  | Rotati Villa      | Location    | A4 Printout |                |
+  |              Total Color Printout             |     20 pcs     |
     
 # Enrollment
 
