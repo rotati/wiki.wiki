@@ -24,7 +24,7 @@ This is the process we can follow to setup, promote, enroll and manage new DevBo
 
   | Name              |      Type   | Requirement | 
   |-------------------|:-----------:|:-----------:|
-  | CoLab             |  Location   | A4 Printout |
+  | CoLab             | Location    | A4 Printout |
   | SmallWorld        | Location    | A4 Printout |
   | BBU               | Location    | A4 Printout |
   | Norton            | Location    | A4 Printout |
