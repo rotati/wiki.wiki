@@ -19,7 +19,7 @@ __Note *__ Skip this step if you're already connect your account with xCode
 
 ### Connect xCode to iTunes connect
 
-```Build iOS vai ionic: ionic build ios ```
+```Build iOS via ionic: ionic build ios ```
 
 Open ionic project with Xcode:
 
