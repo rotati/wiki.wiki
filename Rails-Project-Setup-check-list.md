@@ -6,13 +6,13 @@
 * [Cocoon](https://github.com/nathanvda/cocoon) -> Build nested forms
 * [Devise](https://github.com/plataformatec/devise) -> User Authentication
 * [Bootstrap Sass](https://github.com/twbs/bootstrap-sass) -> Bootstrap Use sass syntax
-* [Carrierwave](https://github.com/carrierwaveuploader/carrierwave) | [Paperclip](https://github.com/thoughtbot/paperclip) - File Upload
-* [Haml](https://github.com/haml/haml) - Use haml syntax to build view
-* [Select2](https://github.com/argerim/select2-rails) - Auto Complete select option
-* [Font Awesome](https://github.com/bokmann/font-awesome-rails) - font awesome for rails
-* [Dot Env](https://github.com/bkeepers/dotenv) - Environment Variable
-* [Draper](https://github.com/drapergem/draper) - Decorator
-* [jXLS Excel Reporting](https://www.sitepoint.com/easily-provide-excel-reports-with-rails-and-jxls/?utm_source=rubyweekly&utm_medium=email)
+* [Carrierwave](https://github.com/carrierwaveuploader/carrierwave) -> File Upload
+* [Haml](https://github.com/haml/haml) -> Use haml syntax to build view
+* [Select2](https://github.com/argerim/select2-rails) -> Auto Complete select option
+* [Font Awesome](https://github.com/bokmann/font-awesome-rails) -> font awesome for rails
+* [Dot Env](https://github.com/bkeepers/dotenv) -> Environment Variable Managment
+* [Draper](https://github.com/drapergem/draper) -> Decorator
+* [jXLS](https://www.sitepoint.com/easily-provide-excel-reports-with-rails-and-jxls/?utm_source=rubyweekly&utm_medium=email) -> Excel Reporting
 
 ### Test
 * [Rspec](https://github.com/rspec/rspec-rails) - Rspec for testing
