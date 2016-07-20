@@ -10,6 +10,7 @@ Here are some very powerful, off the shelf and ready to use Rails based applicat
 ## eCommerce
 
 * [Spree](https://github.com/spree/spree)
+* [Solidus](https://solidus.io/)
 * [Shoppe](https://github.com/tryshoppe/shoppe)
 
 ## CRM
