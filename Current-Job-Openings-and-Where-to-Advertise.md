@@ -15,7 +15,6 @@
 
 ## Cambodia
 
-* [BongThom](http://www.bongthom.com/)
 * [PelPrek](http://www.pelprek.com/)
 * [EverJobs](https://www.everjobs.com.kh/)
 * [CamHR](http://www.camhr.com/)
