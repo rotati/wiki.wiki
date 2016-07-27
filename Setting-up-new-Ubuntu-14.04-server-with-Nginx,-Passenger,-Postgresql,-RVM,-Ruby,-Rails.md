@@ -2,7 +2,7 @@
 
 ### Step 0: Setting up the new EC2 instance
 
-#### NOTE: we can use an AMI for this. Select to "My AMIs" and "Shared with me" is selected and then search for "Rotati". Select the Rotati Staging AMU and continue with the wizard. This AMI will have everything you need to run the staging application (so no need to run though the process below if everything is working on the AMI already!)
+#### NOTE: We can now use an AMI for this. Once you enter the launch wizard make sure that "My AMIs" and "Shared with me" is selected and then search for the term "Rotati". Select the Rotati Staging AMI and continue with the wizard. This AMI will have everything you need to run the staging application (so no need to run though the process below if everything is working on the AMI already!)
 
 * Launch the AWS instance in Singapore region (unless the client specially stated to launch in a different region). For Staging use t2.micro. For Production use t2.small (and higher). 
 * Configure the settings as per the wizard. Ensure to enable termination protection. Most other settings can remain unchanged.
