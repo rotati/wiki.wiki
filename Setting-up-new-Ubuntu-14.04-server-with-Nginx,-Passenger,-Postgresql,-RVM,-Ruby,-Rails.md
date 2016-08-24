@@ -52,6 +52,12 @@ sudo apt-get -y install curl git-core python-software-properties htop git-core c
 
 The above command will install `git`, `curl`, `htop` and some other required softwares.
 
+Installing imagemagick
+
+```
+sudo apt-get install libmagickwand-dev imagemagick
+```
+
 Installing Postfix if your app need to send out email:
 
 ```
