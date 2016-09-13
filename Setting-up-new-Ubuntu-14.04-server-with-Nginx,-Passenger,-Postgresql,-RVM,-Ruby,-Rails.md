@@ -166,11 +166,6 @@ rvm rubygems current
 
 Command above will install ruby version 2.2.0 and uses it as a default, and use rubygems.
 
-##### Installing passenger
-
-```
-gem install passenger
-```
 
 **_Note*_ If you're using Ruby 2.2.3 . Run the below command, otherwise skip it!**
 ```
@@ -181,110 +176,76 @@ sudo apt-get install libgmp3-dev
 ``` 
 sudo apt-get install libpcre3 libpcre3-dev
 ```
-##### Installing Nginx
+### Installing Nginx with Passenger
 
 ```
-rvmsudo passenger-install-nginx-module
-```
-Just select all the default options
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 561F9B9CAC40B2F7
+sudo apt-get install -y apt-transport-https ca-certificates
 
-Type the following command to start your Nginx Service:
+sudo sh -c 'echo deb https://oss-binaries.phusionpassenger.com/apt/passenger trusty main > /etc/apt/sources.list.d/passenger.list'
+
+sudo apt-get update
+
+sudo apt-get install -y nginx-extras passenger
+```
+
+###### Enable the Passenger Nginx module and restart Nginx
+
+Edit /etc/nginx/nginx.conf and uncomment include /etc/nginx/passenger.conf;. For example, you may see this:
 
 ```
-sudo /opt/nginx/sbin/nginx
+include /etc/nginx/passenger.conf;
+```
+
+Type the following command to start server
+```
+sudo service nginx start
 ```
 
 You should be able to visit your website through your server public IP via any browser now. The Nginx Welcome page should appear.
 
 ### Step 6: Configure Nginx, Passenger
 
-Once nginx installed, all the configuration files should be located in `/opt/nginx/conf`
+Once nginx installed, all the configuration files should be located in `/etc/nginx/sites-available`
 
-Open `/opt/nginx/conf/nginx.conf` with sudo privilege using your favorite editor, in our case, we use Vim:
+Open `/etc/nginx/sites-available/default` with sudo privilege using your favorite editor, in our case, we use Vim:
 
 ```
-sudo vim /opt/nginx/conf/nginx.conf
+sudo vim /etc/nginx/sites-available/default
 ```
 
 Replace the file content with the following content:
 
 ```
-#user  nobody;
-worker_processes  1;
+server {
+  listen 80;
+  server_name default _;
 
-#error_log  logs/error.log;
-#error_log  logs/error.log  notice;
-#error_log  logs/error.log  info;
+  location / {
+    root /var/www/test_app/current/public;
+    passenger_enabled on;
+    rails_env staging;
+  }
 
-#pid        logs/nginx.pid;
+  location ~ \.(js|css|png|jpg|jpeg|gif|ico|html)$ {
+    root /var/www/test_app/current/public;
+    expires max;
+    gzip_static on;
+    add_header Cache-Control public;
+    break;
+  }
 
+  location ^~ /assets/ {
+    root /var/www/test_app/current/public;
+    gzip_static on;
+    expires max;
+    add_header Cache-Control public;
+  }
 
-events {
-    worker_connections  1024;
-}
-
-
-http {
-    passenger_root /home/deployer/.rvm/gems/ruby-2.2.0/gems/passenger-5.0.15;
-    passenger_ruby /home/deployer/.rvm/gems/ruby-2.2.0/wrappers/ruby;
-    passenger_max_pool_size 200;
-    passenger_max_instances_per_app 1;
-    passenger_friendly_error_pages off;
-    passenger_debug_log_file /opt/nginx/logs/passenger.log;
-    passenger_pool_idle_time 0;
-    rails_spawn_method smart-lv2;
-    passenger_log_level 3;
-
-    include       mime.types;
-    default_type  application/octet-stream;
-
-    #log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '
-    #                  '$status $body_bytes_sent "$http_referer" '
-    #                  '"$http_user_agent" "$http_x_forwarded_for"';
-
-    #access_log  logs/access.log  main;
-
-    sendfile        on;
-    #tcp_nopush     on;
-
-    #keepalive_timeout  0;
-    keepalive_timeout  65;
-
-    #gzip  on;
-    server {
-        return 403;
-    }
-
-    server {
-      listen 80;
-      server_name default _;
-
-      location / {
-        root /var/www/test_app/public;
-        passenger_enabled on;
-        rails_env staging;
-      }
-      location ~ \.(js|css|png|jpg|jpeg|gif|ico|html)$ {
-        root /var/www/test_app/public;
-        expires max;
-        gzip_static on;
-        add_header Cache-Control public;
-        break;
-      }
-
-      location ^~ /assets/ {
-        root /var/www/test_app/public;
-        gzip_static on;
-        expires max;
-        add_header Cache-Control public;
-      }
-
-# Drop requests to non-rails requests
-      location ~ \.(aspx|php|jsp|cgi|asp) {
-        return 410;
-      }
-    }
-
+  # Drop requests to non-rails requests
+  location ~ \.(aspx|php|jsp|cgi|asp) {
+    return 410;
+   }
 }
 ```
 
@@ -320,8 +281,13 @@ touch tmp/restart.txt
 Restart your Nginx Service (NOTE: this also restarts Passenger)
 
 ```
-sudo kill $(cat /opt/nginx/logs/nginx.pid)
-sudo /opt/nginx/sbin/nginx
+sudo service nginx restart
+```
+
+To reload Nginx configuration you may need to run:
+
+```
+sudo service nginx reload
 ```
 
 Visit your public IP or domain and you should see your app is live.
