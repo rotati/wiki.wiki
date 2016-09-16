@@ -20,6 +20,7 @@ Here are some very powerful, off the shelf and ready to use Rails based applicat
 ## CMS
 
 * [Camaleon](https://github.com/owen2345/camaleon-cms)
+* [ForestAdmin](http://www.forestadmin.com/)
 
 ## ERP
 
