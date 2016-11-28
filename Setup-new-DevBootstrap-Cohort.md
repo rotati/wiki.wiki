@@ -2,7 +2,8 @@ This is the process we can follow to setup, promote, enroll and manage new DevBo
 
 # Setup
 
-1. Make a copy of the last DevBootsrap Scholarship Application Form and share with Darren and other collaborators.
+1. Make a copy of the last DevBootsrap Scholarship Application Form
+1. Share with Darren and other collaborators.
 1. Update the content on the form to reflect the Cohort Details:
     1. **Title**: Update to reflect the correct Cohort name
     1. **Description**: Update to reflect the correct Cohort name and start date
