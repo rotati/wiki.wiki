@@ -177,9 +177,9 @@ sudo apt-get install libgmp3-dev
 sudo apt-get install libpcre3 libpcre3-dev
 ```
 ### Installing Nginx with Passenger
-Please refer to this [wiki](https://github.com/rotati/wiki/wiki/Installing-Passenger---Nginx-on-Ubuntu-16.04-LTS-(with-APT)) if you're on Ubuntu 16.04
 
 ###### Installation
+Please refer to this [wiki](https://github.com/rotati/wiki/wiki/Installing-Passenger---Nginx-on-Ubuntu-16.04-LTS-(with-APT)) if you're on Ubuntu 16.04
 ```
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 561F9B9CAC40B2F7
 sudo apt-get install -y apt-transport-https ca-certificates
