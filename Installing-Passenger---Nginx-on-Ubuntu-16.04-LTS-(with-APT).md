@@ -1,5 +1,3 @@
-# Installing Passenger + Nginx on Ubuntu 16.04 LTS (with APT)
-
 ```
 # Install our PGP key and add HTTPS support for APT
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 561F9B9CAC40B2F7
