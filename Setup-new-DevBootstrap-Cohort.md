@@ -29,7 +29,7 @@ This is the process we can follow to setup, promote, enroll and manage new DevBo
   | SmallWorld        | Location    | A4 Printout |      2 pcs     |
   | BBU               | Location    | A4 Printout |      2 pcs     |
   | Norton            | Location    | A4 Printout |      2 pcs     |
-  | SETEC Institute   | Lacation    | A4 Printout |      2 pcs     |
+  | SETEC Institute   | Location    | A4 Printout |      2 pcs     |
   | RUPP              | Location    | A4 Printout |      2 pcs     |
   | PUTHISASTRA       | Location    | A4 Printout |      2 pcs     |
   | LIM KOH WING      | Location    | A4 Printout |      2 pcs     |
