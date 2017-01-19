@@ -43,7 +43,8 @@ This is the process we can follow to setup, promote, enroll and manage new DevBo
   | Jesse Orndorff    | Email       | PDF         |                |
   | Savada            | Event Page  | PDF         |                |
   | Rotati Villa      | Location    | A4 Printout |      3 pcs     |
-  |                   |             |    Total    |     20 pcs     |
+  | Emeral Hub        | Location    | A$ Printout |      2 pcs     |
+  |                   |             |    Total    |     22 pcs     |
     
 # Enrollment
 
