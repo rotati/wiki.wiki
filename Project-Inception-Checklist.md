@@ -13,6 +13,7 @@ For all new projects here is the process we should follow to get up and running 
 * Set up a project report card spreadsheet.
 * Create a shared calendar and add important project dates and team outages.
 * Create a new project in the [Rotati Balsalmiq Site](http://rotati.mybalsamiq.com)
+* Setup AWS as required and make sure a Billing Alarm is configured!
 
 ###Technical Tools
 
