@@ -370,3 +370,5 @@ Main services are:
  **Update it to make changes**
 
    `sudo update-rc.d service-name.sh defaults`
+
+### Final Step: Ensure that a Billing Alarm is set to determine when an agreed threshold is reached.
