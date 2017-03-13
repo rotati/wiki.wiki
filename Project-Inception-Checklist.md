@@ -3,7 +3,7 @@ For all new projects here is the process we should follow to get up and running 
 ###Project Management and Communication
 
 * Set up a Google Drive folder which can be shared among the project team and the client.
-* Set up another Google called "Private Docs" for the Proposals and Agreement and other confidential documents
+* Set up another Google called "Private Docs" under the project folder for the Proposals and Agreement and other confidential documents.
 * Create a mailing list that forwards email to all members of the project team. Client's can just CC this email address ensuring that communications are never lost.
 * Create a Gmail filter for the project
 * Start a Pivotal Tracker board, even if the project is small.
