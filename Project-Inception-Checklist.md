@@ -24,7 +24,7 @@ For all new projects here is the process we should follow to get up and running 
 ###Practices
 
 * Have a kickoff meeting with all of the stakeholders (client folks, implementation team, business owners, etc). Dedicate an hour, have lunch together afterwards.
-* Hold an internal inception meeting to discuss project risks, mitigations, answer questions and concerns, etc.
+* Hold an internal inception meeting to discuss project risks, mitigations, answer questions and concerns, etc (complete a Stemware Score Card).
 * Make sure everyone involved has access to the project roadmap and understands the timelines.
 * Define a day­-one deliverable. "What can we ship to staging or production on the first day of the project?"
 * Start a developer setup guide that can be used to on-­board new team members. If possible, set up a Vagrant or Docker VM for the development environment.
