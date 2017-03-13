@@ -19,7 +19,7 @@ For all new projects here is the process we should follow to get up and running 
 ###Technical Tools
 
 * Create a new repo in Github for the project
-* Import the default set of new project stories into Pivotal Tracker (file [Seed Pivotal Tracker Stories for New Projects](https://docs.google.com/spreadsheets/d/1-WWRKO9R_EO0eXe4kplX0N6BmipBXWQf0gxJtKVFO80/edit#gid=0))
+* Import the default set of new project stories into Pivotal Tracker (Download this from Google Drive as a CSV and import into the project in Pivotal by going to Setting -> Import CSV) (file [Seed Pivotal Tracker Stories for New Projects](https://docs.google.com/spreadsheets/d/1-WWRKO9R_EO0eXe4kplX0N6BmipBXWQf0gxJtKVFO80/edit#gid=0))
 
 ###Practices
 
