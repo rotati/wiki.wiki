@@ -7,7 +7,7 @@ For all new projects here is the process we should follow to get up and running 
 * Create a mailing list that forwards email to all members of the project team. Client's can just CC this email address ensuring that communications are never lost.
 * Create a Gmail filter for the project
 * Start a Pivotal Tracker board, even if the project is small.
-* Set up a Slack room and make sure all members of the project and client teams are invited.
+* [OPTIONAL - depends on team size] Set up a Slack room and make sure all members of the project and client teams are invited. 
 * Integrate new Git Pull Requests and Delivered Pivotal Tracker stories to the Slack channel
 * Make sure the time tracking and invoicing is set up in Toggl.
 * Add client team members' names, roles, and contact info (email, phone) to Stemware
