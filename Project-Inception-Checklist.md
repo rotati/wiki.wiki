@@ -2,6 +2,7 @@ For all new projects here is the process we should follow to get up and running 
 [https://www.devmynd.com/guidebooks/project-inception-checklist/] (https://www.devmynd.com/guidebooks/project-inception-checklist/))
 ###Project Management and Communication
 
+* Set up a Project in Stemware
 * Set up a Google Drive folder which can be shared amongst the project team and the client.
 * Create a mailing list that forwards email to all members of the project team. Client's can just CC this email address ensuring that communications are never lost.
 * Create a Gmail filter for the project
