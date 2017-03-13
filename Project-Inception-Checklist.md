@@ -20,7 +20,7 @@ For all new projects here is the process we should follow to get up and running 
 
 * Setup Github
 * Set up continuous integration with automated deployments to a staging environment on successful builds. For Rails projects we use Codeship.
-* Automate the production deployment process and make sure all members of the project team have access to deploy. This could be a Rake or Capistrano task, or for more complex projects could be a Chef recipe.
+* Automate the Staging and Production deployment process and make sure all members of the project team have access to deploy. 
 * Set up exception monitoring using AppSignal for Ruby projects (see default Pivotal Tracker stories below)
 * Import the default set of new project stories into Pivotal Tracker (file [Seed Pivotal Tracker Stories for New Projects](https://docs.google.com/spreadsheets/d/1-WWRKO9R_EO0eXe4kplX0N6BmipBXWQf0gxJtKVFO80/edit#gid=0))
 
