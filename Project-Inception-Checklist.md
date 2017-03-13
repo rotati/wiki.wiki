@@ -8,7 +8,7 @@ For all new projects here is the process we should follow to get up and running 
 * Create a Gmail filter for the project
 * Start a Pivotal Tracker board, even if the project is small.
 * [OPTIONAL - depends on team size] Set up a Slack room and make sure all members of the project and client teams are invited. 
-* [OPTIONAL] Integrate new Git Pull Requests and Delivered Pivotal Tracker stories to the Slack channel
+* [OPTIONAL] Integrate new Git Pull Requests and Delivered Pivotal Tracker stories to the Slack channel. Visit the [Slack Integration Directory](https://rotati.slack.com/apps), select the app you want to integrate with (e.g. Pivotal) and follow the instructions.
 * Make sure the time tracking and invoicing is set up in Toggl.
 * Add client team members' names, roles, and contact info (email, phone) to Stemware
 * Create a shared calendar and add important project dates and team outages.
