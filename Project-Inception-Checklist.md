@@ -19,7 +19,6 @@ For all new projects here is the process we should follow to get up and running 
 ###Technical Tools
 
 * Create a new repo in Github for the project
-* Set up exception monitoring using AppSignal for Ruby projects (see default Pivotal Tracker stories below)
 * Import the default set of new project stories into Pivotal Tracker (file [Seed Pivotal Tracker Stories for New Projects](https://docs.google.com/spreadsheets/d/1-WWRKO9R_EO0eXe4kplX0N6BmipBXWQf0gxJtKVFO80/edit#gid=0))
 
 ###Practices
