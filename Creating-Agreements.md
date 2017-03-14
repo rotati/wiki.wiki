@@ -6,6 +6,12 @@ In order to create a new Agreement please do the following:
 * Move this new agreement document to the "Private Docs" folder of the project. For example if the Project is Rotati then the folder is likely "Rotati -> Private Docs"
 * Add the client address
 * Set the Agreement ID based on the following pattern "FIRST 3 LETTER OF PROJECT.YYYY.MM.DD". So if the project is called ROTATI and the date of the agreement is 14th March 2017 then the Agreement ID should be: ROT.2017.03.14
-* Set the payment terms as outlined by the requester of the agreement (usually the sales consultant). For example it may be 1st invoice 20%, 2nd Payment 40%, Final Payment 40%. Each project will have different payment terms and you will be sent this information each time.
-* Please share the agreement document with me so I can check it before you print it out.
-* Please save the document in the "Private Docs" folder under the project folder.
+* Complete Point A with the project title. For example "...collaboratively with Customer for the completion of PROJECT SHORT DESCRIPTION."
+* Complete Point B with the contract value. For example "The total contract value for the requested software is $____+ VAT".
+* Complete Point D with the payment terms as outlined by the requester of the agreement (usually the sales consultant). For example it may be 1st invoice 20%, 2nd Payment 40%, Final Payment 40%. Each project will have different payment terms and you will be sent this information each time.
+* Complete Point I with including the link to the Proposal Document and a link to the Application Mockups. These links will be provided to you.
+* Update the client name, address and date on the signature page.
+* Send the agreement document to the requester for review.
+* Once requester approves the document please print two copies of it as well as one copy of the Appendix document that is referenced in the Agreement (the Rotati Agreement Appendix).
+* Prepare and print any invoices that is required to be sent along with the agreement document.
+* Contact the client as requested with the required agreement, appendix and invoice.
