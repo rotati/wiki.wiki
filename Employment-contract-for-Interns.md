@@ -1,4 +1,4 @@
-This is the instructions to create a New Employment Contract For Interns.
+This is the instructions to Create a New Employment Contract For Interns.
 
 ***
 1. Make a copy of the Employment Contract template for each intern.
