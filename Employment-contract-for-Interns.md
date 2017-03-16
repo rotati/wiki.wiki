@@ -11,4 +11,4 @@ This is the instructions to Create a New Employment Contract For Interns.
    1. On the last page next to **"DATE"**: put the date that they started as an intern.
 3. Print the last (signature) page of each contract twice to sign.
 
-[Sample template of Employment contract for interns](https://drive.google.com/drive/folders/0B6efEDlCK3aJaWJnY0dpc0VEX0k)
+[Sample template of Employment contract for interns](https://drive.google.com/file/d/0B6efEDlCK3aJMDFoc0hQN24xY0E/view?usp=sharing)
