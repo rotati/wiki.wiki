@@ -17,14 +17,14 @@ Testing on a local computer removes the need to commit, push and deploy complete
 
 > - It's not recommended using deployments for rapidly changing development environments. Running your software locally is the best choice for that sort of testing.
 
-###Staging Environment
+### Staging Environment
 Once the features are implemented and considered fairly stable, they get merged into the staging branch and then automatically deployed to the Staging environment. This is when quality assurance kicks in: testers go to staging servers and verify that the code works as intended.
 
 It is very handy to have a separate branch called staging to represent your staging environment. It will allow developers to deploy multiple branches to the same server simultaneously, simply by merging everything that needs to be deployed to the staging branch. It will also help testers understand what exactly is on staging servers at the moment, just by looking inside the staging branch.
 
 > -It's recommended to deploy to the staging environment automatically on every commit or push.
 
-###Production Environment
+### Production Environment
 Once the feature is implemented and tested, it can be deployed to production. If the feature was implemented in a separate branch, it should be merged into a stable development branch first. The branches should be deleted after they are merged to avoid confusion between team members.
 
 The next step is to make a diff between the production and development branches to take a quick look at the code that will be deployed to production. This gives you one last chance to spot something that’s not ready or not intended for production. Stuff like debugger breakpoints, verbose logging or incomplete features.
