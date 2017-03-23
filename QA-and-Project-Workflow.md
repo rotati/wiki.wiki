@@ -1,13 +1,13 @@
 Process:
 
-* PM Complete story with 'As a, I want, So that'
-* Developer Start and Work
+* PM Complete story with as much detail as possible ('As a..., I want..., So that...')
+* Developer [estimates the story](https://github.com/rotati/wiki/wiki/Story-estimates-in-Pivotal-Tracker), clicks 'Start' and begins work.
 * Developer Finish and submit Pull request and adds the link of the Pull Request to the story
-* Reveied by code reviewr
-* Developer Deliver (with comment '@panha adds screen shots and links')
+* Code is reviewed by code reviewer
+* Developer Delivers the story (with comment '@panha here are the links: + adds screen shots from Staging if necessary')
    * QA Tests feature
-   * Reject if not working
-* Write comment '@damon QA passed'
-* Demo on the release date as shown in the release story.
+   * Reject if feature is not working / not delivered as expected. Some reasons are: not following 'Design Principals', does not follow expected requirements, breaks or crashes app etc.
+   * Writes comment '@damon QA passed' if passed QA
+* Demo on the release date (or 1 day before) as shown in the Release story of the project backlog. NOTE: All backlogs now must have at least 1 release story which is also added to our release calendar.
 * PM will mark stories as Accepted / Rejected
-* Production Deployment
+* Production Deployment and quick Sanity Check that everything is working (test the basics only).
