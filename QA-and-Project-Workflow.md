@@ -6,7 +6,7 @@ Process:
 * Code is reviewed by code reviewer
 * Developer Delivers the story (with comment '@panha here are the links: + adds screen shots from Staging if necessary')
    * QA Tests feature
-   * Reject if feature is not working / not delivered as expected. Some reasons are: not following 'Design Principals', does not follow expected requirements, breaks or crashes app etc.
+   * Reject if feature is not working / not delivered as expected. Some reasons are: not following '[Design Principals](https://github.com/rotati/wiki/wiki/Design-Principals)', does not follow expected requirements, breaks or crashes app etc.
    * Writes comment '@damon QA passed' if passed QA
 * Demo on the release date (or 1 day before) as shown in the Release story of the project backlog. NOTE: All backlogs now must have at least 1 release story which is also added to our release calendar.
 * PM will mark stories as Accepted / Rejected
