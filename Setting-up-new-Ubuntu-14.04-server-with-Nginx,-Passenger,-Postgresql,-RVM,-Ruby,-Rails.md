@@ -69,9 +69,8 @@ Just select all the default options.
 ##### Installing NodeJS (for asset precompiling)
 
 ```
-sudo add-apt-repository ppa:chris-lea/node.js
-sudo apt-get -y update 
-sudo apt-get -y install nodejs
+sudo apt-get install nodejs
+sudo apt install nodejs-legacy
 ```
 
 ### Step 3a: Installing PostgreSQL (STAGING ONLY)
