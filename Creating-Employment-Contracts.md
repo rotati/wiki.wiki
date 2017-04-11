@@ -1,7 +1,7 @@
 This is the instructions for creating new employment contracts.
 
 ***
-1. Make a copy of the [Employment Contract Template](https://docs.google.com/document/d/1KJRDrl2Zv8-Bcr06etGKf13plLhPmf-AFz2HmBkBH-c/edit) for each staff.
+1. Make a copy of the [Employment Contract Template](https://docs.google.com/document/d/165V3O8q9TRxoBB6W0em90gm72Zk_9Q2dwybchyhOkeU/edit) for each staff.
 2. Update the content on the document details:
    1. **Title**: replace the word “TEMPLATE” with the employees name.
    1. On the cover sheet next **“For”**: put the employees name.
