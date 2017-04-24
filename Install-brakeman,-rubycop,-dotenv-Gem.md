@@ -16,9 +16,13 @@ Open Browser with url: `localhost:3000`
 
 __Add breakman, rubocop, dotenv to Gemfile__
 ```
-echo "gem 'brakeman', :require => false" >> Gemfile
-echo "gem 'rubocop', '~> 0.48.1'" >> Gemfile
-echo "gem 'dotenv', '~> 2.2'" >> Gemfile
+echo "
+gem 'dotenv', '~> 2.2'
+group :development do
+  gem 'brakeman', :require => false \n
+  gem 'rubocop', '~> 0.48.1' \n
+end  
+" >> Gemfile
 ```
 
 After that run: `bundle install`
