@@ -1,4 +1,4 @@
-# Install breakman, rubocop, dotenv Gem
+# Install brakeman, rubocop, dotenv Gem
 
 ## Setup Rails Project.
 
