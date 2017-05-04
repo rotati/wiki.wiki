@@ -9,21 +9,19 @@
    You'll be asked to confirm that you're ready to begin, and then for a few pieces of information. To get started quickly:
 
 
-    1. Provide the package name for your application when asked
+   1. Provide the package name for your application when asked
 
-       The package name could be found in `android/app/src/main/AndroidManifest.xml`
+      The package name could be found in `android/app/src/main/AndroidManifest.xml`
 
-    2. Press enter when asked for the path to your json secret file
+   2. Press enter when asked for the path to your json secret file
 
-       We already had a secret file for deploying to Google Play Console. Please ask Ms. Panha about this.
+      We already had a secret file for deploying to Google Play Console. Please ask Ms. Panha about this.
 
-    3. Answer 'n' when asked if you plan on uploading info to Google Play via fastlane (we can set this up later)
+   3. Answer 'n' when asked if you plan on uploading info to Google Play via fastlane (we can set this up later)
 
    You can see the newly created ./fastlane directory, with the following files:
-
-    * Appfile which defines configuration information that is global to your app
-
-    * Fastfile which defines the "lanes" that drive the behavior of fastlane
+- Appfile which defines configuration information that is global to your app
+- Fastfile which defines the "lanes" that drive the behavior of fastlane
 
 ```
 App File
@@ -34,7 +32,8 @@ team_id "1234ABCD"  # Developer Portal Team ID
 
 # Android
 json_key_file "./google-play-api-secret.json" # Path to the json secret file - Follow https://github.com/fastlane/supply#setup to get one
-package_name "com.myapp.app" # Your Android app package```
+package_name "com.myapp.app" # Your Android app package
+```
 
 
 ```
@@ -42,7 +41,8 @@ DeliverFile
 # iOS
 app_identifier "com.myapp.app" # The bundle identifier of your app
 username "me@gmail.com" # Your Apple ID user
-Raw```
+```
+
 
 ```
 default_platform :ios
@@ -84,3 +84,8 @@ platform :android do
 end
 ```
       
+### 3. Deploy
+
+Finally, you can run ```fastlane alpha ios``` to deploy to TestFlight or ```fastlane alpha android``` to deploy to Google Play Console alpha.
+
+*_Note:_* you can create more lane or change lane name depend on agreement.
