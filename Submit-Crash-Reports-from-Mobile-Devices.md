@@ -1,4 +1,4 @@
-When an app crashes on a device we can do the following to submit the crash report to us:
+When a mobile application crashes on a device we can do the following to submit the crash report to the development team:
 
 ### On iPhone do this
 
