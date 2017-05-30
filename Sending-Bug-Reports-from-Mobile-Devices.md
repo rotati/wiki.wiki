@@ -2,11 +2,11 @@ When an app crashes on a device we can do the following to submit the crash repo
 
 ### On iPhone do this
 
-* Setttings ->
-*   Privacy ->
-*     Diagnostics and Usage
-*       -> Automaticaly Send (CHECK)
-*       -> Share with app developers (CHECK)
+1. Setttings ->
+1. Privacy ->
+1. Diagnostics and Usage
+1. -> Automaticaly Send (CHECK)
+1. -> Share with app developers (CHECK)
 
 ### On Android do this
 
