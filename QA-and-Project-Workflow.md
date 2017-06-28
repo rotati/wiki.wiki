@@ -8,7 +8,20 @@
    * QA Tests feature
    * Reject if feature is not working / not delivered as expected. Some reasons are: not following '[Design Principals](https://github.com/rotati/wiki/wiki/Design-Principals)', does not follow expected requirements, breaks or crashes app etc.
    * Writes comment '@damon QA passed' if passed QA
+   * PM will mark stories as Accepted / Rejected
 * Demo on the release date (or 1 day before) as shown in the Release story of the project backlog. NOTE: All backlogs now must have at least 1 release story which is also added to our release calendar.
-* During the demo remember to update the ScoreCard in [Stemware](http://stemware.io).
-* PM will mark stories as Accepted / Rejected
+* During the demo remember to update the ScoreCard in [Stemware](http://stemware.io)
 * Production Deployment and quick Sanity Check that everything is working (test the basics only).
+
+# NOTES
+
+Do not leave so many stories in this state ('Delivered') for too long because:
+
+* It reduces the velocity (in Pivotal Tracker), 
+* Increases the likelihood that the app is not being developed in the correct / expected way
+* Increases stress levels of the project manager to have to review so many stories
+* Increases the chances of stories being rejected and then having to halt progress on stories going forward
+* Will increase the estimates being off by a few days (maybe weeks)
+* Reduces the motivation of the team since they like to see their work accepted as soon as possible
+
+The best way to keep the team on track and motivated is to review their work at your earliest possible convenience. I suggest checking in with the team at least twice per week to do this. Have a review of the backlog, progress so far, accept / reject stories. It will keep the team motivated and the project on track!
