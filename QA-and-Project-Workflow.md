@@ -15,7 +15,7 @@
 
 # NOTES
 
-Do not leave so many stories in a Delivered state (that is pending 'Accepted / Rejected') for too long because:
+Do not leave too many stories in a 'Delivered' state (that is pending 'Accepted / Rejected') for too long because:
 
 * It reduces the Velocity (in Pivotal Tracker), 
 * Increases the likelihood that the app is not being developed in the correct / expected way
@@ -24,4 +24,4 @@ Do not leave so many stories in a Delivered state (that is pending 'Accepted / R
 * Will increase the estimates being off by a few days (maybe weeks)
 * Reduces the motivation of the team since they like to see their work accepted as soon as possible
 
-The best way to keep the team on track and motivated is to review their work at your earliest possible convenience. I suggest checking in with the team at least twice per week to do this. Have a review of the backlog, progress so far, accept / reject stories. It will keep the team motivated and the project on track!
+The best way to keep the team on track and motivated is to review their work at your earliest possible convenience. I suggest *checking in with the team at least twice per week* to do this. Have a review of the backlog, progress so far, accept / reject stories. It will keep the team motivated and the project on track!
