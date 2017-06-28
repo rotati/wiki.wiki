@@ -15,12 +15,12 @@
 
 # NOTES
 
-Do not leave so many stories in this state ('Delivered') for too long because:
+Do not leave so many stories in a Delivered state (that is pending 'Accepted / Rejected') for too long because:
 
-* It reduces the velocity (in Pivotal Tracker), 
+* It reduces the Velocity (in Pivotal Tracker), 
 * Increases the likelihood that the app is not being developed in the correct / expected way
-* Increases stress levels of the project manager to have to review so many stories
-* Increases the chances of stories being rejected and then having to halt progress on stories going forward
+* Increases stress levels of the project manager to have to review too many stories 
+* Increases the chances of stories being rejected and then having to halt progress on moving forward in the backlog
 * Will increase the estimates being off by a few days (maybe weeks)
 * Reduces the motivation of the team since they like to see their work accepted as soon as possible
 
