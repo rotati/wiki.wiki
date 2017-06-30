@@ -16,3 +16,8 @@
 _Note_
 
 > git clone git@github.com-example:rotati/example.git
+
+
+## To Understand More About Multiple SSH Key on EC2, please, check out the link below:
+
+> http://www.freshblurbs.com/blog/2013/06/22/github-multiple-ssh-keys.html
