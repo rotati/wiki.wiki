@@ -1,4 +1,5 @@
 This wiki applies for Postgres 9.4 and later versions.
+More reference here, [PostgreSQL 9.4.12 Documentation](https://www.postgresql.org/docs/9.4/static/app-pgdump.html).
 
 # Without RDS (Development & Staging)
 ### Backup
