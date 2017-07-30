@@ -20,7 +20,7 @@ This wiki applies for Postgres 9.4 and later versions.
 
 # With RDS (Production)
 
-* To backup & restore data from RDS, we need to specify host and port number options to both scenario (Backup & Restore). You will prompted to confirm the password.
+* To backup & restore data from RDS, we need to specify host and port number options to both scenario (Backup & Restore). You will be prompted to confirm the password.
 
 `pg_dump db_name -h host_name -p port_number > backup_filename.dump`
 
