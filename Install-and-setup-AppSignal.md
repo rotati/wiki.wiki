@@ -11,17 +11,13 @@ And Click add app
 
 ![Image Add App](https://docs.appsignal.com/images/screenshots/dashboard.png?1500885718)
 
-And Then follow Instruction as image.
+Choose __Appsignal for Ruby__.
 
-![Image](https://lh4.googleusercontent.com/HaxGWWS_BO9Zwl2-OLJRUP5AH93ma-LrkJu0dCQ9KXtWSOueJvhAnVAMWATYXiIfbzaTxHZzmalQsVg=w2560-h1352-rw)
+![Image](https://docs.appsignal.com/images/screenshots/language_chooser.png?1500885718)
 
-__Add gem to Gemfile__
-```
-echo "gem 'appsignal'" >> Gemfile
-bundle install
-bundle exec appsignal install <your assignal key>
-```
-Checkout Image Below:
-![Image](https://lh4.googleusercontent.com/Dzn1GVNQjaE19rtm5IZ52OUrx4wAxE1oFDNoxUwrdNldtG2spQSclpL4cs29CiiT-JLMPMzUocOrRaA=w2560-h1352-rw)
+After choosing Ruby you will see instructions on how to install AppSignal in your app.
+Follow the instruction below
+
+![Image](https://docs.appsignal.com/images/screenshots/add_ruby_app.png?1500885718)
 
 # Done
