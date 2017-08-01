@@ -31,8 +31,10 @@
   * Open Android Studio
   * Tools > Android > SDK Manager (Bottom Right)
   * Create New Android Virtual Device
+  * Choose Device
   * Select System Image
   * Finish and click on green play button to run emulator
+  * Question on API Level, please visit this [link](https://developer.android.com/about/index.html)
 
 ##### 5. Configure Emulator to run from command
   * Fire up your terminal and paste this script:
