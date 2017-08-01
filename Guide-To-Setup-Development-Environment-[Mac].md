@@ -1,5 +1,3 @@
-# Guide for setup development environment:
-
 ### Install Xcode
 You have two options to choose, but I would like to recommend the first option since you got a Mac.
 1. Install Xcode from the Mac App Store.
@@ -18,28 +16,10 @@ Assuming that you have successfully installed homebrew, now fire up your termina
 
 `brew -v`
 
-Approximated result
-
-`Homebrew 1.x.x`
-
-To make sure Homebrew is feeling alright, type:
-
-`brew doctor`
-
-If it asks you to run brew update, do so.
-
 ### Install Git
 Make sure you got homebrew working before run the script below
 
 `brew install git`
-
-To verify your installation run:
-
-`git --version`
-
-Approximate expected result
-
-`git version 2.x.x`
 
 > Option : Configure Git
 >
@@ -57,7 +37,7 @@ Approximate expected result
 
 ### Where to go next?
 - For setup Ruby on Rails development please follow this link
-- For setup React Native development please follow this link
+- For setup React Native development please follow this [link](https://github.com/rotati/wiki/wiki/Guide-To-Setup-React-Native-Development-Environment-%5BMac%5D)
 
 ### Just options
 - Change Shells, from bash to zsh
