@@ -1,5 +1,3 @@
-# Install and setup AppSignal
-
 AppSignal is made for teams that want to build high quality applications. It offers amazing insights into errors and performance issues, plus host monitoring and an easy to use custom metrics platform.
 
 ## Create AppSignal Account
