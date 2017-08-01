@@ -9,7 +9,7 @@ After you have successfully sign up, goto [Account](https://appsignal.com/accoun
 
 And Click add app
 
-![Image Add App](https://lh5.googleusercontent.com/4A4pPe_ok0_yIGovmYrB75Gi3J8FS9M9_hzG0wSJ8D1X44aSBwAC4vb5YPsLSEpcMmPKPyXvqk6I7hg=w2560-h1352-rw)
+![Image Add App](https://docs.appsignal.com/images/screenshots/dashboard.png?1500885718)
 
 And Then follow Instruction as image.
 
