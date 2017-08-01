@@ -2,7 +2,7 @@
 
 ### iOS
 
-### Android
+### Android (SDK installed via Android Studio, not homebrew)
 
 ##### 1. JDK
 
