@@ -39,3 +39,7 @@ Ruby [Documentation reference](http://ruby-doc.org/stdlib-2.0.0/libdoc/net/smtp/
    end
 
 ```
+
+## Notice
+
+Please, let me know if you have any concerned. Thank
