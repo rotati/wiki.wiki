@@ -22,8 +22,11 @@
   A common place to put these settings is in a Rails initializer file such as `config/initializers/paper_trail.rb` or in an environment-specific configuration file such as `config/environments/test.rb`.
 
   a). Add these lines to the `config/initializers/paper_trail.rb`
+
+
+
     ```
-    // set the serializer to a JSON format
+    // PaperTrail stores your changes as a JSON dump.
     PaperTrail.serializer = PaperTrail::Serializers::JSON
     // track association
     PaperTrail.config.track_associations = true
