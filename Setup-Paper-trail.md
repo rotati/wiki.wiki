@@ -8,6 +8,7 @@
    bundle exec rake db:migrate
    ```
    b) generate with `PaperTrail.config.track_associations = true`
+
     ```
     bundle exec rails generate paper_trail:install --with_associations
     bundle exec rake db:migrate
