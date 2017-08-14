@@ -4,7 +4,7 @@ Follow these general patterns for index pages:
 
 * Breadcrumbs at the top.
 * Filter section collapsed by default with search / reset buttons on bottom left when expanded (see [OSCaR for example](https://drive.google.com/open?id=0B1cwpjAA4a0SSTR0ZlBvY2llZm8)).
-* Add new item button on bottom right and floating on the screen and always visible (see Wikiupedua for example).
+* Add new item button on bottom right and floating on the screen and always visible (see [Wikiupedua for example](https://drive.google.com/open?id=0B1cwpjAA4a0STFFQVmE5TlNBY1k)).
 * Table layout is the default
 * Table is sortable
 * Button to switch between table and card layout
