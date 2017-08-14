@@ -8,6 +8,7 @@ Follow these general patterns for index pages:
 * Table layout is the default
 * Table is sortable
 * Button to switch between table and card layout
+* Use [masonry](https://masonry.desandro.com/) for dynamically resizing cards if necessary.
 * Foe card layout then follow the [card layout pattern](https://getbootstrap.com/docs/4.0/components/card/).
 * In card layout always follows same pattern of title at top with 3 buttons at the bottom: HISTORY, EDIT, DELETE (see Wikiupedia for example)
 * Use the same font and color on the header
