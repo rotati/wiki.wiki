@@ -3,7 +3,7 @@
 Follow these general patterns for index pages:
 
 * Breadcrumbs at the top.
-* Filter section collapsed by default with search / reset buttons on bottom left when expanded (see OSCaR for example)
+* Filter section collapsed by default with search / reset buttons on bottom left when expanded (see OSCaR for example). ![index-view-filter-ui-pattern-1](https://drive.google.com/open?id=0B1cwpjAA4a0SSTR0ZlBvY2llZm8)
 * Add new item button on bottom right and floating on the screen and always visible (see Wikiupedua for example).
 * Table layout is the default
 * Table is sortable
