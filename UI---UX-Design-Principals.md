@@ -12,3 +12,14 @@ Follow these general patterns for index pages:
 * For card layout then follow the [card layout pattern](https://getbootstrap.com/docs/4.0/components/card/).
 * In card layout always follows same pattern of title at top with 3 buttons at the bottom: HISTORY, EDIT, DELETE (see [Wikiupedia for example](https://drive.google.com/open?id=0B1cwpjAA4a0SOUltYnVIZXdvUVk))
 * Use the same font and color on the header
+
+## Show Pages
+
+Follow these general patterns for show pages:
+
+* Breadcrumbs at top
+* Header bar at top just under (see [Wikiupedia for example]())
+* Images displayed as cards running left to right across the top
+* Type / Value details displayed as list separated by dots (see [Yellow Page for example]())
+* If item has children show a button that will link to the children index view for that item (see [Wikiupedia for example]())
+* Show the 3 buttons at the bottom: HISTORY, EDIT, DELETE similar to card view (see [Wikiupedia for example](https://drive.google.com/open?id=0B1cwpjAA4a0SOUltYnVIZXdvUVk))
