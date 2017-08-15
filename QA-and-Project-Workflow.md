@@ -3,7 +3,7 @@
 * PM Complete story with as much detail as possible ('As a..., I want..., So that...')
 * Developer [estimates the story](https://github.com/rotati/wiki/wiki/Story-estimates-in-Pivotal-Tracker), clicks 'Start' and begins work.
 * Developer Finish and submit Pull request and adds the link of the Pull Request to the story
-* Code is reviewed by code reviewer (code reviewer leaves comment on story '@panha code review passed')
+* Code is reviewed by code reviewer and when complete will notify the developer.
 * Developer Delivers the story (with comment '@panha here are the links: + adds screen shots from Staging if necessary')
    * QA Tests feature
    * Reject if feature is not working / not delivered as expected. Some reasons are: not following '[Design Principals](https://github.com/rotati/wiki/wiki/Design-Principals)', does not follow expected requirements, breaks or crashes app etc.
