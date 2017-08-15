@@ -4,10 +4,11 @@
 * Developer [estimates the story](https://github.com/rotati/wiki/wiki/Story-estimates-in-Pivotal-Tracker), clicks 'Start' and begins work.
 * Developer Finish and submit Pull request and adds the link of the Pull Request to the story
 * Code is reviewed by code reviewer and when complete will notify the developer.
-* Developer Delivers the story (with comment '@panha here are the links: + adds screen shots from Staging if necessary')
+* Developer deploys the feature to Staging and Delivers the story in Pivotal Tracker (with comment '@panha here are the links: + adds screen shots from Staging if necessary')
    * QA Tests feature
    * Reject if feature is not working / not delivered as expected. Some reasons are: not following '[Design Principals](https://github.com/rotati/wiki/wiki/Design-Principals)', does not follow expected requirements, breaks or crashes app etc.
    * Writes comment '@damon QA passed' if passed QA
+   * In some cases we may ask the client to check the feature before ...
    * PM will mark stories as Accepted / Rejected
 * Demo on the release date (or 1 day before) as shown in the Release story of the project backlog. NOTE: All backlogs now must have at least 1 release story which is also added to our release calendar.
 * During the demo remember to update the ScoreCard in [Stemware](http://stemware.io)
