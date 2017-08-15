@@ -21,5 +21,5 @@ Follow these general patterns for show pages:
 * Header bar at top just under (see [Wikiupedia for example](https://drive.google.com/open?id=0B1cwpjAA4a0SZlVVaGVtbHlaMzA))
 * Images displayed as cards running left to right across the top
 * Type / Value details displayed as list separated by dots (see [Yellow Page for example](https://drive.google.com/open?id=0B1cwpjAA4a0SNW94YTlxa1NxblU))
-* If item has children show a button that will link to the children index view for that item (see [Wikiupedia for example]())
+* If item has children show a button that will link to the children index view for that item (see [Wikiupedia for example](https://drive.google.com/open?id=0B1cwpjAA4a0SWFdkSnV0TUhqbTQ))
 * Show the 3 buttons at the bottom: HISTORY, EDIT, DELETE similar to card view (see [Wikiupedia for example](https://drive.google.com/open?id=0B1cwpjAA4a0SOUltYnVIZXdvUVk))
