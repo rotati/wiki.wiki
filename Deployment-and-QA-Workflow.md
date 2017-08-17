@@ -5,7 +5,7 @@
 
 ## Story completion, pull request, code review
 
-* Developer Finish and submit Pull request to the Master branch 
+* Developer finishes the story, clicks 'Finish' and submit Pull request to the Master branch 
 * Code is reviewed by code reviewer and when complete will notify the developer.
 
 ## Deployment to Staging
@@ -29,6 +29,7 @@
 * IF any issues seem to be happening now (like error count shooting up rapidly) then simply deploy the stable branch back to Production and figure out what is happening using logs and further testing in Staging.
 * Developer then merges their branch into the stable branch (which should trigger an auto deployment of stable to Production).
 * Developer then checks the Production server again and keeps a close eye on performance, errors and so on.
+* Developer clicks 'Delivered' in Pivotal Tracker.
 
 ## Feature testing in Production behind feature flags
 
@@ -36,6 +37,7 @@
 * Anyone at Rotati can test the feature
 * Specific users of the clients team can also be given access to test the feature
 * Once the feature is approved by the client the story can be finally Accepted (and the feature flags removed - see below)! Yay!
+* Project manager will click 'Accepted' on the story in Pivotal Tracker.
 
 ## (Optional) % Rollout to a random group of users
 
@@ -49,15 +51,17 @@
 * Developer will perform some performance and error checking as mentioned above
 * Developer will merge their branch into stable, thus triggering a deployment of stable to Production which essentially will make the new feature live to all (since the feature flag has been removed).
 
-# Application Demos
+## Application Demos
 
 * Demo the application to the entire team periodically so that everyone is on the same page
 * Demos allow for cross team collaboration, ideas and knowledge sharing
 * During the demo remember to update the ScoreCard in [Stemware](http://stemware.io)
 
-# NOTES
+## NOTES
 
-Do not leave too many stories in a 'Delivered' state (that is pending 'Accepted / Rejected') for too long because:
+Do not leave too many stories in a 'Delivered' state (that is pending 'Accepted / Rejected'). To avoid this we need to ensure that the customer checks the feature as soon as possible while its behind the feature flag. 
+
+If we delay too long for the client to give feedback then we risk the following issues:
 
 * It reduces the Velocity (in Pivotal Tracker), 
 * Increases the likelihood that the app is not being developed in the correct / expected way
@@ -65,5 +69,6 @@ Do not leave too many stories in a 'Delivered' state (that is pending 'Accepted 
 * Increases the chances of stories being rejected and then having to halt progress on moving forward in the backlog
 * Will increase the estimates being off by a few days (maybe weeks)
 * Reduces the motivation of the team since they like to see their work accepted as soon as possible
+* It means the client is less engaged with the product development
 
-The best way to keep the team on track and motivated is to review their work at your earliest possible convenience. I suggest *checking in with the team at least twice per week* to do this. Have a review of the backlog, progress so far, accept / reject stories. It will keep the team motivated and the project on track!
+Keeping the client involved ensures that we keep momentum up and expectations met!
