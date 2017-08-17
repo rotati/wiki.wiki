@@ -38,7 +38,8 @@ The main outcome of following this approach is so that as a team we can deploy, 
 ## Feature testing in Production behind feature flags
 
 * Feature is now deployed into Production and is behind a feature flag
-* Anyone at Rotati can test the feature
+* Project Manager can notify client and/or client representative to test the feature directly in Production
+* Anyone at Rotati can also test the feature
 * Specific users of the clients team can also be given access to test the feature
 * Once the feature is approved by the client the story can be finally Accepted (and the feature flags removed - see below)! Yay!
 * Project manager will click 'Accepted' on the story in Pivotal Tracker.
