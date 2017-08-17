@@ -20,7 +20,7 @@
    * Writes comment '@damon QA passed' if passed QA
    * PM will write comments back to the developer to either make further changes or to deploy the feature to Production.
 
-# Feature Branch Deployment to Production and Performance Testing
+## Feature Branch Deployment to Production and Performance Testing
 
 * Developer will merge stable INTO their feature branch
 * Developer then deploys their branch to Production
@@ -36,6 +36,10 @@
 * Anyone at Rotati can test the feature
 * Specific users of the clients team can also be given access to test the feature
 * Once the feature is approved by the client the story can be finally Accepted (and the feature flags removed - see below)! Yay!
+
+## (Optional) % Rollout to a random group of users
+
+### TBA
 
 ## Removing feature flags from Production
 
