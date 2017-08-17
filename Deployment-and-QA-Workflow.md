@@ -1,16 +1,19 @@
 # Motivation
 
-The main outcome of following this approach is so that as a team we can deploy, well testing, working features on a daily basis. It's also so that we can get much more involvement from the client or a representative of the client. Read on!
+The main outcome of following this approach is so that as a team we can deploy, well tested, working features on a daily basis. It's also so that we can get much more involvement from the client or a representative of the client. Read on!
 
 ## Story creation and start
 
-* PM Complete story with as much detail as possible ('As a..., I want..., So that...')
-* Developer [estimates the story](https://github.com/rotati/wiki/wiki/Story-estimates-in-Pivotal-Tracker), clicks 'Start' and begins work.
+* Project Manager adds a new story with as much detail as possible ('As a..., I want..., So that...')
+* Developer [estimates the story](https://github.com/rotati/wiki/wiki/Story-estimates-in-Pivotal-Tracker)
+* Developer clicks 'Start' and begins work.
 
 ## Story completion, pull request, code review
 
-* Developer finishes the story, clicks 'Finish' and submit Pull request to the Master branch 
-* Code is reviewed by code reviewer and when complete will notify the developer.
+* Developer finishes the story, clicks 'Finish' 
+* Developer submits a Pull request to the Master branch 
+* Code is reviewed by code reviewer having a constructive discussion with developer
+* Eventually the code review passes and we move on!
 
 ## Deployment to Staging
 
@@ -52,9 +55,10 @@ The main outcome of following this approach is so that as a team we can deploy, 
 
 * Developer will branch from stable branch
 * Developer will remove the feature flags for this feature
-* Developer will branch deploy to production
+* Developer will perform a 'branch deploy' to production
 * Developer will perform some performance and error checking as mentioned above
 * Developer will merge their branch into stable, thus triggering a deployment of stable to Production which essentially will make the new feature live to all (since the feature flag has been removed).
+* Developer will merge stable into master to update the Staging environment.
 
 ## Pivotal Tracker States
 
