@@ -1,3 +1,7 @@
+# Motivation
+
+The main outcome of following this approach is so that as a team we can deploy, well testing, working features on a daily basis. It's also so that we can get much more involvement from the client or a representative of the client. Read on!
+
 ## Story creation and start
 
 * PM Complete story with as much detail as possible ('As a..., I want..., So that...')
@@ -41,7 +45,7 @@
 
 ## (Optional) % Rollout to a random group of users
 
-### TBA
+**TBA**
 
 ## Removing feature flags from Production
 
@@ -51,13 +55,22 @@
 * Developer will perform some performance and error checking as mentioned above
 * Developer will merge their branch into stable, thus triggering a deployment of stable to Production which essentially will make the new feature live to all (since the feature flag has been removed).
 
+## Pivotal Tracker States
+
+* Unstarted - speaks for itself!
+* Started - developer has started working on the feature. Code lives only in Development and Git!
+* Finished - developer has completed the feature. Code is pushed to Staging for QA testing.
+* Delivered - feature has passed QA testing in Staging and is now pushed to Production behind a feature flag.
+* Accepted - feature has been approved by the client in Production and the feature flag is REMOVED.
+* Rejected - feature has been rejected by the client and requires some modifications.
+
 ## Application Demos
 
 * Demo the application to the entire team periodically so that everyone is on the same page
 * Demos allow for cross team collaboration, ideas and knowledge sharing
 * During the demo remember to update the ScoreCard in [Stemware](http://stemware.io)
 
-## NOTES
+## Keeping the client involved and the team happy!
 
 Do not leave too many stories in a 'Delivered' state (that is pending 'Accepted / Rejected'). To avoid this we need to ensure that the customer checks the feature as soon as possible while its behind the feature flag. 
 
