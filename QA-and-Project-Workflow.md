@@ -2,17 +2,30 @@
 
 * PM Complete story with as much detail as possible ('As a..., I want..., So that...')
 * Developer [estimates the story](https://github.com/rotati/wiki/wiki/Story-estimates-in-Pivotal-Tracker), clicks 'Start' and begins work.
-* Developer Finish and submit Pull request and adds the link of the Pull Request to the story
+* Developer Finish and submit Pull request to the Master branch 
 * Code is reviewed by code reviewer and when complete will notify the developer.
-* Developer deploys the feature to Staging and Delivers the story in Pivotal Tracker (with comment '@panha here are the links: + adds screen shots from Staging if necessary')
+* Developer merges the feature into the Master branch and deploys the feature to Staging. 
+* Notify QA with a comment in the story like '@panha here are the links: + adds screen shots from Staging if necessary')
    * QA Tests feature
-   * Reject if feature is not working / not delivered as expected. Some reasons are: not following '[Design Principals](https://github.com/rotati/wiki/wiki/Design-Principals)', does not follow expected requirements, breaks or crashes app etc.
+   * QA will comment back to the developer if feature is not working / not delivered as expected. Some reasons are: not following '[Design Principals](https://github.com/rotati/wiki/wiki/Design-Principals)', does not follow expected requirements, breaks or crashes app etc.
    * Writes comment '@damon QA passed' if passed QA
-   * In some cases we may ask the client to check the feature before ...
-   * PM will mark stories as Accepted / Rejected
-* Demo on the release date (or 1 day before) as shown in the Release story of the project backlog. NOTE: All backlogs now must have at least 1 release story which is also added to our release calendar.
+   * PM will write comments back to the developer to either make further changes or to deploy the feature to Production.
+
+# Deployment to Production (behind a Feature Flag)
+
+* Developer will merge stable into their feature branch
+* Developer then deploys their branch to Production
+* Feature branch deployments to Production at this point are LOCKED
+* Developer checks that the Production server is still running as expected, that response times are good, error count is stable etc,etc. This should take about 10 or 15 minutes.
+* IF any issues seem to be happening now (like error count shooting up rapidly) then simply deploy the stable branch back to Production and figure out what is happening using logs and further testing in Staging.
+* Developer then merges their branch into the stable branch (which should trigger an auto deployment of stable to Production).
+* Developer then checks the Production server again and keeps a close eye on performance, errors and so on.
+
+# Application Demos
+
+* Demo the application to the entire team periodically so that everyone is on the same page
+* Demos allow for cross team collaboration, ideas and knowledge sharing
 * During the demo remember to update the ScoreCard in [Stemware](http://stemware.io)
-* Production Deployment and quick Sanity Check that everything is working (test the basics only).
 
 # NOTES
 
