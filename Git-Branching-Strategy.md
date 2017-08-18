@@ -9,5 +9,5 @@
    1. **NOTE** If during the performance testing there are any issues (such as error rate increase, performance decrease etc) then simply **redeploy the stable branch to Production** to revert the change.
    1. When a feature branch is in Production then ALL feature branch deployments are LOCKED (only stable branch can be deployed).
 1. Once the performance testing is approved merge your **feature branch** INTO **stable branch**  (this will trigger an automated deployment to the Production environment).
-1. Merge **stable branch** into **master branch**.
+1. Merge **stable branch** into **master branch** and DELETE your **feature branch**
 ![Branch](http://gdurl.com/A-V6)
