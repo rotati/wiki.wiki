@@ -7,7 +7,8 @@ The main outcome of following this approach is so that as a team we can deploy, 
 * Project Manager adds a new story with as much detail as possible ('As a..., I want..., So that...')
 * Project Manager needs to keep these stories as **small as possible**. This ensures that we will be able to deploy as **often as possible**.
 * Developer [estimates the story](https://github.com/rotati/wiki/wiki/Story-estimates-in-Pivotal-Tracker)
-* Developer clicks 'Start' and begins work.
+* Developer clicks 'Start'
+* Developer branches from **stable branch** always naming the branch starting with the story id e.g. `150350058_some_new_fancy_feature` where **150350058** is the Pivotal Tracker Story ID of the feature being developed. This is so that a comment can be added to the story automatically after deployment to Staging to notify QA.
 * Developer puts the feature behind a feature flag
 
 ## Story completion, pull request, code review
