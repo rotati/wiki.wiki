@@ -15,7 +15,7 @@ The main outcome of following this approach is so that as a team we can deploy, 
 
 * Developer finishes the story, clicks 'Finish' 
 * Developer submits a Pull request to the Master branch
-* Code is reviewed by code reviewer having a constructive discussion with developer
+* [Code is reviewed by your peers] having a constructive discussion together about it. How performs the code review? **Anyone** on the team! When to review? As soon as there is some appropriate time. For example, you are tired of looking at your code, you have just finished a feature, you need to go get some water or take a bathroom break. At any of these moments, take the time to check the pull request list and review the code there.
 * Eventually the code review passes and we move on!
 
 ## Deployment to Staging
