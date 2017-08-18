@@ -1,3 +1,7 @@
+### Important
+
+This has been depreciated in favor of a more [rapid deployment approach](https://github.com/rotati/wiki/wiki/Deployment-and-QA-Workflow).
+
 ## Introduction
 This guide is aimed to help you better understand how to better deal with deployments in your development workflow and provide some best practices for deployments. Sometimes a bad production deployment can ruin all the effort you invested in a development process. Having a solid deployment workflow can become one of the greatest advantages of your team.
 
