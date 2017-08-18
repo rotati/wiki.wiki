@@ -5,6 +5,7 @@ The main outcome of following this approach is so that as a team we can deploy, 
 ## Story creation and start
 
 * Project Manager adds a new story with as much detail as possible ('As a..., I want..., So that...')
+* Project Manager needs to keep these stories as **small as possible**. This ensures that we will be able to deploy as **often as possible**.
 * Developer [estimates the story](https://github.com/rotati/wiki/wiki/Story-estimates-in-Pivotal-Tracker)
 * Developer clicks 'Start' and begins work.
 * Developer puts the feature behind a feature flag
