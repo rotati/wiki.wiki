@@ -62,15 +62,6 @@ The main outcome of following this approach is so that as a team we can deploy, 
 * Developer will merge their branch into stable, thus triggering a deployment of stable to Production which essentially will make the new feature live to all (since the feature flag has been removed).
 * Developer will merge stable into master to update the Staging environment.
 
-## Pivotal Tracker States
-
-* **Unstarted** - speaks for itself!
-* **Started** - developer has started working on the feature. Code lives only in Development and Git!
-* **Finished** - developer has completed the feature. Code is pushed to Staging for QA testing.
-* **Delivered** - feature has passed QA testing in Staging and is now pushed to Production behind a feature flag.
-* **Accepted** - feature has been approved by the client in Production and the feature flag is REMOVED.
-* **Rejected** - feature has been rejected by the client and requires some modifications.
-
 ## Application Demos
 
 * Demo the application to the entire team periodically so that everyone is on the same page
@@ -92,3 +83,9 @@ If we delay too long for the client to give feedback then we risk the following 
 * It means the client is less engaged with the product development
 
 Keeping the client involved ensures that we keep momentum up and expectations met!
+
+## References
+
+[Pivotal Tracker States](https://github.com/rotati/wiki/wiki/Pivotal-Tracker-States)
+[Pivotal Tracker Story Point Estimates](https://github.com/rotati/wiki/wiki/Story-estimates-in-Pivotal-Tracker)
+[Git Branching Strategy] (https://github.com/rotati/wiki/wiki/Git-Branching-Strategy)
