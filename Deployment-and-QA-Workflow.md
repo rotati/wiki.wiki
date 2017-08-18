@@ -82,6 +82,6 @@ Keeping the client involved ensures that we keep momentum up and expectations me
 
 ## References
 
-[Pivotal Tracker States](https://github.com/rotati/wiki/wiki/Pivotal-Tracker-States)
-[Pivotal Tracker Story Point Estimates](https://github.com/rotati/wiki/wiki/Story-estimates-in-Pivotal-Tracker)
-[Git Branching Strategy](https://github.com/rotati/wiki/wiki/Git-Branching-Strategy)
+* [Pivotal Tracker States](https://github.com/rotati/wiki/wiki/Pivotal-Tracker-States)
+* [Pivotal Tracker Story Point Estimates](https://github.com/rotati/wiki/wiki/Story-estimates-in-Pivotal-Tracker)
+* [Git Branching Strategy](https://github.com/rotati/wiki/wiki/Git-Branching-Strategy)
