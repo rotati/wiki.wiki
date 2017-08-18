@@ -32,7 +32,7 @@ The main outcome of following this approach is so that as a team we can deploy, 
 ## Feature Branch Deployment to Production and Performance Testing
 
 * Developer will merge stable INTO their feature branch
-* Developer then deploys their branch to Production
+* Developer then deploys their feature branch to Production
 * Feature branch deployments to Production at this point are LOCKED
 * Developer checks that the Production server is still running as expected, that response times are good, error count is stable etc,etc. This should take about 10 or 15 minutes.
 * IF any issues seem to be happening now (like error count shooting up rapidly) then simply deploy the stable branch back to Production and figure out what is happening using logs and further testing in Staging.
@@ -48,10 +48,6 @@ The main outcome of following this approach is so that as a team we can deploy, 
 * Specific users of the clients team can also be given access to test the feature
 * Once the feature is approved by the client the story can be finally Accepted (and the feature flags removed - see below)! Yay!
 * Project manager will click 'Accepted' on the story in Pivotal Tracker.
-
-## (Optional) % Rollout to a random group of users
-
-**TBA**
 
 ## Removing feature flags from Production
 
@@ -88,4 +84,4 @@ Keeping the client involved ensures that we keep momentum up and expectations me
 
 [Pivotal Tracker States](https://github.com/rotati/wiki/wiki/Pivotal-Tracker-States)
 [Pivotal Tracker Story Point Estimates](https://github.com/rotati/wiki/wiki/Story-estimates-in-Pivotal-Tracker)
-[Git Branching Strategy] (https://github.com/rotati/wiki/wiki/Git-Branching-Strategy)
+[Git Branching Strategy](https://github.com/rotati/wiki/wiki/Git-Branching-Strategy)
