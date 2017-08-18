@@ -1,6 +1,3 @@
-## Our branching strategy in Git
-
-![Branch](http://gdurl.com/A-V6)
 1. Cut a new **feature branch** off the **stable branch**
 1. Make changes to your new branch and commit
 1. Get the latest version of the stable branch code by merging the **stable branch** INTO your **feature branch**
@@ -11,3 +8,4 @@
 1. Deploy your **feature branch** **directly to Production** for [Performance testing](https://github.com/rotati/wiki/wiki/Deployment-and-QA-Workflow#feature-branch-deployment-to-production-and-performance-testing).
 1. Once the performance testing is approved merge your **feature branch** INTO **stable branch**  (this will trigger an automated deployment to the Production environment).
 1. Merge **stable branch** into **master branch**.
+![Branch](http://gdurl.com/A-V6)
