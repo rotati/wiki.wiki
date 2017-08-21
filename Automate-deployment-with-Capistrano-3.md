@@ -66,7 +66,7 @@ You could replace **test_app.rotati.com** with your server public IP if you don'
 
 In the `config/deploy.rb` file replace all the content with these lines:
 
-```
+```ruby
 lock '3.4.0'
 
 set :application, 'test_app'
