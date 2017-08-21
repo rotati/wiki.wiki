@@ -33,12 +33,14 @@ private
     // initialize instances
     @name_space ||= Redis::Namespace.new(Rails.env, redis: $redis)
     @rollout ||= Rollout.new(@name_space)
+
     // randomize for percentage rollout
     @options ||= @rollout.instance_variable_get("@options")
     @options[:randomize_percentage] = true
     
     // define groups of users 
     @rollout.define_group(:percentage_user)
+
     // defined specific users
     @rollout.define_group(:admin) do |user|
       user.admin? && user.email[/.+@rotati\.com/]
