@@ -2,6 +2,15 @@
 
 please refer the redis websit for more info: https://redis.io/topics/quickstart
 
+or just run `brew install redis` for Mac users
+and for ubuntu users
+``` 
+   sudo add-apt-repository ppa:chris-lea/redis-server
+   sudo apt-get update
+   sudo apt-get install redis-server
+```
+To start the redis server, run `redis-server` in your terminal
+
 ## Include the gem in your Gemfile
 
 the gems will update gradually, please goto https://rubygems.org/ and use the latest update 
@@ -13,13 +22,52 @@ gem 'redis-namespace', '~> 1.5', '>= 1.5.3'
 ```
 ## How it works
 
-Initialize a rollout object. create a file in `config/initializers/rollout_setup.rb` assign it to a global var with the namespace.
+ 1. Initialize a rollout object. In `app/controllers/application_controller.rb` we created a method called `rollout_setup`.
 
 ```ruby
-$name_space = Redis::Namespace.new(Rails.env, redis: $redis)
-$rollout = Rollout.new($name_space)
-$rollout.activate_group(:condo_development, :admin)
-$rollout.define_group(:admin) do |user|
-  user.admin? && user.first_name.downcase == 'darren'
-end
+before_action :set_company
+before_action :rollout_setup
+
+private
+ def rollout_setup
+    // initialize instances
+    @name_space ||= Redis::Namespace.new(Rails.env, redis: $redis)
+    @rollout ||= Rollout.new(@name_space)
+    // randomize for percentage rollout
+    @options ||= @rollout.instance_variable_get("@options")
+    @options[:randomize_percentage] = true
+    
+    // define groups of users 
+    @rollout.define_group(:percentage_user)
+    // defined specific users
+    @rollout.define_group(:admin) do |user|
+      user.admin? && user.email[/.+@rotati\.com/]
+    end
+
+    // activate the group `:feature, :group`
+    @rollout.activate_group(:development, :admin)
+    @rollout.activate_group(:percentage_rollout, :percentage_user)
+    // telling which group we want to have a percentage rollout
+    @rollout.activate_percentage :percentage_rollout, 50
+  end
+```
+
+ 2. create a rollout helper method for our views 
+    in `app/helpers/admin` called `rollout_helper.rb` so that we reuse it later
+```ruby
+  module Admin
+    module RolloutHelper
+      def rollout?(name)
+        @rollout.active? name, current_user
+      end
+    end
+  end
+```
+in the view passing the feature name that we create above
+```ruby
+  .col-xs-12
+  - if rollout? :percentage_rollout
+    %h2
+      Hello
+      =current_user.first_name.downcase.titleize
 ```
