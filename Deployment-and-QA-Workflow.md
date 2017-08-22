@@ -16,6 +16,7 @@ The main outcome of following this approach is so that as a team we can deploy, 
 * Developer finishes the story, clicks 'Finish' 
 * Developer submits a Pull request to the Master branch (this should automatically trigger a message in the teams Slack channel to notify the team that there is code ready to review)
 * Code is reviewed by your peers having a constructive discussion together about it. Who performs the code review? **Anyone** on the team! When can I perform the code review on someones pull request? As soon as there is some appropriate time. For example, you are tired of looking at your code, you have just finished a feature, you need to go get some water or take a bathroom break. At any of these moments, take the time to check the pull request list and review the code there.
+* During Code Review please follow [our best practices](https://github.com/rotati/wiki/wiki/Code-Review-Process-and-Best-Practices).
 * Eventually the code review passes and we move on to the next step!
 
 ## Deployment to Staging
