@@ -45,7 +45,7 @@ The main outcome of following this approach is so that as a team we can deploy, 
 ## Feature testing in Production behind feature flags
 
 * Feature is now deployed into Production and is behind a feature flag
-* Project Manager will ask the Developer for the test specification report from CodeShip specific to the feature being deployed and will add these details to the story.
+* Project Manager will ask the Developer for the test specification report from CodeShip specific to the feature being deployed and will add these details to the story. This is basically the feature spec output.
 * Project Manager can notify client and/or client representative to test the feature directly in Production
 * Anyone at Rotati can also test the feature
 * Specific users of the clients team can also be given access to test the feature
