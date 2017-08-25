@@ -62,4 +62,5 @@ set :default_lock_expiry, (15 * 60)
 ```
 ---
 References: https://github.com/maruf-freelancer/capistrano-deploy-lock
-you may want to look at this: https://github.com/ndbroadbent/capistrano_deploy_lock
+
+you may also want to look at this: https://github.com/ndbroadbent/capistrano_deploy_lock
