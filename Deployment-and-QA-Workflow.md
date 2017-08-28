@@ -23,6 +23,7 @@ The main outcome of following this approach is so that as a team we can deploy, 
 ## Deployment to Staging
 
 * Developer merges the feature into the Master branch (which will trigger an auto deploy to the Staging environment).
+* NOTE: if there are merge conflicts then _always_ resolve these conflicts by merging your branch INTO master and keeping both sets of code. It's recommended to do this on your own development machine rather than the Github UI.
 * When the deployment is complete the Developer clicks 'Finish' 
 
 ## QA Testing Process in Staging
