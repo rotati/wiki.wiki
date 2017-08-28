@@ -5,7 +5,7 @@ The main outcome of following this approach is so that as a team we can deploy, 
 ## Story creation and start
 
 * Project Manager adds a new story with as much detail as possible ('As a..., I want..., So that...')
-* Project Manager will include in the story the text to be used for the RSpec specification to be run.
+* Project Manager will include in the story the text to be used for the RSpec specification.
 * Project Manager needs to keep these stories as **small as possible**. This ensures that we will be able to deploy as **often as possible**.
 * Developer [estimates the story](https://github.com/rotati/wiki/wiki/Story-estimates-in-Pivotal-Tracker)
 * Developer clicks 'Start'
