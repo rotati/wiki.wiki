@@ -5,6 +5,7 @@ The main outcome of following this approach is so that as a team we can deploy, 
 ## Story creation and start
 
 * Project Manager adds a new story with as much detail as possible ('As a..., I want..., So that...')
+* Project Manager will include in the story the text to be used for the RSpec specification to be run.
 * Project Manager needs to keep these stories as **small as possible**. This ensures that we will be able to deploy as **often as possible**.
 * Developer [estimates the story](https://github.com/rotati/wiki/wiki/Story-estimates-in-Pivotal-Tracker)
 * Developer clicks 'Start'
@@ -26,8 +27,7 @@ The main outcome of following this approach is so that as a team we can deploy, 
 
 ## QA Testing Process in Staging
 
-* Notify QA with a comment in the story like '@panha here are the links: + adds screen shots from Staging if necessary')
-   * QA Tests feature.
+* Notify QA with a comment in the story like '@panha here are the links: + adds screen shots from Staging if necessary'). The QA team will test feature based on the specification written for the feature.
    * If feature FAILS QA then:
        * QA will comment back to the developer if feature is not working / not delivered as expected. Some reasons are: not following '[Design Principals](https://github.com/rotati/wiki/wiki/Design-Principals)', does not follow expected requirements, breaks or crashes app etc.
        * Developer will continue to make changes on their feature branch, commit code changes to github and submit a new Pull Request for code review.
