@@ -24,13 +24,16 @@ The main outcome of following this approach is so that as a team we can deploy, 
 * Developer merges the feature into the Master branch (which will trigger an auto deploy to the Staging environment).
 * When the deployment is complete the Developer clicks 'Finish' 
 
-## QA Process in Staging
+## QA Testing Process in Staging
 
 * Notify QA with a comment in the story like '@panha here are the links: + adds screen shots from Staging if necessary')
-   * QA Tests feature
-   * QA will comment back to the developer if feature is not working / not delivered as expected. Some reasons are: not following '[Design Principals](https://github.com/rotati/wiki/wiki/Design-Principals)', does not follow expected requirements, breaks or crashes app etc.
-   * Writes comment '@damon QA passed' if passed QA
-   * PM will write comments back to the developer to either make further changes or to deploy the feature to Production.
+   * QA Tests feature.
+   * If feature FAILS QA then:
+       * QA will comment back to the developer if feature is not working / not delivered as expected. Some reasons are: not following '[Design Principals](https://github.com/rotati/wiki/wiki/Design-Principals)', does not follow expected requirements, breaks or crashes app etc.
+       * Developer will continue to make changes on their feature branch, commit code changes to github and submit a new Pull Request for code review.
+   * If the feature PASSES QA then:
+       * Writes comment '@damon QA passed' if passed QA
+       * PM will write comments back to the developer to either make further changes or to deploy the feature to Production.
 
 ## Feature Branch Deployment to Production and Performance Testing
 
