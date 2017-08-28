@@ -5,6 +5,7 @@
 1. Once code has been reviewed and approved, merge your **feature branch** INTO **master branch** (this will trigger an automated deployment to the Staging environment).
 1. The code is [QA tested](https://github.com/rotati/wiki/wiki/Deployment-and-QA-Workflow#qa-process-in-staging) in Staging environment
 1. Once QA testing is approved then merge **stable branch** INTO your **feature branch**
+   1. If QA fails then you will need to go back to step 2.
 1. Deploy your **feature branch** **directly to Production** for [Performance testing](https://github.com/rotati/wiki/wiki/Deployment-and-QA-Workflow#feature-branch-deployment-to-production-and-performance-testing). 
    1. **NOTE** If during the performance testing there are any issues (such as error rate increase, performance decrease etc) then simply **redeploy the stable branch to Production** to revert the change.
    1. When a feature branch is in Production then ALL feature branch deployments are LOCKED (only stable branch can be deployed).
