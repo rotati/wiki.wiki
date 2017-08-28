@@ -61,6 +61,7 @@ The main outcome of following this approach is so that as a team we can deploy, 
 * Developer will perform some performance and error checking as mentioned above
 * Developer will merge their branch into stable, thus triggering a deployment of stable to Production which essentially will make the new feature live to all (since the feature flag has been removed).
 * Developer will merge stable into master to update the Staging environment.
+* Developer will delete their feature branch :)
 
 ## Application Demos
 
