@@ -33,4 +33,4 @@ Follow these general patterns for form pages:
 * Show a "Save" OR "Update" button in the bottom left with a "Cancel" button next to it,.
 * Multi-select drop downs should appear like a standard 'Select2' component.
 * Rich text boxs should only show buttons for Bold, Italic, Justification and Lists.
-* For sub-resource lists then wrap in a box and put a plus in the top right of the header of the box and have a a delete and an optional move / re-order button next to each item
+* For sub-resource lists then wrap in a box and put a plus in the top right of the header of the box and have a a delete and an optional move / re-order button next to each item (see [Wikiupedia for example](https://drive.google.com/open?id=0B1cwpjAA4a0SRkluT0lZSFFOWVU))
