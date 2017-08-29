@@ -23,3 +23,13 @@ Follow these general patterns for show pages:
 * Type / Value details displayed as list separated by dots (see [Yellow Page for example](https://drive.google.com/open?id=0B1cwpjAA4a0SNW94YTlxa1NxblU))
 * If item has children show a button that will link to the children index view for that item (see [Wikiupedia for example](https://drive.google.com/open?id=0B1cwpjAA4a0SWFdkSnV0TUhqbTQ))
 * Show the 3 buttons at the bottom: HISTORY, EDIT, DELETE similar to card view (see [Wikiupedia for example](https://drive.google.com/open?id=0B1cwpjAA4a0SdllfWEk0R2Roa2M))
+
+## Form Pages
+
+Follow these general patterns for form pages:
+
+* Put field name above the form element
+* Put a star symbol next to fields that are required
+* Show a "Save" OR "Update" button in the bottom left with a "Cancel" button next to it,.
+* Multi-select drop downs should appear like a standard 'Select2' component.
+* Rich text boxs should only show buttons for Bold, Italic, Justification and Lists.
