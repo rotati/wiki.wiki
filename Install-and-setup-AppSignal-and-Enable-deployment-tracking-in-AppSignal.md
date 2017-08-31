@@ -68,3 +68,5 @@ staging:
 
 
 # Done
+---
+Ref: https://github.com/appsignal/appsignal-examples/tree/capistrano%2Bdotenv
