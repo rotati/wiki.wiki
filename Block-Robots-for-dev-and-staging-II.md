@@ -31,3 +31,6 @@ in app/helpers create robots_txt.rb
         response.finish
       end
     end
+
+Reference: https://blog.ragnarson.com/2013/11/15/hide-your-staging-environment-from-google.html
+* There is error when we put robots_txt.rb in lib, so we changed it to helper.
