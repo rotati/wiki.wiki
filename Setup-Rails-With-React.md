@@ -115,7 +115,7 @@ MyApp::Application.configure do
   config.react.server_renderer_directories = ["/app/assets/javascripts", "/app/javascripts/"]
 end
 ```
-__React Rais already does it for us. skip it if we dont need to override__
+__React Rails already does it for us. Skip it if we dont need to override__
 
 
 ## Component Generator
