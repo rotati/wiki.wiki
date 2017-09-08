@@ -35,7 +35,7 @@ The main outcome of following this approach is so that as a team we can deploy, 
        * Writes comment '@damon QA passed' if passed QA
        * PM will write comments back to the developer to either make further changes or to deploy the feature to Production.
 
-## Decide weather to add a feature flag or not!
+## Decide whether to add a feature flag or not!
 
 * At this point the feature has gone through lots of testing but still needs more - in Production!
 * Developer can decide at this point if the feature needs a feature flag or not. It really depends on the size of the feature and the risk of breaking in Production.
