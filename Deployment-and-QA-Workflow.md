@@ -10,12 +10,11 @@ The main outcome of following this approach is so that as a team we can deploy, 
 * Developer [estimates the story](https://github.com/rotati/wiki/wiki/Story-estimates-in-Pivotal-Tracker)
 * Developer clicks 'Start'
 * Developer branches from **stable branch** always naming the branch starting with the story id e.g. `150350058_some_new_fancy_feature` where **150350058** is the Pivotal Tracker Story ID of the feature being developed. This is so that a comment can be added to the story automatically after deployment to Staging to notify QA.
-* Developer puts the feature behind a feature flag
 
 ## Story completion, pull request, code review
 
 * Developer submits a Pull request to the Master branch (this should automatically trigger a message in the teams Slack channel to notify the team that there is code ready to review)
-* Code is reviewed by your peers having a constructive discussion together about it. Who performs the code review? **Anyone** on the team! When can I perform the code review on someones pull request? As soon as there is some appropriate time. For example, you are tired of looking at your code, you have just finished a feature, you need to go get some water or take a bathroom break. At any of these moments, take the time to check the pull request list and review the code there.
+* Code is reviewed by your peers having a constructive discussion together about it. Who performs the code review? **Anyone** on the team! When can I perform the code review on someones pull request? we have two time slots in the day: 9am and 1.30pm which will be completely reserved for code review. At both of these times of the day, if there is any pull request that needs to be reviewed then it must be done at the this time!
 * Ask the PM to **review the specification text** so that it can be re-written if necessary.
 * During Code Review please follow [our best practices](https://github.com/rotati/wiki/wiki/Code-Review-Process-and-Best-Practices).
 * Eventually the code review passes and we move on to the next step!
@@ -36,6 +35,12 @@ The main outcome of following this approach is so that as a team we can deploy, 
        * Writes comment '@damon QA passed' if passed QA
        * PM will write comments back to the developer to either make further changes or to deploy the feature to Production.
 
+## Decide weather to add a feature flag or not!
+
+* At this point the feature has gone through lots of testing but still needs more - in Production!
+* Developer can decide at this point if the feature needs a feature flag or not. It really depends on the size of the feature and the risk of breaking in Production.
+* So take this time to decide and talk with the PM about it too if you like.
+
 ## Feature Branch Deployment to Production and Performance Testing
 
 * Developer will merge stable INTO their feature branch
@@ -47,17 +52,17 @@ The main outcome of following this approach is so that as a team we can deploy, 
 * Developer then checks the Production server again and keeps a close eye on performance, errors and so on.
 * Developer clicks 'Delivered' in Pivotal Tracker.
 
-## Feature testing in Production behind feature flags
+## Feature testing in Production (optionally behind a feature flags)
 
-* Feature is now deployed into Production and is behind a feature flag
+* Feature is now deployed into Production and is optionally behind a feature flag
 * Project Manager will ask the Developer for the test specification report from CodeShip specific to the feature being deployed and will add these details to the story. This is basically the feature spec output.
 * Project Manager can notify client and/or client representative to test the feature directly in Production
 * Anyone at Rotati can also test the feature
 * Specific users of the clients team can also be given access to test the feature
-* Once the feature is approved by the client the story can be finally Accepted (and the feature flags removed - see below)! Yay!
+* Once the feature is approved by the client the story can be finally Accepted (and the feature flags removed if there are any - see below)! Yay!
 * Project manager will click 'Accepted' on the story in Pivotal Tracker.
 
-## Removing feature flags from Production
+## Removing feature flags from Production (only for features where feature flags have been applied)
 
 * Developer will branch from stable branch
 * Developer will remove the feature flags for this feature
@@ -69,7 +74,7 @@ The main outcome of following this approach is so that as a team we can deploy, 
 
 ## Application Demos
 
-* Demo the application to the entire team periodically so that everyone is on the same page
+* Demo the application to the entire team every 2 week so that everyone is on the same page
 * Demos allow for cross team collaboration, ideas and knowledge sharing
 * During the demo remember to update the ScoreCard in [Stemware](http://stemware.io)
 
