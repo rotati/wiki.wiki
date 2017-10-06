@@ -5,6 +5,7 @@ please refer the redis websit for more info: https://redis.io/topics/quickstart
 or just run `brew install redis` for Mac users
 and for ubuntu users
 ``` 
+   brew install redis //for Mac users
    sudo add-apt-repository ppa:chris-lea/redis-server
    sudo apt-get update
    sudo apt-get install redis-server
