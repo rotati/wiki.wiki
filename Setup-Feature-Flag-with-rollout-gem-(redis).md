@@ -74,3 +74,8 @@ in the view passing the feature name that we create above
       Hello
       =current_user.first_name.downcase.titleize
 ```
+---
+References:
+https://github.com/fetlife/rollout
+https://github.com/resque/redis-namespace
+https://redis.io/topics/quickstart
