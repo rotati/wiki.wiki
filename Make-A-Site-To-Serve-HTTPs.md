@@ -54,3 +54,13 @@ NOTE: oscar-web is a sample project directory. Feel free to change it to which f
          return 410;
        }
     }
+
+### Step 3 : Restart NGINX
+
+`sudo service nginx restart`
+
+You might have a different command to restart NGINX based on how you set it up.
+
+You will be prompted to type your admin password. Enter the password, and if the server is restarted successfully, you can navigate to your website and it will now serve as HTTPs. Don't forget to visit your website by using Firefox because Firefox uses a better security tool to check your certificates than other browsers.
+
+**Note:** You should put all stuff of your certificates in your `certificate.crt` including CERTIFICATE REQUEST and Intermediate CA.
