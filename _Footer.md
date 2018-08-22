@@ -1,1 +1,1 @@
-beans
+bean salad and crunchy tilapia
