@@ -1,1 +1,1 @@
-bean salad and crunchy tilapia
+bean salad and crunchy tilapia. But is it really crunchy?
