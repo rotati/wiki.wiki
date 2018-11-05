@@ -124,6 +124,8 @@ To install Postgres using RDS just follow the wizard in the RDS console and use 
 * Availability Zone: (Use the same as the EC2 Instance that will connect to this database)
 * Backup Retention Period: 7 days
 * Auto Minor Version Upgrade: Yes
+* Public Accessibility: No
+* Enable Deletion Protection: Yes
 
 Other settings, use your judgment!
 
