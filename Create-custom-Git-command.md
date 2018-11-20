@@ -35,3 +35,5 @@ Make the file executable by executing the following `chmod +x /usr/bin/git-publi
 ## Step 4
 
 Now the fun part! Run the command!
+
+TELL US HOW TO MAKE A FILE MY DUDE
