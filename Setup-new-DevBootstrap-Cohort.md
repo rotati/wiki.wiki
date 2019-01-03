@@ -15,7 +15,7 @@ This is the process we can follow to setup, promote, enroll and manage new DevBo
     1. **Update** the dates on the '/pricing/' page to the next cohort dates
     1. **Grab** the form html snippet by going to the form in Google, click "SEND", then select the "<>" from the menu and copy the html iframe snippet.
 1. Test the Embedded form from the website and confirm that it submits the data to the spreadsheet as expected.
-1. Hook up the auto email script to the spreadsheet and test it works by submitting another application!
+1. Hook up the auto email script to the spreadsheet and test it works by submitting another application! Simply copy paste the function from the last spreadsheet used.
 
 # Promote
 
