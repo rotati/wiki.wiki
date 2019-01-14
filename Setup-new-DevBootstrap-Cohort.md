@@ -31,6 +31,7 @@ This is the process we can follow to setup, promote, enroll and manage new DevBo
   | Norton            | Location    | A4 Printout |      2 pcs     |
   | SETEC Institute   | Location    | A4 Printout |      2 pcs     |
   | PUTHISASTRA       | Location    | A4 Printout |      2 pcs     |
+  | PNC               | Location    | A4 Printout |      2 pcs     |
   | DI                | Facebook    | PDF         |                |
   | Phnom Penh Week   | Events Page | PDF         |                |
   | Impact Hub        | Facebook    | PDF         |                |
