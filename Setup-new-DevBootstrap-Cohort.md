@@ -25,14 +25,12 @@ This is the process we can follow to setup, promote, enroll and manage new DevBo
 
   | Name              |      Type   | Requirement | Color Printout |
   |-------------------|:-----------:|:-----------:| :-------------:|
-  | CoLab             | Location    | A4 Printout |      3 pcs     |
   | SmallWorld        | Location    | A4 Printout |      2 pcs     |
+  | RUPP              | Location    | A4 Printout |      2 pcs     |
   | BBU               | Location    | A4 Printout |      2 pcs     |
   | Norton            | Location    | A4 Printout |      2 pcs     |
   | SETEC Institute   | Location    | A4 Printout |      2 pcs     |
-  | RUPP              | Location    | A4 Printout |      2 pcs     |
   | PUTHISASTRA       | Location    | A4 Printout |      2 pcs     |
-  | LIM KOH WING      | Location    | A4 Printout |      2 pcs     |
   | DI                | Facebook    | PDF         |                |
   | Phnom Penh Week   | Events Page | PDF         |                |
   | Impact Hub        | Facebook    | PDF         |                |
@@ -41,7 +39,6 @@ This is the process we can follow to setup, promote, enroll and manage new DevBo
   | B2B Cambodia      | Events Page | PDF         |                |
   | Be Chantra        | Facebook    | PDF         |                |
   | Jesse Orndorff    | Email       | PDF         |                |
-  | Savada            | Event Page  | PDF         |                |
   | Rotati Villa      | Location    | A4 Printout |      3 pcs     |
   | Emeral Hub        | Location    | A4 Printout |      2 pcs     |
   |                   |             |    Total    |     22 pcs     |
